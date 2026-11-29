@@ -1,0 +1,89 @@
+### jar-extracted/dev/virel/obf/1I.class
+VarianceState
+StableAimPointCache
+TargetCandidate
+TargetParameters
+AssistTuning
+SmoothedAim
+AimBias
+SmoothAxisResult
+RotationProfile
+StableAimPointKey
+### jar-extracted/dev/virel/obf/IiIlI.class
+AimPriority
+### jar-extracted/dev/virel/obf/1llI.class
+HitboxMode
+### jar-extracted/dev/virel/obf/Iilii.class
+AimMode
+### jar-extracted/dev/virel/obf/l1i.class
+TargetMode
+### jar-extracted/dev/virel/obf/I1iIl.class
+TargetMode
+### jar-extracted/dev/virel/obf/IIIll.class
+AimCandidate
+	targetPos
+DentityId;targetPos;angleFactor;score;distance;angularDistance;health
+### jar-extracted/dev/virel/obf/I1IiI.class
+TargetMode
+### jar-extracted/dev/virel/obf/I1iil.class
+SmoothedAim
+	targetYaw
+targetPitch
+targetYaw;targetPitch
+### jar-extracted/dev/virel/obf/Ill11.class
+VarianceState
+### jar-extracted/dev/virel/obf/11il.class
+TargetMode
+### jar-extracted/dev/virel/obf/i1l.class
+AimMode
+HitboxMode
+TargetMode
+AimPriority
+VarianceState
+TargetCandidate
+AimCandidate
+RotationProfile
+AssistTuning
+TargetParameters
+SmoothedAim
+SmoothAxisResult
+getBodyAimPart
+### jar-extracted/dev/virel/obf/iIIi.class
+TargetMode
+### jar-extracted/dev/virel/obf/liiI.class
+RotationMode
+TargetMode
+AimPriority
+TargetCandidate
+RotationProfile
+AssistTuning
+TargetParameters
+AmazingTargetEvaluation
+targetTracker
+### jar-extracted/dev/virel/obf/1liI.class
+SmoothedAim
+	targetYaw
+targetPitch
+targetYaw;targetPitch
+### jar-extracted/dev/virel/obf/IIlIi.class
+TargetMode
+### jar-extracted/dev/virel/obf/IlIi.class
+TargetMode
+### jar-extracted/dev/virel/obf/il1I.class
+TargetMode
+RotationMode
+TargetCandidate
+TargetParameters
+RotationProfile
+AssistTuning
+MaceTargetEvaluation
+targetTracker
+### jar-extracted/dev/virel/obf/liI.class
+VarianceState
+### jar-extracted/dev/virel/obf/Ilil.class
+AimPriority
+### jar-extracted/dev/virel/obf/I1I1l.class
+TargetMode
+### jar-extracted/dev/virel/obf/ili.class
+TargetMode
+PendingAttackState
