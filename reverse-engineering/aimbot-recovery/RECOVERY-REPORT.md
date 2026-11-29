@@ -22,3 +22,32 @@
 ## Decompiler matches
 - CFR Java files: 0
 - Vineflower Java files: 0
+
+## Decoded Aim Assist module metadata
+
+The two-layer string decoder recovered the module label and settings from `dev/virel/obf/i1l`:
+
+- **Module:** Aim Assist
+- **Description:** “Smoothly pulls your crosshair towards an opponent.”
+- This is distinct from `AimOptimizerMouseMixin`. The uploaded JAR does not contain the previously suspected `dev/hawk22e/core/client/aaaaaac.class` path; the actual Aim Assist module in this binary is `dev/virel/obf/i1l`.
+
+Decoded enum values:
+
+- **AimMode:** `NORMAL` (Balanced), `LEGIT` (Gentle), `LINEAR` (Linear), `EASE_OUT` (Ease Out), `SMOOTH` (Smooth).
+- **HitboxMode:** `CENTER`, `BODY_PART`, `EDGE`.
+- **TargetMode:** `FOV`, `CLOSEST`, `HEALTH`, `LAST_HIT`.
+- **Preferred Part / AimPriority:** `HEAD`, `CHEST`, `LEGS`.
+
+Decoded defaults and controls from the module constructor:
+
+- AimMode NORMAL; HitboxMode CENTER; TargetMode FOV; Preferred Part HEAD.
+- Aim Part multi-select defaults to head.
+- Range 3.65 blocks; FOV 180 degrees; Strength 45; Smoothness 72; Reaction Time 90 ms.
+- Aim Deadzone 0.35; Aim Drift 8; Hand Tremor 6; Pitch Ratio 75.
+- Horizontal Speed range 55–75; Vertical Speed range 45–68.
+- Edge Offset 0.12 blocks (used only for EDGE mode).
+- Players Only and Weapon Only enabled by default.
+- Aim While Clicking disabled; Allow Override enabled; Holding Bind Only disabled; Free Camera disabled.
+- A separate Hold Bind key setting exists in addition to the module enable toggle.
+
+The full aiming method bodies are still under investigation. CFR/Vineflower source and bytecode inventories are retained above; the next pass adds the Minecraft intermediary classpath so CFR can resolve the mod's Minecraft types instead of dropping method bodies.
