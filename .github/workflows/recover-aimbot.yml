@@ -102,6 +102,7 @@ jobs:
       - name: Decompile the JAR and collect Aimbot candidates
         run: |
           set -euo pipefail
+          CP="$(cat reverse-engineering/aimbot-recovery/minecraft-classpath.txt)"
           mkdir -p cfr-out vineflower-out cfr-renamed cfr-mapped-out
           mkdir -p reverse-engineering/aimbot-recovery/cfr-candidates reverse-engineering/aimbot-recovery/vineflower-candidates
           mkdir -p reverse-engineering/aimbot-recovery/cfr-renamed reverse-engineering/aimbot-recovery/cfr-mapped
@@ -158,7 +159,7 @@ jobs:
             class_file="jar-extracted/dev/virel/obf/$cls.class"
             if [ -f "$class_file" ]; then
               java -Xmx1G -jar cfr-0.152.jar "$class_file" --extraclasspath "nitro-orchard-1.21.11.jar:$CP" --outputdir cfr-renamed --renameillegalidents true --renamedupmembers true --silent true || true
-              java -Xmx1G -jar cfr-0.152.jar "$class_file" --extraclasspath "$CP" --outputdir cfr-mapped-out --renameillegalidents true --renamedupmembers true --silent true || true
+              java -Xmx1G -jar cfr-0.152.jar "$class_file" --extraclasspath "nitro-orchard-1.21.11.jar:$CP" --outputdir cfr-mapped-out --renameillegalidents true --renamedupmembers true --silent true || true
             fi
           done
           if [ -d cfr-renamed/dev/virel/obf ]; then
