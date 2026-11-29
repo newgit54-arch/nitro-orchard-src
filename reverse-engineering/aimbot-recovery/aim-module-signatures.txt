@@ -1,0 +1,3582 @@
+### i1l
+Compiled from ""
+public final class dev.virel.obf.i1l extends dev.virel.obf.Ii11i implements dev.virel.obf.Ii1I1 {
+  private final dev.virel.obf.i1li 11lII;
+    descriptor: Ldev/virel/obf/i1li;
+  private final dev.virel.obf.i1li 1IliIi;
+    descriptor: Ldev/virel/obf/i1li;
+  private static final float lIillI;
+    descriptor: F
+  private final dev.virel.obf.liI ii1l1;
+    descriptor: Ldev/virel/obf/liI;
+  private float 1lii1;
+    descriptor: F
+  private static final float I1lI1l;
+    descriptor: F
+  private static final int ilII;
+    descriptor: I
+  private final dev.virel.obf.i1li IlliiI;
+    descriptor: Ldev/virel/obf/i1li;
+  private static final float lII1lI;
+    descriptor: F
+  private boolean liIl11;
+    descriptor: Z
+  private static final float Ilii1l;
+    descriptor: F
+  private static final float I11lll;
+    descriptor: F
+  private static final float IiIlI1;
+    descriptor: F
+  private static final float 1I11II;
+    descriptor: F
+  private float 1Iiill;
+    descriptor: F
+  private float i1Illl;
+    descriptor: F
+  private int l1iI11;
+    descriptor: I
+  private float IIi1ll;
+    descriptor: F
+  private int IIIl1;
+    descriptor: I
+  private final dev.virel.obf.i1li 1i1iiI;
+    descriptor: Ldev/virel/obf/i1li;
+  private float IIll1I;
+    descriptor: F
+  private float llI11i;
+    descriptor: F
+  private static final float 1l1l;
+    descriptor: F
+  private static final float ilIii;
+    descriptor: F
+  private final dev.virel.obf.i1li ilIiIi;
+    descriptor: Ldev/virel/obf/i1li;
+  private static final float II1iIl;
+    descriptor: F
+  private final dev.virel.obf.Ilii1 1i1i;
+    descriptor: Ldev/virel/obf/Ilii1;
+  private static final float 1lIIi;
+    descriptor: F
+  private static final float ii1ii;
+    descriptor: F
+  private static final float 1Ii1lI;
+    descriptor: F
+  private static final int I1lil;
+    descriptor: I
+  private long lllIII;
+    descriptor: J
+  private static final float 1liil;
+    descriptor: F
+  private final dev.virel.obf.1I I1ili;
+    descriptor: Ldev/virel/obf/1I;
+  private final dev.virel.obf.i1li 1i1II;
+    descriptor: Ldev/virel/obf/i1li;
+  private static final float I1Il11;
+    descriptor: F
+  private net.minecraft.class_243 1ilIiI;
+    descriptor: Lnet/minecraft/class_243;
+  private static final double lI1liI;
+    descriptor: D
+  private final dev.virel.obf.Ilii1 IIiIi;
+    descriptor: Ldev/virel/obf/Ilii1;
+  private final dev.virel.obf.i1li liilI1;
+    descriptor: Ldev/virel/obf/i1li;
+  private static final float l1IliI;
+    descriptor: F
+  private final dev.virel.obf.i1li 1iiilI;
+    descriptor: Ldev/virel/obf/i1li;
+  private static final float ilIIli;
+    descriptor: F
+  private final dev.virel.obf.l 1I1I1l;
+    descriptor: Ldev/virel/obf/l;
+  private static final float iIIII;
+    descriptor: F
+  private boolean ll1i1;
+    descriptor: Z
+  private long iilil1;
+    descriptor: J
+  private static final float liiI1;
+    descriptor: F
+  private final dev.virel.obf.i1li l11I;
+    descriptor: Ldev/virel/obf/i1li;
+  private final dev.virel.obf.Ilii1 l1i11;
+    descriptor: Ldev/virel/obf/Ilii1;
+  private static final float liIii;
+    descriptor: F
+  private static final float lIli1I;
+    descriptor: F
+  private static final float iIiIil;
+    descriptor: F
+  private final dev.virel.obf.I1Iil<dev.virel.obf.1llI> 1Iii11;
+    descriptor: Ldev/virel/obf/I1Iil;
+  private float IiIiI;
+    descriptor: F
+  private final dev.virel.obf.i1li 1iI1iI;
+    descriptor: Ldev/virel/obf/i1li;
+  private float 1iii1l;
+    descriptor: F
+  private final dev.virel.obf.i1li liiiIi;
+    descriptor: Ldev/virel/obf/i1li;
+  private float IIIl11;
+    descriptor: F
+  private final dev.virel.obf.i1li llil1I;
+    descriptor: Ldev/virel/obf/i1li;
+  private float I1I111;
+    descriptor: F
+  private float iiiiIi;
+    descriptor: F
+  private float Il1lli;
+    descriptor: F
+  private float l1ll1l;
+    descriptor: F
+  private final dev.virel.obf.i1li l11l11;
+    descriptor: Ldev/virel/obf/i1li;
+  private static final float Iiilil;
+    descriptor: F
+  private static final float lI1lIi;
+    descriptor: F
+  private float l1II1;
+    descriptor: F
+  private float ilIlil;
+    descriptor: F
+  private static final float l11Iil;
+    descriptor: F
+  private float IIlllI;
+    descriptor: F
+  private final dev.virel.obf.i1li 1i1iII;
+    descriptor: Ldev/virel/obf/i1li;
+  private static java.lang.String[] Illi1;
+    descriptor: [Ljava/lang/String;
+  private final dev.virel.obf.lIIi liIi1l;
+    descriptor: Ldev/virel/obf/lIIi;
+  private static final float l1illI;
+    descriptor: F
+  private final dev.virel.obf.Ilii1 lIiI1l;
+    descriptor: Ldev/virel/obf/Ilii1;
+  private float ilii1l;
+    descriptor: F
+  private static final float i1li1;
+    descriptor: F
+  private static final float I11Iii;
+    descriptor: F
+  private static final float 1III1l;
+    descriptor: F
+  private float 1ilII;
+    descriptor: F
+  private final dev.virel.obf.liI iiI;
+    descriptor: Ldev/virel/obf/liI;
+  private final dev.virel.obf.i1li illI11;
+    descriptor: Ldev/virel/obf/i1li;
+  private static final float i1Iii1;
+    descriptor: F
+  private static final float 1I1iII;
+    descriptor: F
+  private final dev.virel.obf.i1li liIIiI;
+    descriptor: Ldev/virel/obf/i1li;
+  private static final float 1l11;
+    descriptor: F
+  private float 1IllII;
+    descriptor: F
+  private final dev.virel.obf.Ilii1 111;
+    descriptor: Ldev/virel/obf/Ilii1;
+  private final dev.virel.obf.i1li IIIiI;
+    descriptor: Ldev/virel/obf/i1li;
+  private static final java.lang.String i1Iill;
+    descriptor: Ljava/lang/String;
+  private float IilIi1;
+    descriptor: F
+  private static final float IllI1;
+    descriptor: F
+  private static final float 1IIlll;
+    descriptor: F
+  private float iIIlii;
+    descriptor: F
+  private float IIiiil;
+    descriptor: F
+  private float 1iIli1;
+    descriptor: F
+  private final dev.virel.obf.i1li i11ilI;
+    descriptor: Ldev/virel/obf/i1li;
+  private static final float li1llI;
+    descriptor: F
+  private final dev.virel.obf.i1li i1iI1;
+    descriptor: Ldev/virel/obf/i1li;
+  private static final float liilil;
+    descriptor: F
+  private final dev.virel.obf.I1Iil<dev.virel.obf.l1i> 1i1ilI;
+    descriptor: Ldev/virel/obf/I1Iil;
+  private final dev.virel.obf.i1li 1IIiil;
+    descriptor: Ldev/virel/obf/i1li;
+  private static final float I1I1;
+    descriptor: F
+  private float li1iIi;
+    descriptor: F
+  private static final float 1iIlI1;
+    descriptor: F
+  private float ll1IIi;
+    descriptor: F
+  private float IilII;
+    descriptor: F
+  private final dev.virel.obf.i1li lI1l;
+    descriptor: Ldev/virel/obf/i1li;
+  private static final float l1li1l;
+    descriptor: F
+  private final dev.virel.obf.i1li 1ii1iI;
+    descriptor: Ldev/virel/obf/i1li;
+  private float ilI11;
+    descriptor: F
+  private static final float 1lIi1l;
+    descriptor: F
+  private float I1llil;
+    descriptor: F
+  private final dev.virel.obf.i1li 1lIiil;
+    descriptor: Ldev/virel/obf/i1li;
+  private final dev.virel.obf.i1li illi1;
+    descriptor: Ldev/virel/obf/i1li;
+  private final dev.virel.obf.I1Iil<dev.virel.obf.IiIlI> l111I;
+    descriptor: Ldev/virel/obf/I1Iil;
+  private final dev.virel.obf.iiiI 1Illll;
+    descriptor: Ldev/virel/obf/iiiI;
+  private static final float I11lii;
+    descriptor: F
+  private final dev.virel.obf.liI 1I1Ii1;
+    descriptor: Ldev/virel/obf/liI;
+  private final dev.virel.obf.i1li Il1II;
+    descriptor: Ldev/virel/obf/i1li;
+  private static final float ili11;
+    descriptor: F
+  private static final float IiIiI1;
+    descriptor: F
+  private float li1i1;
+    descriptor: F
+  private static final float 1;
+    descriptor: F
+  private boolean 1liiI;
+    descriptor: Z
+  private int l111l1;
+    descriptor: I
+  private final dev.virel.obf.i1li iI1il1;
+    descriptor: Ldev/virel/obf/i1li;
+  private final dev.virel.obf.i1li llIi11;
+    descriptor: Ldev/virel/obf/i1li;
+  private static final float IilIl1;
+    descriptor: F
+  private static final float i1iIl;
+    descriptor: F
+  private float ll1i1I;
+    descriptor: F
+  private static final float 1liIli;
+    descriptor: F
+  private float i11IIi;
+    descriptor: F
+  private static final java.lang.String l1l11i;
+    descriptor: Ljava/lang/String;
+  private static final float Ili1li;
+    descriptor: F
+  private final dev.virel.obf.Ilii1 iIili1;
+    descriptor: Ldev/virel/obf/Ilii1;
+  private static final float ilI1ll;
+    descriptor: F
+  private final dev.virel.obf.i1li 1IIIIl;
+    descriptor: Ldev/virel/obf/i1li;
+  private static final java.lang.String 1iilii;
+    descriptor: Ljava/lang/String;
+  private float lIIlll;
+    descriptor: F
+  private static final float lil1Il;
+    descriptor: F
+  private final dev.virel.obf.l lIIIII;
+    descriptor: Ldev/virel/obf/l;
+  private final dev.virel.obf.I1Iil<dev.virel.obf.Iilii> 1Iil1;
+    descriptor: Ldev/virel/obf/I1Iil;
+  private static final float 1IiliI;
+    descriptor: F
+  private float 1iii1I;
+    descriptor: F
+  private static final float lliIli;
+    descriptor: F
+  private static final float IiI1I1;
+    descriptor: F
+  private static final float I11l1i;
+    descriptor: F
+  private float ll1lli;
+    descriptor: F
+  private int li1iII;
+    descriptor: I
+  private final dev.virel.obf.i1li IIi1Ii;
+    descriptor: Ldev/virel/obf/i1li;
+  private float iil1i;
+    descriptor: F
+  private static final float ll11l1;
+    descriptor: F
+  private static final float i11Iii;
+    descriptor: F
+  private float 1iIill;
+    descriptor: F
+  private boolean 1lIiIl;
+    descriptor: Z
+  private final dev.virel.obf.i1li iIi1;
+    descriptor: Ldev/virel/obf/i1li;
+  private static final float i1III1;
+    descriptor: F
+  private static final float IlIIiI;
+    descriptor: F
+  private long IIIiIl;
+    descriptor: J
+  private static final float 1lIlI1;
+    descriptor: F
+  private static final float iiIIIl;
+    descriptor: F
+  private float 1IlIii;
+    descriptor: F
+  private final dev.virel.obf.1II 1iIii1;
+    descriptor: Ldev/virel/obf/1II;
+  private long l1llii;
+    descriptor: J
+  private final dev.virel.obf.i1li iiI1li;
+    descriptor: Ldev/virel/obf/i1li;
+  private final dev.virel.obf.i1li lI11i;
+    descriptor: Ldev/virel/obf/i1li;
+  private static final float I1IIl1;
+    descriptor: F
+  private static final float iIi1iI;
+    descriptor: F
+  private static final java.util.List<dev.virel.obf.Iil1i> II11ii;
+    descriptor: Ljava/util/List;
+  public void native iI(net.minecraft.class_332, int, int, float);
+    descriptor: (Lnet/minecraft/class_332;IIF)V
+
+  private dev.virel.obf.I1iil long iI(net.minecraft.class_310, dev.virel.obf.IIIll, float, float, float);
+    descriptor: (Lnet/minecraft/class_310;Ldev/virel/obf/IIIll;FFF)Ldev/virel/obf/I1iil;
+
+  private float short il();
+    descriptor: ()F
+
+  private boolean long ll(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  private float double iI(float, float, float);
+    descriptor: (FFF)F
+
+  private float int iI(dev.virel.obf.i1li, dev.virel.obf.i1li);
+    descriptor: (Ldev/virel/obf/i1li;Ldev/virel/obf/i1li;)F
+
+  private boolean public iI(double, double, double, double, double, double);
+    descriptor: (DDDDDD)Z
+
+  private float for lii();
+    descriptor: ()F
+
+  private dev.virel.obf.1iIl transient iI(float, float, float, float, float, boolean, dev.virel.obf.Iilii);
+    descriptor: (FFFFFZLdev/virel/obf/Iilii;)Ldev/virel/obf/1iIl;
+
+  private void protected 1il();
+    descriptor: ()V
+
+  private int class iI(float, float, float, int, boolean);
+    descriptor: (FFFIZ)I
+
+  private float static i1i(float, float);
+    descriptor: (FF)F
+
+  private void public 1i1();
+    descriptor: ()V
+
+  private void public iI(float, float);
+    descriptor: (FF)V
+
+  private void int 1ii();
+    descriptor: ()V
+
+  private float interface lil();
+    descriptor: ()F
+
+  private static void long 1li();
+    descriptor: ()V
+
+  private double switch iI(net.minecraft.class_243, net.minecraft.class_243, net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_243;)D
+
+  private float public iI(net.minecraft.class_243, net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_243;Lnet/minecraft/class_243;)F
+
+  private net.minecraft.class_243 long iI(net.minecraft.class_310, net.minecraft.class_243, net.minecraft.class_243, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_1309;)Lnet/minecraft/class_243;
+
+  private net.minecraft.class_243 while iI(net.minecraft.class_243, net.minecraft.class_238, float, float);
+    descriptor: (Lnet/minecraft/class_243;Lnet/minecraft/class_238;FF)Lnet/minecraft/class_243;
+
+  private float switch 1II();
+    descriptor: ()F
+
+  private net.minecraft.class_243 final iI(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Lnet/minecraft/class_243;
+
+  private dev.virel.obf.1iII protected iI();
+    descriptor: ()Ldev/virel/obf/1iII;
+
+  private dev.virel.obf.IIIll float iI(net.minecraft.class_310, net.minecraft.class_1309, boolean);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Z)Ldev/virel/obf/IIIll;
+
+  private float final ll(dev.virel.obf.i1li, dev.virel.obf.i1li);
+    descriptor: (Ldev/virel/obf/i1li;Ldev/virel/obf/i1li;)F
+
+  public void transient ilii();
+    descriptor: ()V
+
+  private float double i1l(float);
+    descriptor: (F)F
+
+  private float volatile ii1();
+    descriptor: ()F
+
+  private boolean final iI(dev.virel.obf.iI1l);
+    descriptor: (Ldev/virel/obf/iI1l;)Z
+
+  private float private ll(float, float, float);
+    descriptor: (FFF)F
+
+  private float synchronized iI(dev.virel.obf.l);
+    descriptor: (Ldev/virel/obf/l;)F
+
+  private dev.virel.obf.1iIl synchronized ll(float, float, float, float, float, float);
+    descriptor: (FFFFFF)Ldev/virel/obf/1iIl;
+
+  private boolean interface i1l(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  private net.minecraft.class_243 interface ll(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Lnet/minecraft/class_243;
+
+  private float class iI(float, float);
+    descriptor: (FF)F
+
+  private net.minecraft.class_243 abstract iI(float, float);
+    descriptor: (FF)Lnet/minecraft/class_243;
+
+  private float enum ilI(float, float);
+    descriptor: (FF)F
+
+  private net.minecraft.class_243 byte iI(net.minecraft.class_243, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_243;Lnet/minecraft/class_1309;)Lnet/minecraft/class_243;
+
+  private net.minecraft.class_243 for iI(net.minecraft.class_243, net.minecraft.class_243, net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_243;)Lnet/minecraft/class_243;
+
+  private float volatile 11();
+    descriptor: ()F
+
+  private float private iI(dev.virel.obf.IIIll, float, float);
+    descriptor: (Ldev/virel/obf/IIIll;FF)F
+
+  public void break ilil();
+    descriptor: ()V
+
+  private static java.lang.String interface 1ii(char[], long, int);
+    descriptor: ([CJI)Ljava/lang/String;
+
+  private void private iI(net.minecraft.class_310, long);
+    descriptor: (Lnet/minecraft/class_310;J)V
+
+  private static boolean break iI(net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_243;)Z
+
+  private void interface i1i(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)V
+
+  public java.util.List<dev.virel.obf.iIi1<?>> protected IiI();
+    descriptor: ()Ljava/util/List;
+
+  private float transient ll(float);
+    descriptor: (F)F
+
+  private boolean transient lII();
+    descriptor: ()Z
+
+  private net.minecraft.class_243 double iI(net.minecraft.class_243, net.minecraft.class_243, float);
+    descriptor: (Lnet/minecraft/class_243;Lnet/minecraft/class_243;F)Lnet/minecraft/class_243;
+
+  private float strictfp Ili(float);
+    descriptor: (F)F
+
+  private boolean class i1l();
+    descriptor: ()Z
+
+  private float native Ili(float, float);
+    descriptor: (FF)F
+
+  private float static Ill();
+    descriptor: ()F
+
+  private float byte l11();
+    descriptor: ()F
+
+  private void class 1iI();
+    descriptor: ()V
+
+  private float int i1l(float, float);
+    descriptor: (FF)F
+
+  private void double iI(net.minecraft.class_310, dev.virel.obf.IIIll, float);
+    descriptor: (Lnet/minecraft/class_310;Ldev/virel/obf/IIIll;F)V
+
+  public boolean private l11();
+    descriptor: ()Z
+
+  public float strictfp IiI(float);
+    descriptor: (F)F
+
+  private float transient iI(long);
+    descriptor: (J)F
+
+  private double final iI(net.minecraft.class_310, dev.virel.obf.II11i);
+    descriptor: (Lnet/minecraft/class_310;Ldev/virel/obf/II11i;)D
+
+  private float interface lII();
+    descriptor: ()F
+
+  private float strictfp iI(float);
+    descriptor: (F)F
+
+  private boolean volatile ilI(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  private float public II1();
+    descriptor: ()F
+
+  private dev.virel.obf.1iIl transient iI(float, float, float, float, float, float);
+    descriptor: (FFFFFF)Ldev/virel/obf/1iIl;
+
+  private float byte iI(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)F
+
+  private dev.virel.obf.1I1I transient iI();
+    descriptor: ()Ldev/virel/obf/1I1I;
+
+  private float while iI(net.minecraft.class_310, net.minecraft.class_243, net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_243;Lnet/minecraft/class_243;)F
+
+  private float static iI(int, int, int, float, float);
+    descriptor: (IIIFF)F
+
+  private dev.virel.obf.II11i private iI(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Ldev/virel/obf/II11i;
+
+  private float float IiI();
+    descriptor: ()F
+
+  private float short i1i(float, float, float);
+    descriptor: (FFF)F
+
+  private boolean synchronized lil();
+    descriptor: ()Z
+
+  private dev.virel.obf.II11i final iI(net.minecraft.class_310, net.minecraft.class_1309, dev.virel.obf.1I1I, boolean);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Ldev/virel/obf/1I1I;Z)Ldev/virel/obf/II11i;
+
+  private float public ll(float, float);
+    descriptor: (FF)F
+
+  public dev.virel.obf.iI1l getBodyAimPart();
+    descriptor: ()Ldev/virel/obf/iI1l;
+
+  public void public ili1();
+    descriptor: ()V
+
+  public float strictfp I1(float);
+    descriptor: (F)F
+
+  private boolean float iI(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  public void abstract ll(float, float, float, float);
+    descriptor: (FFFF)V
+
+  private float class ilI(float);
+    descriptor: (F)F
+
+  private float while iI(int, int, int);
+    descriptor: (III)F
+
+  public void enum ii1(com.google.gson.JsonObject);
+    descriptor: (Lcom/google/gson/JsonObject;)V
+
+  private float volatile iI(int);
+    descriptor: (I)F
+
+  public dev.virel.obf.i1l(dev.virel.obf.iiiI);
+    descriptor: (Ldev/virel/obf/iiiI;)V
+
+  private void private iI(net.minecraft.class_310, boolean);
+    descriptor: (Lnet/minecraft/class_310;Z)V
+
+  private int strictfp iI(int);
+    descriptor: (I)I
+
+  private float abstract i1i(float);
+    descriptor: (F)F
+
+  private void double iI(com.google.gson.JsonObject);
+    descriptor: (Lcom/google/gson/JsonObject;)V
+
+  static {};
+    descriptor: ()V
+
+  private void for 1lI();
+    descriptor: ()V
+
+  private boolean for Ili(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  private void interface iI(net.minecraft.class_310, float, long);
+    descriptor: (Lnet/minecraft/class_310;FJ)V
+
+  private dev.virel.obf.11I double iI();
+    descriptor: ()Ldev/virel/obf/11I;
+
+  private boolean native lii();
+    descriptor: ()Z
+
+  private dev.virel.obf.1iIl interface iI(float, float, float, float, boolean, float, float, float, boolean);
+    descriptor: (FFFFZFFFZ)Ldev/virel/obf/1iIl;
+
+  private void final iI(int);
+    descriptor: (I)V
+
+  private boolean native iI(net.minecraft.class_1799);
+    descriptor: (Lnet/minecraft/class_1799;)Z
+
+  public boolean protected iI(net.minecraft.class_1297);
+    descriptor: (Lnet/minecraft/class_1297;)Z
+
+  public boolean isBodyPartPriority(dev.virel.obf.iI1l);
+    descriptor: (Ldev/virel/obf/iI1l;)Z
+
+  private boolean final i1i(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  private boolean int iI(net.minecraft.class_310, net.minecraft.class_1309, dev.virel.obf.II11i, net.minecraft.class_1309, dev.virel.obf.II11i);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Ldev/virel/obf/II11i;Lnet/minecraft/class_1309;Ldev/virel/obf/II11i;)Z
+
+  private boolean class iI(dev.virel.obf.IIIll, dev.virel.obf.IIIll);
+    descriptor: (Ldev/virel/obf/IIIll;Ldev/virel/obf/IIIll;)Z
+
+  private net.minecraft.class_243 private iI(net.minecraft.class_243, net.minecraft.class_243, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_1309;)Lnet/minecraft/class_243;
+
+  private void strictfp 1I1();
+    descriptor: ()V
+
+  private void transient iI(float, float, float, float);
+    descriptor: (FFFF)V
+
+  private float protected iI(dev.virel.obf.liI, int, int, float, float, float);
+    descriptor: (Ldev/virel/obf/liI;IIFFF)F
+
+  private dev.virel.obf.IIIll return iI(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Ldev/virel/obf/IIIll;
+
+  private float int iI(dev.virel.obf.i1li);
+    descriptor: (Ldev/virel/obf/i1li;)F
+
+  private void break iI(dev.virel.obf.II11i);
+    descriptor: (Ldev/virel/obf/II11i;)V
+}
+### iIl
+Compiled from ""
+public final class dev.virel.obf.iIl {
+  private static final byte[] i1ilIi;
+    descriptor: [B
+  private static final java.util.concurrent.ConcurrentHashMap<java.lang.String, java.lang.String> iiIIl1;
+    descriptor: Ljava/util/concurrent/ConcurrentHashMap;
+  static {};
+    descriptor: ()V
+
+  private static byte[] interface IIiI();
+    descriptor: ()[B
+
+  public static java.lang.String interface l11I(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ljava/lang/String;
+
+  private dev.virel.obf.iIl();
+    descriptor: ()V
+
+  private static java.lang.String abstract lI11(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ljava/lang/String;
+}
+### IliIl
+Compiled from ""
+public final class dev.virel.obf.IliIl {
+  static dev.virel.obf.IIlI1 short Ii(boolean, boolean);
+    descriptor: (ZZ)Ldev/virel/obf/IIlI1;
+
+  private dev.virel.obf.IliIl();
+    descriptor: ()V
+
+  public static boolean switch Ii(dev.virel.obf.IIlI1, net.minecraft.class_1297);
+    descriptor: (Ldev/virel/obf/IIlI1;Lnet/minecraft/class_1297;)Z
+
+  public static void for Ii(dev.virel.obf.IIlI1, float, float, float, float);
+    descriptor: (Ldev/virel/obf/IIlI1;FFFF)V
+
+  public static float long Ii(dev.virel.obf.IIlI1, float);
+    descriptor: (Ldev/virel/obf/IIlI1;F)F
+
+  public static float synchronized iI(dev.virel.obf.IIlI1, float);
+    descriptor: (Ldev/virel/obf/IIlI1;F)F
+
+  public static dev.virel.obf.IIlI1 transient Ii();
+    descriptor: ()Ldev/virel/obf/IIlI1;
+}
+### Ii11i
+Compiled from ""
+public abstract class dev.virel.obf.Ii11i {
+  private final java.lang.String llIi;
+    descriptor: Ljava/lang/String;
+  private final java.lang.String 1li1i;
+    descriptor: Ljava/lang/String;
+  private boolean ill1Ii;
+    descriptor: Z
+  private final java.util.List<dev.virel.obf.iIi1<?>> lIllil;
+    descriptor: Ljava/util/List;
+  private final boolean IIl1il;
+    descriptor: Z
+  private boolean IiIl1i;
+    descriptor: Z
+  private final dev.virel.obf.IllIi ilIll1;
+    descriptor: Ldev/virel/obf/IllIi;
+  private net.minecraft.class_3675$class_306 I1iIii;
+    descriptor: Lnet/minecraft/class_3675$class_306;
+  private com.google.gson.JsonObject I1ill;
+    descriptor: Lcom/google/gson/JsonObject;
+  private static java.lang.String[] 1ilil;
+    descriptor: [Ljava/lang/String;
+  protected final void protected iI(com.google.gson.JsonObject, java.lang.String, dev.virel.obf.l...);
+    descriptor: (Lcom/google/gson/JsonObject;Ljava/lang/String;[Ldev/virel/obf/l;)V
+
+  private int break iI(dev.virel.obf.iIi1);
+    descriptor: (Ldev/virel/obf/iIi1;)I
+
+  public boolean public I11l();
+    descriptor: ()Z
+
+  private void strictfp IiI(boolean);
+    descriptor: (Z)V
+
+  protected dev.virel.obf.Ii11i(java.lang.String, dev.virel.obf.IllIi, java.lang.String);
+    descriptor: (Ljava/lang/String;Ldev/virel/obf/IllIi;Ljava/lang/String;)V
+
+  public void short iIii(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)V
+
+  final void abstract ilIl();
+    descriptor: ()V
+
+  public void native iI(net.minecraft.class_332, int, int, float);
+    descriptor: (Lnet/minecraft/class_332;IIF)V
+
+  public void volatile iiiI(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)V
+
+  public void native ilII();
+    descriptor: ()V
+
+  public java.lang.String switch iIII();
+    descriptor: ()Ljava/lang/String;
+
+  static {};
+    descriptor: ()V
+
+  protected <T extends dev.virel.obf.iIi1<?>> T private iI(T);
+    descriptor: (Ldev/virel/obf/iIi1;)Ldev/virel/obf/iIi1;
+
+  public boolean protected ii1i();
+    descriptor: ()Z
+
+  public boolean byte iII1();
+    descriptor: ()Z
+
+  public net.minecraft.class_3675$class_306 for I1();
+    descriptor: ()Lnet/minecraft/class_3675$class_306;
+
+  public void public ili1();
+    descriptor: ()V
+
+  public java.lang.String byte iiI1();
+    descriptor: ()Ljava/lang/String;
+
+  public com.google.gson.JsonObject float IIiI();
+    descriptor: ()Lcom/google/gson/JsonObject;
+
+  protected dev.virel.obf.Ii11i(java.lang.String, dev.virel.obf.IllIi, java.lang.String, boolean);
+    descriptor: (Ljava/lang/String;Ldev/virel/obf/IllIi;Ljava/lang/String;Z)V
+
+  public void float ilIi();
+    descriptor: ()V
+
+  public void transient ilii();
+    descriptor: ()V
+
+  public java.lang.String strictfp iIil();
+    descriptor: ()Ljava/lang/String;
+
+  public void final iI11(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)V
+
+  private static void enum illI();
+    descriptor: ()V
+
+  public boolean interface iI1I(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  public java.lang.String interface iIii();
+    descriptor: ()Ljava/lang/String;
+
+  public void synchronized IIiI(net.minecraft.class_1297);
+    descriptor: (Lnet/minecraft/class_1297;)V
+
+  public java.lang.String native iiiI();
+    descriptor: ()Ljava/lang/String;
+
+  protected boolean transient ii1l();
+    descriptor: ()Z
+
+  public void enum ii1(com.google.gson.JsonObject);
+    descriptor: (Lcom/google/gson/JsonObject;)V
+
+  public dev.virel.obf.IllIi strictfp IIiI();
+    descriptor: ()Ldev/virel/obf/IllIi;
+
+  public boolean synchronized iii1();
+    descriptor: ()Z
+
+  public void while iI(net.minecraft.class_2596<?>);
+    descriptor: (Lnet/minecraft/class_2596;)V
+
+  protected void final ilI1();
+    descriptor: ()V
+
+  public void for iIII(com.google.gson.JsonObject);
+    descriptor: (Lcom/google/gson/JsonObject;)V
+
+  private void interface iliI();
+    descriptor: ()V
+
+  public void onPacketSendPre(net.minecraft.class_2596<?>);
+    descriptor: (Lnet/minecraft/class_2596;)V
+
+  public void static iI(net.minecraft.class_1297);
+    descriptor: (Lnet/minecraft/class_1297;)V
+
+  public void native iI(net.minecraft.class_1297, int);
+    descriptor: (Lnet/minecraft/class_1297;I)V
+
+  public void static iI(net.minecraft.class_1297, byte);
+    descriptor: (Lnet/minecraft/class_1297;B)V
+
+  public boolean while iIiI();
+    descriptor: ()Z
+
+  public void break ilil();
+    descriptor: ()V
+
+  private boolean switch IIiI(dev.virel.obf.iIi1<?>);
+    descriptor: (Ldev/virel/obf/iIi1;)Z
+
+  public int synchronized I111();
+    descriptor: ()I
+
+  public final void while I1(boolean);
+    descriptor: (Z)V
+
+  public java.util.List<dev.virel.obf.iIi1<?>> protected IiI();
+    descriptor: ()Ljava/util/List;
+
+  public void while I1(net.minecraft.class_3675$class_306);
+    descriptor: (Lnet/minecraft/class_3675$class_306;)V
+
+  public void onPacketSent(net.minecraft.class_2596<?>);
+    descriptor: (Lnet/minecraft/class_2596;)V
+
+  public void public IIiI(boolean);
+    descriptor: (Z)V
+
+  public void strictfp iI(dev.virel.obf.liii);
+    descriptor: (Ldev/virel/obf/liii;)V
+
+  protected final void public iI(com.google.gson.JsonObject, java.lang.String);
+    descriptor: (Lcom/google/gson/JsonObject;Ljava/lang/String;)V
+
+  private static java.lang.String protected ii1i(char[], long, int);
+    descriptor: ([CJI)Ljava/lang/String;
+
+  public java.lang.String static I1il();
+    descriptor: ()Ljava/lang/String;
+
+  private boolean double iI(dev.virel.obf.iIi1<?>);
+    descriptor: (Ldev/virel/obf/iIi1;)Z
+
+  public boolean break iI(double, double, int);
+    descriptor: (DDI)Z
+
+  public void onPacketSendQueued(net.minecraft.class_2596<?>);
+    descriptor: (Lnet/minecraft/class_2596;)V
+
+  public java.lang.String synchronized iI11();
+    descriptor: ()Ljava/lang/String;
+
+  public boolean for iIii(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+}
+### Ii1I1
+Compiled from ""
+public interface dev.virel.obf.Ii1I1 {
+  public static final java.lang.String Iil;
+    descriptor: Ljava/lang/String;
+  public static final java.lang.String Ii1l1i;
+    descriptor: Ljava/lang/String;
+  public static final java.lang.String i1l1ii;
+    descriptor: Ljava/lang/String;
+  public static final java.lang.String IIlIli;
+    descriptor: Ljava/lang/String;
+  public static final java.lang.String[] lIIlii;
+    descriptor: [Ljava/lang/String;
+  public static void ANLV4czskYaC911F();
+    descriptor: ()V
+
+  private static void addPriority(java.util.List<dev.virel.obf.iI1l>, dev.virel.obf.iI1l, boolean);
+    descriptor: (Ljava/util/List;Ldev/virel/obf/iI1l;Z)V
+
+  static {};
+    descriptor: ()V
+
+  public static java.util.List<dev.virel.obf.iI1l> orderedParts(dev.virel.obf.iI1l, boolean, boolean, boolean);
+    descriptor: (Ldev/virel/obf/iI1l;ZZZ)Ljava/util/List;
+
+  public static java.lang.String DlDLgLNnFWWWiKYd(char[], long, int);
+    descriptor: ([CJI)Ljava/lang/String;
+
+  public static net.minecraft.class_238 bandFor(net.minecraft.class_1309, dev.virel.obf.iI1l);
+    descriptor: (Lnet/minecraft/class_1309;Ldev/virel/obf/iI1l;)Lnet/minecraft/class_238;
+
+  public static boolean isPartEnabled(dev.virel.obf.iI1l, boolean, boolean, boolean);
+    descriptor: (Ldev/virel/obf/iI1l;ZZZ)Z
+
+  public static dev.virel.obf.iI1l partForHit(net.minecraft.class_1309, net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_1309;Lnet/minecraft/class_243;)Ldev/virel/obf/iI1l;
+
+  public static java.util.List<dev.virel.obf.iI1l> activeParts(boolean, boolean, boolean);
+    descriptor: (ZZZ)Ljava/util/List;
+
+  public abstract dev.virel.obf.iI1l getBodyAimPart();
+    descriptor: ()Ldev/virel/obf/iI1l;
+
+  public abstract boolean isBodyPartPriority(dev.virel.obf.iI1l);
+    descriptor: (Ldev/virel/obf/iI1l;)Z
+
+  public static net.minecraft.class_243 pointFor(net.minecraft.class_1309, dev.virel.obf.iI1l);
+    descriptor: (Lnet/minecraft/class_1309;Ldev/virel/obf/iI1l;)Lnet/minecraft/class_243;
+}
+### Ilii1
+Compiled from ""
+public final class dev.virel.obf.Ilii1 extends dev.virel.obf.iIi1<java.lang.Boolean> {
+  public dev.virel.obf.Ilii1(java.lang.String, boolean);
+    descriptor: (Ljava/lang/String;Z)V
+
+  public void switch Ii(com.google.gson.JsonElement);
+    descriptor: (Lcom/google/gson/JsonElement;)V
+
+  public com.google.gson.JsonElement long Ii();
+    descriptor: ()Lcom/google/gson/JsonElement;
+}
+### i1li
+Compiled from ""
+public final class dev.virel.obf.i1li extends dev.virel.obf.iIi1<java.lang.Double> {
+  private java.lang.String Il1Iil;
+    descriptor: Ljava/lang/String;
+  private double i1iII;
+    descriptor: D
+  private static java.lang.String[] liii1i;
+    descriptor: [Ljava/lang/String;
+  private double II1l;
+    descriptor: D
+  private final double Illiii;
+    descriptor: D
+  public com.google.gson.JsonElement long Ii();
+    descriptor: ()Lcom/google/gson/JsonElement;
+
+  private double static Il(double);
+    descriptor: (D)D
+
+  public double final Ill();
+    descriptor: ()D
+
+  public void volatile Ii(java.lang.Double);
+    descriptor: (Ljava/lang/Double;)V
+
+  private int enum ll();
+    descriptor: ()I
+
+  public dev.virel.obf.i1li short Ii(double, double);
+    descriptor: (DD)Ldev/virel/obf/i1li;
+
+  private static java.lang.String strictfp Ili(char[], long, int);
+    descriptor: ([CJI)Ljava/lang/String;
+
+  public double while IlI();
+    descriptor: ()D
+
+  public dev.virel.obf.i1li for iI(double);
+    descriptor: (D)Ldev/virel/obf/i1li;
+
+  static {};
+    descriptor: ()V
+
+  public void switch Ii(com.google.gson.JsonElement);
+    descriptor: (Lcom/google/gson/JsonElement;)V
+
+  private static void class Ili();
+    descriptor: ()V
+
+  public dev.virel.obf.i1li(java.lang.String, double, double, double, double);
+    descriptor: (Ljava/lang/String;DDDD)V
+
+  public void while Ii(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)V
+
+  public java.lang.String switch l1();
+    descriptor: ()Ljava/lang/String;
+
+  public dev.virel.obf.i1li return Ii(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ldev/virel/obf/i1li;
+
+  public dev.virel.obf.i1li final Ii(double);
+    descriptor: (D)Ldev/virel/obf/i1li;
+
+  public double synchronized Ili();
+    descriptor: ()D
+}
+### I1Iil
+Compiled from ""
+public final class dev.virel.obf.I1Iil<E extends java.lang.Enum<E>> extends dev.virel.obf.iIi1<E> {
+  private final java.lang.Class<E> lIII11;
+    descriptor: Ljava/lang/Class;
+  public com.google.gson.JsonElement long Ii();
+    descriptor: ()Lcom/google/gson/JsonElement;
+
+  public void private Ii(E);
+    descriptor: (Ljava/lang/Enum;)V
+
+  public void protected II1();
+    descriptor: ()V
+
+  public void while Ii(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)V
+
+  private boolean return Ii(E);
+    descriptor: (Ljava/lang/Enum;)Z
+
+  private E short Ii(E);
+    descriptor: (Ljava/lang/Enum;)Ljava/lang/Enum;
+
+  public void switch Ii(com.google.gson.JsonElement);
+    descriptor: (Lcom/google/gson/JsonElement;)V
+
+  public dev.virel.obf.I1Iil(java.lang.String, java.lang.Class<E>, E);
+    descriptor: (Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Enum;)V
+}
+### 1I
+Compiled from ""
+final class dev.virel.obf.1I {
+  private static final float iIlll1;
+    descriptor: F
+  private static final float llI1li;
+    descriptor: F
+  private float ill1I1;
+    descriptor: F
+  private static final float 111I1;
+    descriptor: F
+  private static final float l1Ill1;
+    descriptor: F
+  private static final float lll1II;
+    descriptor: F
+  private static final float 1liIl1;
+    descriptor: F
+  private static final float 1i1lil;
+    descriptor: F
+  private float il1iii;
+    descriptor: F
+  private float 1iIl1;
+    descriptor: F
+  private float lIIlII;
+    descriptor: F
+  private int 1illlI;
+    descriptor: I
+  private static final float 1IiIli;
+    descriptor: F
+  private float lIIii1;
+    descriptor: F
+  private float il1l;
+    descriptor: F
+  private static final float Il1iIi;
+    descriptor: F
+  private static final float ililI1;
+    descriptor: F
+  private static final float l1IIIi;
+    descriptor: F
+  private static final float i111II;
+    descriptor: F
+  private static final float l1illl;
+    descriptor: F
+  private static final float I11iIi;
+    descriptor: F
+  private static final float lii1Ii;
+    descriptor: F
+  private static final float iillil;
+    descriptor: F
+  private static final float ll1iiI;
+    descriptor: F
+  private static final float illii1;
+    descriptor: F
+  private static final float 1i11;
+    descriptor: F
+  private static final float 1IIi1l;
+    descriptor: F
+  private float IIilI;
+    descriptor: F
+  private float IIIIli;
+    descriptor: F
+  private static final float 1Illli;
+    descriptor: F
+  private static final float iiII1l;
+    descriptor: F
+  private boolean l1il1I;
+    descriptor: Z
+  private static final float i1l11l;
+    descriptor: F
+  private static final float i1I1li;
+    descriptor: F
+  private static final float ili1I1;
+    descriptor: F
+  private dev.virel.obf.II11i IiI1Il;
+    descriptor: Ldev/virel/obf/II11i;
+  private float lII111;
+    descriptor: F
+  private float II1liI;
+    descriptor: F
+  private float 1IiI1I;
+    descriptor: F
+  private float 1ii1ii;
+    descriptor: F
+  private static final java.util.List<dev.virel.obf.1I> IIIl1i;
+    descriptor: Ljava/util/List;
+  private float 11l1l;
+    descriptor: F
+  private float liIlIi;
+    descriptor: F
+  private long i1l1ll;
+    descriptor: J
+  private static final float II1lI1;
+    descriptor: F
+  private static final float li1l1i;
+    descriptor: F
+  private static final float IIlIIl;
+    descriptor: F
+  private static final float I1iii1;
+    descriptor: F
+  private static final float 1llIIi;
+    descriptor: F
+  private static final float Iii1lI;
+    descriptor: F
+  private static final float Ii1ii1;
+    descriptor: F
+  private static final float llIIll;
+    descriptor: F
+  private float 1iiI1I;
+    descriptor: F
+  private static final float lilI11;
+    descriptor: F
+  private float 1111;
+    descriptor: F
+  private static final float illll;
+    descriptor: F
+  private boolean 1Ii1Ii;
+    descriptor: Z
+  private static final float iiIlll;
+    descriptor: F
+  private static final float liIll;
+    descriptor: F
+  private static final float Iii1;
+    descriptor: F
+  private static final float 1i1l;
+    descriptor: F
+  private float 1Illi;
+    descriptor: F
+  private static final float l1iIIi;
+    descriptor: F
+  private static final float i1I1i;
+    descriptor: F
+  private static final float IiI1li;
+    descriptor: F
+  private float l1il1l;
+    descriptor: F
+  private static final float I111I;
+    descriptor: F
+  private static final float i11;
+    descriptor: F
+  private static final float 1lIIII;
+    descriptor: F
+  private float li1i1I;
+    descriptor: F
+  private int iiII11;
+    descriptor: I
+  private static final float lliIi1;
+    descriptor: F
+  private static final float IIli1I;
+    descriptor: F
+  private static final float IlIi1i;
+    descriptor: F
+  private float IIii1l;
+    descriptor: F
+  private static final int 1iIllI;
+    descriptor: I
+  private final dev.virel.obf.lIil 1li111;
+    descriptor: Ldev/virel/obf/lIil;
+  private float lIliil;
+    descriptor: F
+  private static final float i1lIll;
+    descriptor: F
+  private static final int l111l;
+    descriptor: I
+  private static final float II1Ii1;
+    descriptor: F
+  private static final float Ill11i;
+    descriptor: F
+  private static final float ii1iii;
+    descriptor: F
+  private static final float llI1Ii;
+    descriptor: F
+  private float ll1lil;
+    descriptor: F
+  private static final float 1liIiI;
+    descriptor: F
+  private static final float l11lI1;
+    descriptor: F
+  private static final float 1illl1;
+    descriptor: F
+  private static final float Il1ili;
+    descriptor: F
+  private static final float i1I1il;
+    descriptor: F
+  private static final float II1Il1;
+    descriptor: F
+  private float I1il;
+    descriptor: F
+  private static final float l1I1II;
+    descriptor: F
+  private static final float 111I;
+    descriptor: F
+  private static final float 1il1l1;
+    descriptor: F
+  private static final float il1ii;
+    descriptor: F
+  private float lil1I;
+    descriptor: F
+  private int llil;
+    descriptor: I
+  private int i1IIll;
+    descriptor: I
+  private float iIlil;
+    descriptor: F
+  private static final float lill1i;
+    descriptor: F
+  private boolean lII11i;
+    descriptor: Z
+  private static final float l1Ili;
+    descriptor: F
+  private float iIiIi;
+    descriptor: F
+  private static final float 1li11I;
+    descriptor: F
+  private static final float 1IIi1;
+    descriptor: F
+  private static final float IliIl;
+    descriptor: F
+  private static final float 1IIll1;
+    descriptor: F
+  private static final float IlIli;
+    descriptor: F
+  private static final float Ii1lil;
+    descriptor: F
+  private float Ill1Ii;
+    descriptor: F
+  private float i111i1;
+    descriptor: F
+  private float iii11i;
+    descriptor: F
+  private static final float iIIil;
+    descriptor: F
+  private static final float iillI1;
+    descriptor: F
+  private static final float Ii11I1;
+    descriptor: F
+  private static final float IliI1i;
+    descriptor: F
+  private static final float i1illl;
+    descriptor: F
+  private static final float IIIii1;
+    descriptor: F
+  private final dev.virel.obf.Ill11 iII1I1;
+    descriptor: Ldev/virel/obf/Ill11;
+  private static final float lli1lI;
+    descriptor: F
+  private static final float IiIll1;
+    descriptor: F
+  private int lliiI;
+    descriptor: I
+  private static final float Illl1l;
+    descriptor: F
+  private static final float Iiliii;
+    descriptor: F
+  private static final float lilIl1;
+    descriptor: F
+  private static final float il1i1l;
+    descriptor: F
+  private static final float IliI1l;
+    descriptor: F
+  private float l1lii1;
+    descriptor: F
+  private float lill1I;
+    descriptor: F
+  private dev.virel.obf.1iII iIlli;
+    descriptor: Ldev/virel/obf/1iII;
+  private float Il1li1;
+    descriptor: F
+  private float 1IIl1i;
+    descriptor: F
+  private float il1IIi;
+    descriptor: F
+  private float 11IIl;
+    descriptor: F
+  private static final float lIiII;
+    descriptor: F
+  private static final float 1lII11;
+    descriptor: F
+  private static final float l11liI;
+    descriptor: F
+  private boolean lll1ll;
+    descriptor: Z
+  private float iii1Il;
+    descriptor: F
+  private float II11I1;
+    descriptor: F
+  private boolean lI11li;
+    descriptor: Z
+  private static final float lII1l1;
+    descriptor: F
+  private float ll11;
+    descriptor: F
+  private static final float I11li;
+    descriptor: F
+  private static final double liIIii;
+    descriptor: D
+  private float Iii1Ii;
+    descriptor: F
+  private static final int 1lIlll;
+    descriptor: I
+  private float 1Iii1l;
+    descriptor: F
+  private static final float iI1Ii1;
+    descriptor: F
+  private float iilll1;
+    descriptor: F
+  private static final float 11iiI;
+    descriptor: F
+  private float il111l;
+    descriptor: F
+  private static final float lliIl1;
+    descriptor: F
+  private static final float lIili;
+    descriptor: F
+  private static final float l1i1li;
+    descriptor: F
+  private static final float iilIIl;
+    descriptor: F
+  private static final float 1Iii1;
+    descriptor: F
+  private double Ili1iI;
+    descriptor: D
+  private static final float l11iiI;
+    descriptor: F
+  private static final float iIil;
+    descriptor: F
+  private static final long 1I1li1;
+    descriptor: J
+  private static final float ll1I11;
+    descriptor: F
+  private int iIlill;
+    descriptor: I
+  private float i1IiII;
+    descriptor: F
+  private static final float illllI;
+    descriptor: F
+  private static final float Il11I1;
+    descriptor: F
+  private float 1l11I;
+    descriptor: F
+  private static final float ilI1li;
+    descriptor: F
+  private float IiilI1;
+    descriptor: F
+  private static final float 1I1lIl;
+    descriptor: F
+  private static final float lilii1;
+    descriptor: F
+  private int lIlilI;
+    descriptor: I
+  private static final float I1Ili;
+    descriptor: F
+  private static final float lliilI;
+    descriptor: F
+  private static final float llIli1;
+    descriptor: F
+  private static final float iiiiii;
+    descriptor: F
+  private static final float iI1II1;
+    descriptor: F
+  private static final float 1lii11;
+    descriptor: F
+  private float li111i;
+    descriptor: F
+  private float iilIi;
+    descriptor: F
+  private static final float IiIi11;
+    descriptor: F
+  private net.minecraft.class_243 l1l1i;
+    descriptor: Lnet/minecraft/class_243;
+  private static final float l1lIIl;
+    descriptor: F
+  private float ii1II;
+    descriptor: F
+  private float IllIIi;
+    descriptor: F
+  private long IiIIII;
+    descriptor: J
+  private static final float illliI;
+    descriptor: F
+  private static final float i1ili1;
+    descriptor: F
+  private final dev.virel.obf.I11l IiiIil;
+    descriptor: Ldev/virel/obf/I11l;
+  private static final float llili1;
+    descriptor: F
+  private boolean iI1IIi;
+    descriptor: Z
+  private static final float l1iiI1;
+    descriptor: F
+  private static final float lilIli;
+    descriptor: F
+  private float lI1iII;
+    descriptor: F
+  private final dev.virel.obf.Ill11 iI1111;
+    descriptor: Ldev/virel/obf/Ill11;
+  private static final float IiiIl1;
+    descriptor: F
+  private static final float iIi1i1;
+    descriptor: F
+  private float i1lll;
+    descriptor: F
+  private static final float iii1;
+    descriptor: F
+  private float 11111;
+    descriptor: F
+  private float i1iiIi;
+    descriptor: F
+  private long ill11i;
+    descriptor: J
+  private static final float iIl1i1;
+    descriptor: F
+  private static final float IillIi;
+    descriptor: F
+  private float lilil;
+    descriptor: F
+  private float i11li1;
+    descriptor: F
+  private static final float ll1ll1;
+    descriptor: F
+  private static final float l1iiII;
+    descriptor: F
+  private float ililil;
+    descriptor: F
+  private final dev.virel.obf.Ill11 li1l1;
+    descriptor: Ldev/virel/obf/Ill11;
+  private static final float IlII1i;
+    descriptor: F
+  private static final float lIl1Ii;
+    descriptor: F
+  private static final float lIl11l;
+    descriptor: F
+  private int 1Iiiii;
+    descriptor: I
+  private float I1iil1;
+    descriptor: F
+  private static final float 1Il1I;
+    descriptor: F
+  private static final float lli1il;
+    descriptor: F
+  private float I1iii;
+    descriptor: F
+  private float Ili11;
+    descriptor: F
+  private static final float IlIi1;
+    descriptor: F
+  private float IlliII;
+    descriptor: F
+  private static final float li11Ii;
+    descriptor: F
+  private float ll1Il1;
+    descriptor: F
+  private static final float lI1i1i;
+    descriptor: F
+  private static final float ilI1;
+    descriptor: F
+  private static final float IiI1ii;
+    descriptor: F
+  private float lIIl11;
+    descriptor: F
+  private static final float IIliil;
+    descriptor: F
+  private static final float 1iiiII;
+    descriptor: F
+  private static final float l1IIl1;
+    descriptor: F
+  private float 1l1li;
+    descriptor: F
+  private static final float 1ilIil;
+    descriptor: F
+  private static final float I1iiI;
+    descriptor: F
+  private static final float lIi1Il;
+    descriptor: F
+  private float I1i;
+    descriptor: F
+  private float 111ii;
+    descriptor: F
+  private static final float 1iiIiI;
+    descriptor: F
+  private float lIllIi;
+    descriptor: F
+  private static final float iIiIli;
+    descriptor: F
+  private float I1ili1;
+    descriptor: F
+  private static final float lI1ii;
+    descriptor: F
+  private float I11ili;
+    descriptor: F
+  private static final float Il1Ili;
+    descriptor: F
+  private static final float IiIII1;
+    descriptor: F
+  private static final float IiiI1;
+    descriptor: F
+  private static final float I1lllI;
+    descriptor: F
+  private static final float lllili;
+    descriptor: F
+  private static final float lllI1i;
+    descriptor: F
+  private int 1liiiI;
+    descriptor: I
+  private static final float Iiiii1;
+    descriptor: F
+  private float i1il1l;
+    descriptor: F
+  private static final int lIiIIl;
+    descriptor: I
+  private static final float il11ii;
+    descriptor: F
+  private static final float 1I1Iii;
+    descriptor: F
+  private long il1lil;
+    descriptor: J
+  private float i1ilI;
+    descriptor: F
+  private static final float 1liIl;
+    descriptor: F
+  private static final float 1I1lII;
+    descriptor: F
+  private static final float llll1;
+    descriptor: F
+  private static final float iIilI;
+    descriptor: F
+  private float ilIl1;
+    descriptor: F
+  private float 1I11l1;
+    descriptor: F
+  private static final float iIl11l;
+    descriptor: F
+  private static final float ilIIIl;
+    descriptor: F
+  private static final float 1llIII;
+    descriptor: F
+  private float IIi11i;
+    descriptor: F
+  private float lIlIii;
+    descriptor: F
+  private static final float I11lII;
+    descriptor: F
+  private static final long I1Ilii;
+    descriptor: J
+  private static final int IIIlil;
+    descriptor: I
+  private float l1iI1;
+    descriptor: F
+  private static final double 1iIi1i;
+    descriptor: D
+  private static final float i11iil;
+    descriptor: F
+  private static final float 1iiiIl;
+    descriptor: F
+  private static final float I1I11l;
+    descriptor: F
+  private static final float IlI1;
+    descriptor: F
+  private float ill11;
+    descriptor: F
+  private static final float 1iiIIi;
+    descriptor: F
+  private float illiIl;
+    descriptor: F
+  private static final float lIl1;
+    descriptor: F
+  private float lI1iI;
+    descriptor: F
+  private float switch iIII(dev.virel.obf.1iII);
+    descriptor: (Ldev/virel/obf/1iII;)F
+
+  private net.minecraft.class_243 synchronized IIiI(net.minecraft.class_243, net.minecraft.class_243, net.minecraft.class_238);
+    descriptor: (Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_238;)Lnet/minecraft/class_243;
+
+  boolean for 1i1I();
+    descriptor: ()Z
+
+  private float class III1(dev.virel.obf.1iII);
+    descriptor: (Ldev/virel/obf/1iII;)F
+
+  private float return I1il(float, float, float);
+    descriptor: (FFF)F
+
+  private net.minecraft.class_243 byte IIiI(net.minecraft.class_243, net.minecraft.class_243, net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_243;)Lnet/minecraft/class_243;
+
+  private void long 1iI1();
+    descriptor: ()V
+
+  private void break IIiI(dev.virel.obf.1iII, dev.virel.obf.II11i, long);
+    descriptor: (Ldev/virel/obf/1iII;Ldev/virel/obf/II11i;J)V
+
+  void final III1(float);
+    descriptor: (F)V
+
+  private int synchronized Iii1(int);
+    descriptor: (I)I
+
+  private static float volatile iIii(float);
+    descriptor: (F)F
+
+  private boolean abstract IIiI(dev.virel.obf.II11i, float);
+    descriptor: (Ldev/virel/obf/II11i;F)Z
+
+  private void strictfp IIiI(boolean, float);
+    descriptor: (ZF)V
+
+  static void short 1I11(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)V
+
+  private void double IIiI(net.minecraft.class_310, dev.virel.obf.1iII, dev.virel.obf.II11i, float);
+    descriptor: (Lnet/minecraft/class_310;Ldev/virel/obf/1iII;Ldev/virel/obf/II11i;F)V
+
+  private void static 1il1();
+    descriptor: ()V
+
+  private dev.virel.obf.III1i int I1II(dev.virel.obf.1iII, dev.virel.obf.II11i, float, float, boolean);
+    descriptor: (Ldev/virel/obf/1iII;Ldev/virel/obf/II11i;FFZ)Ldev/virel/obf/III1i;
+
+  private float return 111(dev.virel.obf.1iII);
+    descriptor: (Ldev/virel/obf/1iII;)F
+
+  private net.minecraft.class_243 double IIiI(net.minecraft.class_310, net.minecraft.class_243, net.minecraft.class_243, net.minecraft.class_1309, dev.virel.obf.1I1I);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_1309;Ldev/virel/obf/1I1I;)Lnet/minecraft/class_243;
+
+  private dev.virel.obf.II11i enum IIiI(net.minecraft.class_310, net.minecraft.class_1309, dev.virel.obf.1I1I, boolean, net.minecraft.class_243, net.minecraft.class_243, net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Ldev/virel/obf/1I1I;ZLnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_243;)Ldev/virel/obf/II11i;
+
+  private net.minecraft.class_243 long IIiI(net.minecraft.class_310, net.minecraft.class_243, net.minecraft.class_243, net.minecraft.class_1309, dev.virel.obf.1I1I, double, float);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_1309;Ldev/virel/obf/1I1I;DF)Lnet/minecraft/class_243;
+
+  private dev.virel.obf.1liI float IIiI(net.minecraft.class_310, dev.virel.obf.1iII, dev.virel.obf.II11i, float, float, float);
+    descriptor: (Lnet/minecraft/class_310;Ldev/virel/obf/1iII;Ldev/virel/obf/II11i;FFF)Ldev/virel/obf/1liI;
+
+  private void for 1i1i();
+    descriptor: ()V
+
+  private float float I1II(dev.virel.obf.1iII);
+    descriptor: (Ldev/virel/obf/1iII;)F
+
+  private float enum I1ii(float, float);
+    descriptor: (FF)F
+
+  private java.util.List<net.minecraft.class_243> native IIiI(net.minecraft.class_243, net.minecraft.class_238);
+    descriptor: (Lnet/minecraft/class_243;Lnet/minecraft/class_238;)Ljava/util/List;
+
+  private float native III1(float, float, float);
+    descriptor: (FFF)F
+
+  private float final IIiI(int, int, int, float, float);
+    descriptor: (IIIFF)F
+
+  boolean protected IIiI(int, double);
+    descriptor: (ID)Z
+
+  void private I1II(float, float);
+    descriptor: (FF)V
+
+  private float class I1ii(dev.virel.obf.1iII);
+    descriptor: (Ldev/virel/obf/1iII;)F
+
+  private boolean volatile l11I(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  float private iIII(float, float, float);
+    descriptor: (FFF)F
+
+  private static boolean int I1II(double, double);
+    descriptor: (DD)Z
+
+  private float public IIiI(dev.virel.obf.1iII);
+    descriptor: (Ldev/virel/obf/1iII;)F
+
+  private boolean double IIiI(net.minecraft.class_310, net.minecraft.class_1309, dev.virel.obf.1I1I);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Ldev/virel/obf/1I1I;)Z
+
+  void enum I1II(net.minecraft.class_310, dev.virel.obf.1iII, boolean, dev.virel.obf.II11i, boolean);
+    descriptor: (Lnet/minecraft/class_310;Ldev/virel/obf/1iII;ZLdev/virel/obf/II11i;Z)V
+
+  private net.minecraft.class_243 private IIiI(net.minecraft.class_243, net.minecraft.class_238);
+    descriptor: (Lnet/minecraft/class_243;Lnet/minecraft/class_238;)Lnet/minecraft/class_243;
+
+  private boolean class IIiI(net.minecraft.class_243, net.minecraft.class_238);
+    descriptor: (Lnet/minecraft/class_243;Lnet/minecraft/class_238;)Z
+
+  dev.virel.obf.II11i transient IIiI(net.minecraft.class_310, net.minecraft.class_1309, dev.virel.obf.1I1I, boolean, net.minecraft.class_243, net.minecraft.class_243, net.minecraft.class_243, boolean);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Ldev/virel/obf/1I1I;ZLnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_243;Z)Ldev/virel/obf/II11i;
+
+  void long I1ii(float);
+    descriptor: (F)V
+
+  private void strictfp IIII(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)V
+
+  private float synchronized IIiI(dev.virel.obf.1iII, float, float);
+    descriptor: (Ldev/virel/obf/1iII;FF)F
+
+  net.minecraft.class_243 short IIiI(net.minecraft.class_243, net.minecraft.class_1309, net.minecraft.class_238);
+    descriptor: (Lnet/minecraft/class_243;Lnet/minecraft/class_1309;Lnet/minecraft/class_238;)Lnet/minecraft/class_243;
+
+  private dev.virel.obf.III1i short IIiI(float, float, float);
+    descriptor: (FFF)Ldev/virel/obf/III1i;
+
+  private float byte IIiI(net.minecraft.class_310, net.minecraft.class_243, net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_243;Lnet/minecraft/class_243;)F
+
+  private float class l11I(float);
+    descriptor: (F)F
+
+  private static float protected iIii(float, float, float);
+    descriptor: (FFF)F
+
+  private static float public iIII(float);
+    descriptor: (F)F
+
+  private float protected I1ii(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)F
+
+  float short III1(float, float);
+    descriptor: (FF)F
+
+  private float protected I1II(float, float);
+    descriptor: (FF)F
+
+  private dev.virel.obf.II11i long IIiI(net.minecraft.class_310, net.minecraft.class_1309, dev.virel.obf.1I1I, boolean, net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Ldev/virel/obf/1I1I;ZLnet/minecraft/class_243;)Ldev/virel/obf/II11i;
+
+  private net.minecraft.class_243 switch IIiI(net.minecraft.class_243, net.minecraft.class_243, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_1309;)Lnet/minecraft/class_243;
+
+  private net.minecraft.class_243 static IIiI(net.minecraft.class_243, net.minecraft.class_238, float, float);
+    descriptor: (Lnet/minecraft/class_243;Lnet/minecraft/class_238;FF)Lnet/minecraft/class_243;
+
+  private dev.virel.obf.III1i long I1ii(dev.virel.obf.1iII, dev.virel.obf.II11i, float, float, boolean);
+    descriptor: (Ldev/virel/obf/1iII;Ldev/virel/obf/II11i;FFZ)Ldev/virel/obf/III1i;
+
+  private void enum IIiI(net.minecraft.class_310, dev.virel.obf.1iII, dev.virel.obf.1liI, float, float, float);
+    descriptor: (Lnet/minecraft/class_310;Ldev/virel/obf/1iII;Ldev/virel/obf/1liI;FFF)V
+
+  private void double IIiI(dev.virel.obf.1iII, float, float, float, float);
+    descriptor: (Ldev/virel/obf/1iII;FFFF)V
+
+  private static float short lI11(float, float, float);
+    descriptor: (FFF)F
+
+  private static int public IIiI(net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_243;)I
+
+  private float static I1II(dev.virel.obf.1iII, float, float, boolean);
+    descriptor: (Ldev/virel/obf/1iII;FFZ)F
+
+  private dev.virel.obf.1Il1 while IIiI(dev.virel.obf.1iII, float, float, float, float, float, float, float, boolean);
+    descriptor: (Ldev/virel/obf/1iII;FFFFFFFZ)Ldev/virel/obf/1Il1;
+
+  private static boolean transient I1II(net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_243;)Z
+
+  private dev.virel.obf.III1i protected IIiI(dev.virel.obf.1iII, dev.virel.obf.II11i, float);
+    descriptor: (Ldev/virel/obf/1iII;Ldev/virel/obf/II11i;F)Ldev/virel/obf/III1i;
+
+  private dev.virel.obf.III1i native IIiI(dev.virel.obf.1iII, dev.virel.obf.II11i, float, float, boolean);
+    descriptor: (Ldev/virel/obf/1iII;Ldev/virel/obf/II11i;FFZ)Ldev/virel/obf/III1i;
+
+  dev.virel.obf.II11i break IIiI(net.minecraft.class_310, net.minecraft.class_1309, dev.virel.obf.1I1I, boolean, boolean);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Ldev/virel/obf/1I1I;ZZ)Ldev/virel/obf/II11i;
+
+  void switch IIiI(net.minecraft.class_310, dev.virel.obf.1iII, boolean, dev.virel.obf.II11i, boolean);
+    descriptor: (Lnet/minecraft/class_310;Ldev/virel/obf/1iII;ZLdev/virel/obf/II11i;Z)V
+
+  static {};
+    descriptor: ()V
+
+  private net.minecraft.class_243 class IIiI(net.minecraft.class_310, net.minecraft.class_1309, dev.virel.obf.1I1I);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Ldev/virel/obf/1I1I;)Lnet/minecraft/class_243;
+
+  private static float private IIiI(java.util.concurrent.ThreadLocalRandom);
+    descriptor: (Ljava/util/concurrent/ThreadLocalRandom;)F
+
+  private boolean private IIiI(dev.virel.obf.1iII);
+    descriptor: (Ldev/virel/obf/1iII;)Z
+
+  private float int IIiI(dev.virel.obf.II11i, float, float);
+    descriptor: (Ldev/virel/obf/II11i;FF)F
+
+  private net.minecraft.class_243 enum IIiI(net.minecraft.class_310, net.minecraft.class_243, net.minecraft.class_243, net.minecraft.class_1309, net.minecraft.class_238, double, float);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_1309;Lnet/minecraft/class_238;DF)Lnet/minecraft/class_243;
+
+  private net.minecraft.class_243 return I1ii(net.minecraft.class_310, net.minecraft.class_243, net.minecraft.class_243, net.minecraft.class_1309, net.minecraft.class_238, double, float);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_1309;Lnet/minecraft/class_238;DF)Lnet/minecraft/class_243;
+
+  void static 1iIl();
+    descriptor: ()V
+
+  net.minecraft.class_243 native I1II(net.minecraft.class_243, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_243;Lnet/minecraft/class_1309;)Lnet/minecraft/class_243;
+
+  private float static IIiI(net.minecraft.class_243, net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_243;Lnet/minecraft/class_243;)F
+
+  void final 1i1l();
+    descriptor: ()V
+
+  private float volatile I1II(int, int, int, float, float);
+    descriptor: (IIIFF)F
+
+  private boolean break IIiI(net.minecraft.class_310, dev.virel.obf.II11i, float, float);
+    descriptor: (Lnet/minecraft/class_310;Ldev/virel/obf/II11i;FF)Z
+
+  private dev.virel.obf.II1 synchronized IIiI(float, float, float, float, float, float);
+    descriptor: (FFFFFF)Ldev/virel/obf/II1;
+
+  private float transient IIiI(java.util.concurrent.ThreadLocalRandom, float, float);
+    descriptor: (Ljava/util/concurrent/ThreadLocalRandom;FF)F
+
+  private float public IIiI(dev.virel.obf.1iII, float, float, boolean);
+    descriptor: (Ldev/virel/obf/1iII;FFZ)F
+
+  private float abstract I1II(dev.virel.obf.1iII, float, boolean);
+    descriptor: (Ldev/virel/obf/1iII;FZ)F
+
+  void native IIiI(int, double);
+    descriptor: (ID)V
+
+  private net.minecraft.class_243 for IIiI(net.minecraft.class_243, net.minecraft.class_243, float, dev.virel.obf.1iII);
+    descriptor: (Lnet/minecraft/class_243;Lnet/minecraft/class_243;FLdev/virel/obf/1iII;)Lnet/minecraft/class_243;
+
+  void byte 1i1I();
+    descriptor: ()V
+
+  private void abstract I1II(float);
+    descriptor: (F)V
+
+  private float class IIiI(float, float, boolean);
+    descriptor: (FFZ)F
+
+  static float float I1il(dev.virel.obf.1iII);
+    descriptor: (Ldev/virel/obf/1iII;)F
+
+  private void transient IIiI(net.minecraft.class_310, dev.virel.obf.1iII, dev.virel.obf.II11i, float, boolean);
+    descriptor: (Lnet/minecraft/class_310;Ldev/virel/obf/1iII;Ldev/virel/obf/II11i;FZ)V
+
+  private float class IIiI(dev.virel.obf.1iII, float, boolean);
+    descriptor: (Ldev/virel/obf/1iII;FZ)F
+
+  private int for IIiI(float, float, float, int, boolean);
+    descriptor: (FFFIZ)I
+
+  private boolean float IIiI(net.minecraft.class_1309, net.minecraft.class_243, dev.virel.obf.1I1I);
+    descriptor: (Lnet/minecraft/class_1309;Lnet/minecraft/class_243;Ldev/virel/obf/1I1I;)Z
+
+  float protected IIiI(net.minecraft.class_310, net.minecraft.class_243, float);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_243;F)F
+
+  static net.minecraft.class_238 float IIiI(net.minecraft.class_238, double);
+    descriptor: (Lnet/minecraft/class_238;D)Lnet/minecraft/class_238;
+
+  private void switch 1iiI();
+    descriptor: ()V
+
+  private void for IIiI(int, java.util.concurrent.ThreadLocalRandom, boolean);
+    descriptor: (ILjava/util/concurrent/ThreadLocalRandom;Z)V
+
+  private static float interface l11I(float, float, float);
+    descriptor: (FFF)F
+
+  dev.virel.obf.II11i class IIiI(net.minecraft.class_310, net.minecraft.class_1309, dev.virel.obf.1I1I, boolean);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Ldev/virel/obf/1I1I;Z)Ldev/virel/obf/II11i;
+
+  static float enum IIiI(float, float);
+    descriptor: (FF)F
+
+  private float double IIiI(net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_243;)F
+
+  private net.minecraft.class_243 return IIiI(net.minecraft.class_243, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_243;Lnet/minecraft/class_1309;)Lnet/minecraft/class_243;
+
+  private float long IIiI(dev.virel.obf.Ill11, int, int, float, float, float, float, float);
+    descriptor: (Ldev/virel/obf/Ill11;IIFFFFF)F
+
+  private net.minecraft.class_243 int I1II(net.minecraft.class_243, net.minecraft.class_238);
+    descriptor: (Lnet/minecraft/class_243;Lnet/minecraft/class_238;)Lnet/minecraft/class_243;
+
+  private dev.virel.obf.1Il1 native IIiI(float, float, float, float, float, boolean);
+    descriptor: (FFFFFZ)Ldev/virel/obf/1Il1;
+
+  private void short IIiI(net.minecraft.class_310, dev.virel.obf.1iII, boolean, dev.virel.obf.II11i, float, long, boolean);
+    descriptor: (Lnet/minecraft/class_310;Ldev/virel/obf/1iII;ZLdev/virel/obf/II11i;FJZ)V
+
+  private float enum IIiI(long);
+    descriptor: (J)F
+
+  private boolean for IIiI(dev.virel.obf.1iII, dev.virel.obf.II11i, float, boolean);
+    descriptor: (Ldev/virel/obf/1iII;Ldev/virel/obf/II11i;FZ)Z
+
+  private float abstract lI11(dev.virel.obf.1iII);
+    descriptor: (Ldev/virel/obf/1iII;)F
+
+  float protected Iii1(float, float);
+    descriptor: (FF)F
+
+  private boolean final I1II(dev.virel.obf.1iII);
+    descriptor: (Ldev/virel/obf/1iII;)Z
+
+  private float float l11I(dev.virel.obf.1iII);
+    descriptor: (Ldev/virel/obf/1iII;)F
+
+  private void int IIiI(net.minecraft.class_310, dev.virel.obf.1iII, boolean, dev.virel.obf.II11i, long, boolean);
+    descriptor: (Lnet/minecraft/class_310;Ldev/virel/obf/1iII;ZLdev/virel/obf/II11i;JZ)V
+
+  private boolean double IIiI(net.minecraft.class_310, net.minecraft.class_243, net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_243;Lnet/minecraft/class_243;)Z
+
+  private float private iIii(dev.virel.obf.1iII);
+    descriptor: (Ldev/virel/obf/1iII;)F
+
+  private void private IIiI(dev.virel.obf.1iII, dev.virel.obf.II11i, float);
+    descriptor: (Ldev/virel/obf/1iII;Ldev/virel/obf/II11i;F)V
+
+  private void private IIiI(net.minecraft.class_310, dev.virel.obf.1iII, float, float);
+    descriptor: (Lnet/minecraft/class_310;Ldev/virel/obf/1iII;FF)V
+
+  boolean while 1i1i();
+    descriptor: ()Z
+
+  float while IIiI(net.minecraft.class_310, net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_243;)F
+
+  private float double Iii1(float, float, float);
+    descriptor: (FFF)F
+
+  private boolean protected IIiI(net.minecraft.class_310, net.minecraft.class_243, net.minecraft.class_243, net.minecraft.class_243, double, float);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_243;DF)Z
+
+  private float while IIiI(dev.virel.obf.1iII, float, float, float);
+    descriptor: (Ldev/virel/obf/1iII;FFF)F
+
+  private dev.virel.obf.II1 short I1ii(float, float, float, float, float, float);
+    descriptor: (FFFFFF)Ldev/virel/obf/II1;
+
+  private net.minecraft.class_243 int I1II(net.minecraft.class_310, net.minecraft.class_243, net.minecraft.class_243, net.minecraft.class_1309, net.minecraft.class_238, double, float);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_1309;Lnet/minecraft/class_238;DF)Lnet/minecraft/class_243;
+
+  private void enum III1(net.minecraft.class_310, long);
+    descriptor: (Lnet/minecraft/class_310;J)V
+
+  private double native IIiI(net.minecraft.class_243, net.minecraft.class_243, net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_243;Lnet/minecraft/class_243;Lnet/minecraft/class_243;)D
+
+  private void class 1ilI();
+    descriptor: ()V
+
+  private void while I1II(int, java.util.concurrent.ThreadLocalRandom);
+    descriptor: (ILjava/util/concurrent/ThreadLocalRandom;)V
+
+  private float double I1II(int);
+    descriptor: (I)F
+
+  private void long 1ill();
+    descriptor: ()V
+
+  private void static IIiI(int, java.util.concurrent.ThreadLocalRandom);
+    descriptor: (ILjava/util/concurrent/ThreadLocalRandom;)V
+
+  private void double IIiI(float, float);
+    descriptor: (FF)V
+
+  float class I1il(float, float);
+    descriptor: (FF)F
+
+  private void static 1ili();
+    descriptor: ()V
+
+  private void strictfp 1ii1();
+    descriptor: ()V
+
+  private net.minecraft.class_243 transient IIiI(net.minecraft.class_310, net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_243;)Lnet/minecraft/class_243;
+
+  private dev.virel.obf.II1 synchronized I1II(float, float, float, float, float, float);
+    descriptor: (FFFFFF)Ldev/virel/obf/II1;
+
+  private void float 1iii();
+    descriptor: ()V
+
+  private float int IIiI(dev.virel.obf.1iII, dev.virel.obf.II11i, java.util.concurrent.ThreadLocalRandom);
+    descriptor: (Ldev/virel/obf/1iII;Ldev/virel/obf/II11i;Ljava/util/concurrent/ThreadLocalRandom;)F
+
+  private net.minecraft.class_243 long IIiI(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Lnet/minecraft/class_243;
+
+  boolean short lliI();
+    descriptor: ()Z
+
+  private dev.virel.obf.1Il1 int IIiI(dev.virel.obf.1iII, float, float, float, float, float);
+    descriptor: (Ldev/virel/obf/1iII;FFFFF)Ldev/virel/obf/1Il1;
+
+  static float native Iii1(dev.virel.obf.1iII);
+    descriptor: (Ldev/virel/obf/1iII;)F
+
+  private float transient I1il(float);
+    descriptor: (F)F
+
+  float double 1i();
+    descriptor: ()F
+
+  void volatile 1iIi();
+    descriptor: ()V
+
+  dev.virel.obf.1I();
+    descriptor: ()V
+
+  private float break lI11(float);
+    descriptor: (F)F
+
+  private double interface IIiI(net.minecraft.class_243, net.minecraft.class_238);
+    descriptor: (Lnet/minecraft/class_243;Lnet/minecraft/class_238;)D
+
+  dev.virel.obf.II11i interface IIiI(net.minecraft.class_310, net.minecraft.class_1309, dev.virel.obf.1I1I, boolean, boolean, net.minecraft.class_243, net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Ldev/virel/obf/1I1I;ZZLnet/minecraft/class_243;Lnet/minecraft/class_243;)Ldev/virel/obf/II11i;
+
+  private boolean public I1ii(dev.virel.obf.1iII);
+    descriptor: (Ldev/virel/obf/1iII;)Z
+
+  dev.virel.obf.II11i enum I1II(net.minecraft.class_310, net.minecraft.class_1309, dev.virel.obf.1I1I, boolean, net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Ldev/virel/obf/1I1I;ZLnet/minecraft/class_243;)Ldev/virel/obf/II11i;
+
+  private void native 1iil();
+    descriptor: ()V
+
+  private dev.virel.obf.II1 short IIiI(dev.virel.obf.1iII, float, float, float, float, boolean, float, float, float, boolean, float, boolean);
+    descriptor: (Ldev/virel/obf/1iII;FFFFZFFFZFZ)Ldev/virel/obf/II1;
+}
+### IIIll
+Compiled from ""
+final class dev.virel.obf.IIIll extends java.lang.Record {
+  private final double 1I1Ill;
+    descriptor: D
+  private final float IIll1l;
+    descriptor: F
+  private final double illlii;
+    descriptor: D
+  private final double 1iI1li;
+    descriptor: D
+  private final net.minecraft.class_243 iliI1l;
+    descriptor: Lnet/minecraft/class_243;
+  private final int I11l1l;
+    descriptor: I
+  private final double lIiI1I;
+    descriptor: D
+  public float interface i1i();
+    descriptor: ()F
+
+  public double while l1I();
+    descriptor: ()D
+
+  public final java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public final int hashCode();
+    descriptor: ()I
+
+  public double interface lil();
+    descriptor: ()D
+
+  public net.minecraft.class_243 class ll();
+    descriptor: ()Lnet/minecraft/class_243;
+
+  private dev.virel.obf.IIIll(int, net.minecraft.class_243, float, double, double, double, double);
+    descriptor: (ILnet/minecraft/class_243;FDDDD)V
+
+  public double synchronized ili();
+    descriptor: ()D
+
+  public int abstract i1l();
+    descriptor: ()I
+
+  public final boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+
+  public double native ii1();
+    descriptor: ()D
+}
+### Iilii
+Compiled from ""
+public final class dev.virel.obf.Iilii extends java.lang.Enum<dev.virel.obf.Iilii> implements dev.virel.obf.1iIi {
+  public static final dev.virel.obf.Iilii 1i1III;
+    descriptor: Ldev/virel/obf/Iilii;
+  public static final dev.virel.obf.Iilii l11lIi;
+    descriptor: Ldev/virel/obf/Iilii;
+  private final boolean IIlll;
+    descriptor: Z
+  private final java.lang.String lilIIi;
+    descriptor: Ljava/lang/String;
+  private final dev.virel.obf.Iilii ll1IiI;
+    descriptor: Ldev/virel/obf/Iilii;
+  private static java.lang.String[] Iii1I;
+    descriptor: [Ljava/lang/String;
+  public static final dev.virel.obf.Iilii I1iiil;
+    descriptor: Ldev/virel/obf/Iilii;
+  public static final dev.virel.obf.Iilii iIi11I;
+    descriptor: Ldev/virel/obf/Iilii;
+  public static final dev.virel.obf.Iilii llI111;
+    descriptor: Ldev/virel/obf/Iilii;
+  private static final dev.virel.obf.Iilii[] IIiIIl;
+    descriptor: [Ldev/virel/obf/Iilii;
+  private static void enum l1l();
+    descriptor: ()V
+
+  static {};
+    descriptor: ()V
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public static dev.virel.obf.Iilii[] values();
+    descriptor: ()[Ldev/virel/obf/Iilii;
+
+  public java.lang.Enum<?> normalizeSettingValue();
+    descriptor: ()Ljava/lang/Enum;
+
+  private static dev.virel.obf.Iilii[] protected iI();
+    descriptor: ()[Ldev/virel/obf/Iilii;
+
+  public static dev.virel.obf.Iilii private iI(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ldev/virel/obf/Iilii;
+
+  private static java.lang.String class l1I(char[], long, int);
+    descriptor: ([CJI)Ljava/lang/String;
+
+  private dev.virel.obf.Iilii(java.lang.String, boolean, dev.virel.obf.Iilii);
+    descriptor: (Ljava/lang/String;ILjava/lang/String;ZLdev/virel/obf/Iilii;)V
+
+  public boolean isSelectableSettingValue();
+    descriptor: ()Z
+}
+### 1llI
+Compiled from ""
+public final class dev.virel.obf.1llI extends java.lang.Enum<dev.virel.obf.1llI> {
+  public static final dev.virel.obf.1llI l1lI1l;
+    descriptor: Ldev/virel/obf/1llI;
+  private static java.lang.String[] l1III1;
+    descriptor: [Ljava/lang/String;
+  public static final dev.virel.obf.1llI IllIiI;
+    descriptor: Ldev/virel/obf/1llI;
+  private static final dev.virel.obf.1llI[] il1li1;
+    descriptor: [Ldev/virel/obf/1llI;
+  private final java.lang.String ililIl;
+    descriptor: Ljava/lang/String;
+  public static final dev.virel.obf.1llI i1lil1;
+    descriptor: Ldev/virel/obf/1llI;
+  private static void final 1II();
+    descriptor: ()V
+
+  public static dev.virel.obf.1llI[] values();
+    descriptor: ()[Ldev/virel/obf/1llI;
+
+  static {};
+    descriptor: ()V
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public static dev.virel.obf.1llI class iI(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ldev/virel/obf/1llI;
+
+  private static dev.virel.obf.1llI[] native iI();
+    descriptor: ()[Ldev/virel/obf/1llI;
+
+  private static java.lang.String float l11(char[], long, int);
+    descriptor: ([CJI)Ljava/lang/String;
+
+  private dev.virel.obf.1llI(java.lang.String);
+    descriptor: (Ljava/lang/String;ILjava/lang/String;)V
+}
+### l1i
+Compiled from ""
+public final class dev.virel.obf.l1i extends java.lang.Enum<dev.virel.obf.l1i> {
+  public static final dev.virel.obf.l1i 1liIll;
+    descriptor: Ldev/virel/obf/l1i;
+  private static final dev.virel.obf.l1i[] l11llI;
+    descriptor: [Ldev/virel/obf/l1i;
+  private final java.lang.String IliII1;
+    descriptor: Ljava/lang/String;
+  public static final dev.virel.obf.l1i Ilii1i;
+    descriptor: Ldev/virel/obf/l1i;
+  public static final dev.virel.obf.l1i 1II1lI;
+    descriptor: Ldev/virel/obf/l1i;
+  private static java.lang.String[] lii11l;
+    descriptor: [Ljava/lang/String;
+  public static final dev.virel.obf.l1i l1I1;
+    descriptor: Ldev/virel/obf/l1i;
+  public static dev.virel.obf.l1i for iI(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ldev/virel/obf/l1i;
+
+  private static dev.virel.obf.l1i[] switch iI();
+    descriptor: ()[Ldev/virel/obf/l1i;
+
+  private static void volatile 1Ii();
+    descriptor: ()V
+
+  private dev.virel.obf.l1i(java.lang.String);
+    descriptor: (Ljava/lang/String;ILjava/lang/String;)V
+
+  static {};
+    descriptor: ()V
+
+  private static java.lang.String protected 1II(char[], long, int);
+    descriptor: ([CJI)Ljava/lang/String;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public static dev.virel.obf.l1i[] values();
+    descriptor: ()[Ldev/virel/obf/l1i;
+}
+### IiIlI
+Compiled from ""
+final class dev.virel.obf.IiIlI extends java.lang.Enum<dev.virel.obf.IiIlI> {
+  public static final dev.virel.obf.IiIlI il1lIi;
+    descriptor: Ldev/virel/obf/IiIlI;
+  public static final dev.virel.obf.IiIlI ll1lI;
+    descriptor: Ldev/virel/obf/IiIlI;
+  public static final dev.virel.obf.IiIlI ll111i;
+    descriptor: Ldev/virel/obf/IiIlI;
+  private static java.lang.String[] li1lIl;
+    descriptor: [Ljava/lang/String;
+  private static final dev.virel.obf.IiIlI[] l11lil;
+    descriptor: [Ldev/virel/obf/IiIlI;
+  private final dev.virel.obf.iI1l il1I1l;
+    descriptor: Ldev/virel/obf/iI1l;
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public static dev.virel.obf.IiIlI[] values();
+    descriptor: ()[Ldev/virel/obf/IiIlI;
+
+  private static dev.virel.obf.IiIlI[] interface iI();
+    descriptor: ()[Ldev/virel/obf/IiIlI;
+
+  static {};
+    descriptor: ()V
+
+  private dev.virel.obf.IiIlI(dev.virel.obf.iI1l);
+    descriptor: (Ljava/lang/String;ILdev/virel/obf/iI1l;)V
+
+  private static void private l11();
+    descriptor: ()V
+
+  public static dev.virel.obf.IiIlI final iI(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ldev/virel/obf/IiIlI;
+
+  private static java.lang.String protected iiI(char[], long, int);
+    descriptor: ([CJI)Ljava/lang/String;
+}
+### I1iil
+Compiled from ""
+final class dev.virel.obf.I1iil extends java.lang.Record {
+  private final float Iliill;
+    descriptor: F
+  private final float ii11li;
+    descriptor: F
+  public float private I1();
+    descriptor: ()F
+
+  public final boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+
+  private dev.virel.obf.I1iil(float, float);
+    descriptor: (FF)V
+
+  public final int hashCode();
+    descriptor: ()I
+
+  public float final ilI();
+    descriptor: ()F
+
+  public final java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+}
+### Ill11
+Compiled from ""
+final class dev.virel.obf.Ill11 {
+  private float 1liIi1;
+    descriptor: F
+  private float ll1ll;
+    descriptor: F
+  private float ilii;
+    descriptor: F
+  private int Il11iI;
+    descriptor: I
+  private int 1I1iIi;
+    descriptor: I
+  private float il1i;
+    descriptor: F
+  private float 1I1lll;
+    descriptor: F
+  private void abstract 1iII();
+    descriptor: ()V
+
+  private dev.virel.obf.Ill11();
+    descriptor: ()V
+}
+### liiI
+Compiled from ""
+public final class dev.virel.obf.liiI extends dev.virel.obf.Ii11i {
+  private float iill1l;
+    descriptor: F
+  private final dev.virel.obf.I1Iil<dev.virel.obf.IlilI> liIili;
+    descriptor: Ldev/virel/obf/I1Iil;
+  private static final float 1I11l;
+    descriptor: F
+  private float IIil1i;
+    descriptor: F
+  private static final float i111li;
+    descriptor: F
+  private final dev.virel.obf.Ilii1 I1i1ii;
+    descriptor: Ldev/virel/obf/Ilii1;
+  private final dev.virel.obf.Ilii1 Iliiil;
+    descriptor: Ldev/virel/obf/Ilii1;
+  private float Ililii;
+    descriptor: F
+  private static final float il1iII;
+    descriptor: F
+  private static final float 1iI1l1;
+    descriptor: F
+  private final dev.virel.obf.I1Iil<dev.virel.obf.Ilil> l11ll1;
+    descriptor: Ldev/virel/obf/I1Iil;
+  private final dev.virel.obf.i1li IiIill;
+    descriptor: Ldev/virel/obf/i1li;
+  private static final float iIiliI;
+    descriptor: F
+  private static final float 1I1II;
+    descriptor: F
+  private int 1Ill1;
+    descriptor: I
+  private final dev.virel.obf.1I Il11li;
+    descriptor: Ldev/virel/obf/1I;
+  private final dev.virel.obf.i1li lIiii1;
+    descriptor: Ldev/virel/obf/i1li;
+  private final dev.virel.obf.i1li Il1Il;
+    descriptor: Ldev/virel/obf/i1li;
+  private static final float llI1l1;
+    descriptor: F
+  private boolean 1ill1I;
+    descriptor: Z
+  private final dev.virel.obf.l IiIii;
+    descriptor: Ldev/virel/obf/l;
+  private net.minecraft.class_1309 lIil1i;
+    descriptor: Lnet/minecraft/class_1309;
+  private static final java.util.List<dev.virel.obf.Iil1i> liII1l;
+    descriptor: Ljava/util/List;
+  private final dev.virel.obf.1II IlIlil;
+    descriptor: Ldev/virel/obf/1II;
+  private static final float l1iIl;
+    descriptor: F
+  private static final double ilIII1;
+    descriptor: D
+  private final dev.virel.obf.l il1l1;
+    descriptor: Ldev/virel/obf/l;
+  private double iIIlI1;
+    descriptor: D
+  private int lllIlI;
+    descriptor: I
+  private final dev.virel.obf.i1li Illll1;
+    descriptor: Ldev/virel/obf/i1li;
+  private boolean ii1Iii;
+    descriptor: Z
+  private static final java.lang.String 1llil;
+    descriptor: Ljava/lang/String;
+  private float I1IiIl;
+    descriptor: F
+  private final dev.virel.obf.Ilii1 1l1ll;
+    descriptor: Ldev/virel/obf/Ilii1;
+  private final dev.virel.obf.l l1IIil;
+    descriptor: Ldev/virel/obf/l;
+  private static final float Iii1i1;
+    descriptor: F
+  private static final float IIii1;
+    descriptor: F
+  private static final int l1il;
+    descriptor: I
+  private static final java.lang.String lI1iiI;
+    descriptor: Ljava/lang/String;
+  private final dev.virel.obf.Ilii1 Ill111;
+    descriptor: Ldev/virel/obf/Ilii1;
+  private final dev.virel.obf.i1li 111iI;
+    descriptor: Ldev/virel/obf/i1li;
+  private final dev.virel.obf.Ilii1 1iIii;
+    descriptor: Ldev/virel/obf/Ilii1;
+  private final dev.virel.obf.Ilii1 l11iI1;
+    descriptor: Ldev/virel/obf/Ilii1;
+  private static final float 1i1111;
+    descriptor: F
+  private static java.lang.String[] lI1III;
+    descriptor: [Ljava/lang/String;
+  private double illl11;
+    descriptor: D
+  private static final double lIi1lI;
+    descriptor: D
+  private static final float lIlil;
+    descriptor: F
+  private double Ii1iIl;
+    descriptor: D
+  private float l1IIII;
+    descriptor: F
+  private static final double I11iIl;
+    descriptor: D
+  private final dev.virel.obf.i1li iill;
+    descriptor: Ldev/virel/obf/i1li;
+  private long IlIili;
+    descriptor: J
+  private double iilili;
+    descriptor: D
+  private final dev.virel.obf.i1li I1iI1;
+    descriptor: Ldev/virel/obf/i1li;
+  private static final float 1liI1i;
+    descriptor: F
+  private final dev.virel.obf.lIIi 1i11II;
+    descriptor: Ldev/virel/obf/lIIi;
+  private final dev.virel.obf.l lIill;
+    descriptor: Ldev/virel/obf/l;
+  private final dev.virel.obf.Ilii1 il11Ii;
+    descriptor: Ldev/virel/obf/Ilii1;
+  private static final float 1IlIIl;
+    descriptor: F
+  private final dev.virel.obf.I1Iil<dev.virel.obf.I1I1l> lIll;
+    descriptor: Ldev/virel/obf/I1Iil;
+  private final dev.virel.obf.i1li Ii1li;
+    descriptor: Ldev/virel/obf/i1li;
+  private final dev.virel.obf.l iIl1li;
+    descriptor: Ldev/virel/obf/l;
+  private static final float Ilii;
+    descriptor: F
+  private static final float lii1II;
+    descriptor: F
+  private float lI11I1;
+    descriptor: F
+  private double IIIli1;
+    descriptor: D
+  private static final java.lang.String ili1il;
+    descriptor: Ljava/lang/String;
+  private final dev.virel.obf.Ilii1 llIIii;
+    descriptor: Ldev/virel/obf/Ilii1;
+  private static final float li1I1I;
+    descriptor: F
+  public boolean break 1i11();
+    descriptor: ()Z
+
+  private net.minecraft.class_243 float I1II(float, float);
+    descriptor: (FF)Lnet/minecraft/class_243;
+
+  public void public ili1();
+    descriptor: ()V
+
+  private boolean native I1ii(net.minecraft.class_746);
+    descriptor: (Lnet/minecraft/class_746;)Z
+
+  private boolean final iIIl(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  private boolean transient IIiI(net.minecraft.class_310, net.minecraft.class_3966, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_3966;Lnet/minecraft/class_1309;)Z
+
+  private boolean return lI11(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private boolean float iiiI(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private float for iiiI(float, float, float);
+    descriptor: (FFF)F
+
+  private boolean strictfp i1Ii(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private dev.virel.obf.II11i final IIiI(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Ldev/virel/obf/II11i;
+
+  private boolean for iiil(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  private boolean float l111(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private double byte I1II(net.minecraft.class_1799);
+    descriptor: (Lnet/minecraft/class_1799;)D
+
+  private boolean native iiII(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  private static java.lang.String while 1i1I(char[], long, int);
+    descriptor: ([CJI)Ljava/lang/String;
+
+  public float double 111(float);
+    descriptor: (F)F
+
+  private boolean while I1ii(double, double, double, double, double, double);
+    descriptor: (DDDDDD)Z
+
+  public dev.virel.obf.liiI();
+    descriptor: ()V
+
+  public void short iIii(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)V
+
+  static {};
+    descriptor: ()V
+
+  public void transient ilii();
+    descriptor: ()V
+
+  public void native iI(net.minecraft.class_332, int, int, float);
+    descriptor: (Lnet/minecraft/class_332;IIF)V
+
+  private net.minecraft.class_1309 class I1ii(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Lnet/minecraft/class_1309;
+
+  private boolean abstract I1II(net.minecraft.class_310, net.minecraft.class_243, net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_243;Lnet/minecraft/class_243;)Z
+
+  private void byte IIii(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)V
+
+  private dev.virel.obf.1I1I float IIiI();
+    descriptor: ()Ldev/virel/obf/1I1I;
+
+  public float strictfp iiiI(float);
+    descriptor: (F)F
+
+  private float volatile IIiI(net.minecraft.class_310, net.minecraft.class_1309, dev.virel.obf.II11i);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Ldev/virel/obf/II11i;)F
+
+  public boolean strictfp I1il(net.minecraft.class_1297);
+    descriptor: (Lnet/minecraft/class_1297;)Z
+
+  private net.minecraft.class_3966 switch IIiI(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Lnet/minecraft/class_3966;
+
+  private boolean int 1I1I(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  private void transient I1ii(net.minecraft.class_310, boolean);
+    descriptor: (Lnet/minecraft/class_310;Z)V
+
+  private void switch IiiI(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)V
+
+  private boolean byte l11I(net.minecraft.class_1799);
+    descriptor: (Lnet/minecraft/class_1799;)Z
+
+  private void public 1lii();
+    descriptor: ()V
+
+  private boolean native III1(net.minecraft.class_746);
+    descriptor: (Lnet/minecraft/class_746;)Z
+
+  private void abstract 1lI1();
+    descriptor: ()V
+
+  private double strictfp 1i1I();
+    descriptor: ()D
+
+  private dev.virel.obf.1iII int IIiI(net.minecraft.class_310, net.minecraft.class_1309, dev.virel.obf.II11i);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Ldev/virel/obf/II11i;)Ldev/virel/obf/1iII;
+
+  private net.minecraft.class_243 byte I1II(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Lnet/minecraft/class_243;
+
+  private boolean static IIiI(net.minecraft.class_746, float);
+    descriptor: (Lnet/minecraft/class_746;F)Z
+
+  private boolean transient 1liI();
+    descriptor: ()Z
+
+  private boolean for iiii(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  private boolean volatile I1II(net.minecraft.class_746);
+    descriptor: (Lnet/minecraft/class_746;)Z
+
+  private boolean protected 1I11(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  private void while 1lIl();
+    descriptor: ()V
+
+  public void final iI11(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)V
+
+  public void break ilil();
+    descriptor: ()V
+
+  private static void short 1lil();
+    descriptor: ()V
+
+  private boolean short IIiI(dev.virel.obf.I1iII, dev.virel.obf.I1iII);
+    descriptor: (Ldev/virel/obf/I1iII;Ldev/virel/obf/I1iII;)Z
+
+  private boolean float 1i11(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  private double public I1II(dev.virel.obf.l);
+    descriptor: (Ldev/virel/obf/l;)D
+
+  protected boolean transient ii1l();
+    descriptor: ()Z
+
+  private boolean enum IIiI(net.minecraft.class_310, net.minecraft.class_1309, net.minecraft.class_3966, net.minecraft.class_243, double);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Lnet/minecraft/class_3966;Lnet/minecraft/class_243;D)Z
+
+  private boolean byte iIil(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private dev.virel.obf.I1iII float IIiI(net.minecraft.class_243, net.minecraft.class_1309, dev.virel.obf.II11i);
+    descriptor: (Lnet/minecraft/class_243;Lnet/minecraft/class_1309;Ldev/virel/obf/II11i;)Ldev/virel/obf/I1iII;
+
+  private boolean while iiI1(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private double for 1liI();
+    descriptor: ()D
+
+  private void class 1liI();
+    descriptor: ()V
+
+  public void final I1II(float, float, float, float);
+    descriptor: (FFFF)V
+
+  private float float IIiI(double);
+    descriptor: (D)F
+
+  private dev.virel.obf.II11i short IIiI(net.minecraft.class_310, net.minecraft.class_1309, boolean);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Z)Ldev/virel/obf/II11i;
+
+  private float short 111(float, float, float);
+    descriptor: (FFF)F
+
+  private double class IIiI(dev.virel.obf.l);
+    descriptor: (Ldev/virel/obf/l;)D
+}
+### il1I
+Compiled from ""
+public final class dev.virel.obf.il1I extends dev.virel.obf.Ii11i {
+  private boolean i11I;
+    descriptor: Z
+  private static final long l1ii1i;
+    descriptor: J
+  private float ilIll;
+    descriptor: F
+  private final dev.virel.obf.Ilii1 lilill;
+    descriptor: Ldev/virel/obf/Ilii1;
+  private net.minecraft.class_2596<?> lI1Iil;
+    descriptor: Lnet/minecraft/class_2596;
+  private static final int Ili1il;
+    descriptor: I
+  private static final double 1llI;
+    descriptor: D
+  private int 1lIlli;
+    descriptor: I
+  private final dev.virel.obf.i1li i1iI1i;
+    descriptor: Ldev/virel/obf/i1li;
+  private long ll1111;
+    descriptor: J
+  private dev.virel.obf.IiI1i lliI;
+    descriptor: Ldev/virel/obf/IiI1i;
+  private dev.virel.obf.lIiI ll1l11;
+    descriptor: Ldev/virel/obf/lIiI;
+  private boolean liIlIl;
+    descriptor: Z
+  private boolean I1Il1l;
+    descriptor: Z
+  private net.minecraft.class_746 iIII;
+    descriptor: Lnet/minecraft/class_746;
+  private java.lang.Object l11Il1;
+    descriptor: Ljava/lang/Object;
+  private final dev.virel.obf.Ilii1 liiil1;
+    descriptor: Ldev/virel/obf/Ilii1;
+  private float iII1ii;
+    descriptor: F
+  private net.minecraft.class_239 1i11I1;
+    descriptor: Lnet/minecraft/class_239;
+  private boolean 1li11;
+    descriptor: Z
+  private boolean lI1lll;
+    descriptor: Z
+  private final dev.virel.obf.Ilii1 l11Il;
+    descriptor: Ldev/virel/obf/Ilii1;
+  private long lII1II;
+    descriptor: J
+  private boolean IiI;
+    descriptor: Z
+  private boolean i1l1il;
+    descriptor: Z
+  private java.util.function.Consumer<java.lang.Boolean> 1lII1l;
+    descriptor: Ljava/util/function/Consumer;
+  private boolean 1IiI1l;
+    descriptor: Z
+  private int lil111;
+    descriptor: I
+  private final dev.virel.obf.i1li Ilili;
+    descriptor: Ldev/virel/obf/i1li;
+  private int IIiilI;
+    descriptor: I
+  private final dev.virel.obf.i1li iiIII1;
+    descriptor: Ldev/virel/obf/i1li;
+  private float I1IlIi;
+    descriptor: F
+  private static java.lang.String[] iIl11;
+    descriptor: [Ljava/lang/String;
+  private static final long liIiiI;
+    descriptor: J
+  private long 1iiIil;
+    descriptor: J
+  private final dev.virel.obf.1I IiiIIi;
+    descriptor: Ldev/virel/obf/1I;
+  private long i1111;
+    descriptor: J
+  private boolean l11I1i;
+    descriptor: Z
+  private static final long l1ill1;
+    descriptor: J
+  private java.lang.Object lIIllI;
+    descriptor: Ljava/lang/Object;
+  private static final double I1ii1I;
+    descriptor: D
+  private final dev.virel.obf.i1li iiillI;
+    descriptor: Ldev/virel/obf/i1li;
+  private final dev.virel.obf.Ilii1 lillii;
+    descriptor: Ldev/virel/obf/Ilii1;
+  private final dev.virel.obf.i1li IiiiI1;
+    descriptor: Ldev/virel/obf/i1li;
+  private final dev.virel.obf.i1li 1i1ii;
+    descriptor: Ldev/virel/obf/i1li;
+  private net.minecraft.class_746 l1I1I;
+    descriptor: Lnet/minecraft/class_746;
+  private static final double 1iII;
+    descriptor: D
+  private final dev.virel.obf.i1li 1lIIii;
+    descriptor: Ldev/virel/obf/i1li;
+  private static final long IlIil1;
+    descriptor: J
+  private long liIl1;
+    descriptor: J
+  private static final int i1iIil;
+    descriptor: I
+  private boolean i1ii1;
+    descriptor: Z
+  private long Il1i1;
+    descriptor: J
+  private static final double Iiiil;
+    descriptor: D
+  private final dev.virel.obf.Ilii1 iII1ll;
+    descriptor: Ldev/virel/obf/Ilii1;
+  private double i1illi;
+    descriptor: D
+  private static final double lIlIil;
+    descriptor: D
+  private final dev.virel.obf.i1li 1lIl1l;
+    descriptor: Ldev/virel/obf/i1li;
+  private static final double lillil;
+    descriptor: D
+  private float lIlIl;
+    descriptor: F
+  private final dev.virel.obf.I1Iil<dev.virel.obf.I1Il> i1I1II;
+    descriptor: Ldev/virel/obf/I1Iil;
+  private int lli1i;
+    descriptor: I
+  private static final double Iil1Il;
+    descriptor: D
+  private boolean lIli11;
+    descriptor: Z
+  private float liilll;
+    descriptor: F
+  private final dev.virel.obf.Ilii1 li1l;
+    descriptor: Ldev/virel/obf/Ilii1;
+  private net.minecraft.class_1309 ii;
+    descriptor: Lnet/minecraft/class_1309;
+  private int I11lil;
+    descriptor: I
+  private boolean l1I11;
+    descriptor: Z
+  private final dev.virel.obf.i1li iII1l;
+    descriptor: Ldev/virel/obf/i1li;
+  private net.minecraft.class_1309 1iI1I;
+    descriptor: Lnet/minecraft/class_1309;
+  private long iI1lI1;
+    descriptor: J
+  private dev.virel.obf.IIIIl 1iIIil;
+    descriptor: Ldev/virel/obf/IIIIl;
+  private final dev.virel.obf.i1li llIliI;
+    descriptor: Ldev/virel/obf/i1li;
+  private double 1II1;
+    descriptor: D
+  private static final double II11l;
+    descriptor: D
+  private final dev.virel.obf.I1Iil<dev.virel.obf.iI1l> li11;
+    descriptor: Ldev/virel/obf/I1Iil;
+  private float 1i1Il;
+    descriptor: F
+  private final dev.virel.obf.I1Iil<dev.virel.obf.I1iIl> III1II;
+    descriptor: Ldev/virel/obf/I1Iil;
+  private final dev.virel.obf.I1Iil<dev.virel.obf.IlIli> 1Ii;
+    descriptor: Ldev/virel/obf/I1Iil;
+  private boolean l111ll;
+    descriptor: Z
+  private boolean float 1lI1(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  private boolean synchronized I1iI(net.minecraft.class_746);
+    descriptor: (Lnet/minecraft/class_746;)Z
+
+  private void protected II1lI(net.minecraft.class_310, java.lang.Boolean);
+    descriptor: (Lnet/minecraft/class_310;Ljava/lang/Boolean;)V
+
+  private net.minecraft.class_3966 return II1lI(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Lnet/minecraft/class_3966;
+
+  private void private I1II(long, boolean, dev.virel.obf.IiI1i, long, long);
+    descriptor: (JZLdev/virel/obf/IiI1i;JJ)V
+
+  private net.minecraft.class_243 synchronized I1ii(net.minecraft.class_310, net.minecraft.class_1309, net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Lnet/minecraft/class_243;)Lnet/minecraft/class_243;
+
+  private boolean double I1i(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  public void public ili1();
+    descriptor: ()V
+
+  protected boolean transient ii1l();
+    descriptor: ()Z
+
+  private boolean final l1i1(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  public void final iI11(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)V
+
+  private boolean abstract II1lI();
+    descriptor: ()Z
+
+  private boolean int i1I(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  public boolean double II1Il();
+    descriptor: ()Z
+
+  private boolean transient i1l1(net.minecraft.class_746);
+    descriptor: (Lnet/minecraft/class_746;)Z
+
+  private dev.virel.obf.1I1I class I1II(net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_1309;)Ldev/virel/obf/1I1I;
+
+  private boolean static i1Il(net.minecraft.class_310, int);
+    descriptor: (Lnet/minecraft/class_310;I)Z
+
+  private boolean float 111I(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private boolean static I1II(net.minecraft.class_310, net.minecraft.class_1309, int, boolean);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;IZ)Z
+
+  private boolean long i1ii(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private void switch II1iI();
+    descriptor: ()V
+
+  private boolean int 1lll(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  private float enum II1Il();
+    descriptor: ()F
+
+  private void int i1Ii(net.minecraft.class_310, long);
+    descriptor: (Lnet/minecraft/class_310;J)V
+
+  private void private I1il(long);
+    descriptor: (J)V
+
+  private boolean volatile i1ll(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private void private I1II(java.lang.Boolean);
+    descriptor: (Ljava/lang/Boolean;)V
+
+  private int short II1lI(net.minecraft.class_1799, java.lang.String);
+    descriptor: (Lnet/minecraft/class_1799;Ljava/lang/String;)I
+
+  private void int I1li(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)V
+
+  private void private I1ll(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)V
+
+  private float interface I1II(net.minecraft.class_310, net.minecraft.class_1309, dev.virel.obf.II11i);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Ldev/virel/obf/II11i;)F
+
+  private void class i1Il(net.minecraft.class_310, long);
+    descriptor: (Lnet/minecraft/class_310;J)V
+
+  private boolean float I1Ii(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private dev.virel.obf.1I1I volatile I1ii(net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_1309;)Ldev/virel/obf/1I1I;
+
+  private boolean abstract I1II(net.minecraft.class_310, net.minecraft.class_1309, int, int, boolean);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;IIZ)Z
+
+  public void for II1il();
+    descriptor: ()V
+
+  private boolean class I1lI(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  public void enum II1Ii(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)V
+
+  private net.minecraft.class_243 long I1ii(net.minecraft.class_243, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_243;Lnet/minecraft/class_1309;)Lnet/minecraft/class_243;
+
+  private void public li1l(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)V
+
+  private dev.virel.obf.1iII transient I1II(net.minecraft.class_310, net.minecraft.class_1309, dev.virel.obf.II11i);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Ldev/virel/obf/II11i;)Ldev/virel/obf/1iII;
+
+  public void short iIii(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)V
+
+  private void while lI11(net.minecraft.class_310, boolean);
+    descriptor: (Lnet/minecraft/class_310;Z)V
+
+  private boolean private i1(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  private void abstract i1l1(net.minecraft.class_310, long);
+    descriptor: (Lnet/minecraft/class_310;J)V
+
+  private boolean native I1il(double, double, double, double, double, double);
+    descriptor: (DDDDDD)Z
+
+  private dev.virel.obf.II11i abstract I1II(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Ldev/virel/obf/II11i;
+
+  private void transient II1lI();
+    descriptor: ()V
+
+  private boolean private I1Il(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private boolean float I11(net.minecraft.class_746);
+    descriptor: (Lnet/minecraft/class_746;)Z
+
+  private boolean double I1ii(net.minecraft.class_310, net.minecraft.class_1309, boolean);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Z)Z
+
+  private net.minecraft.class_243 double I1il(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Lnet/minecraft/class_243;
+
+  private dev.virel.obf.lIiI short I1ii(net.minecraft.class_746);
+    descriptor: (Lnet/minecraft/class_746;)Ldev/virel/obf/lIiI;
+
+  public float float i1Il(float);
+    descriptor: (F)F
+
+  private boolean protected lI1l(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private static void byte II1li();
+    descriptor: ()V
+
+  private double native I1II(dev.virel.obf.11lI);
+    descriptor: (Ldev/virel/obf/11lI;)D
+
+  private boolean public I1ii(net.minecraft.class_310, net.minecraft.class_1309, int, int, boolean);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;IIZ)Z
+
+  private boolean while i1Ii(net.minecraft.class_746);
+    descriptor: (Lnet/minecraft/class_746;)Z
+
+  private boolean native i1il(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private boolean public I1II(net.minecraft.class_310, net.minecraft.class_1309, net.minecraft.class_3966);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Lnet/minecraft/class_3966;)Z
+
+  private void switch I1iI(net.minecraft.class_310, long);
+    descriptor: (Lnet/minecraft/class_310;J)V
+
+  public void onPacketSent(net.minecraft.class_2596<?>);
+    descriptor: (Lnet/minecraft/class_2596;)V
+
+  private float short i1Il(float, float, float);
+    descriptor: (FFF)F
+
+  private boolean while I1ii(net.minecraft.class_310, net.minecraft.class_1309, int);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;I)Z
+
+  private boolean transient I1il(net.minecraft.class_310, boolean);
+    descriptor: (Lnet/minecraft/class_310;Z)Z
+
+  private boolean protected II1lI(net.minecraft.class_310, net.minecraft.class_3966, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_3966;Lnet/minecraft/class_1309;)Z
+
+  private boolean interface I1ii(net.minecraft.class_310, boolean);
+    descriptor: (Lnet/minecraft/class_310;Z)Z
+
+  private static java.lang.String float II1lI(char[], long, int);
+    descriptor: ([CJI)Ljava/lang/String;
+
+  private boolean class 1llI(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  private boolean transient II1Il(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  private float short i1Ii(float, float, float);
+    descriptor: (FFF)F
+
+  private boolean for lI11(net.minecraft.class_746);
+    descriptor: (Lnet/minecraft/class_746;)Z
+
+  private boolean volatile I1ii(dev.virel.obf.11lI, dev.virel.obf.11lI);
+    descriptor: (Ldev/virel/obf/11lI;Ldev/virel/obf/11lI;)Z
+
+  public void long I1ii(float, float, float, float);
+    descriptor: (FFFF)V
+
+  private boolean native II1Ii(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  private boolean private I1l(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private void strictfp I1il(net.minecraft.class_746);
+    descriptor: (Lnet/minecraft/class_746;)V
+
+  private boolean public II1lI(net.minecraft.class_310, net.minecraft.class_1309, net.minecraft.class_3966);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Lnet/minecraft/class_3966;)Z
+
+  private boolean public I1I(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private int abstract II1lI(net.minecraft.class_310, dev.virel.obf.lIiI);
+    descriptor: (Lnet/minecraft/class_310;Ldev/virel/obf/lIiI;)I
+
+  private boolean strictfp I1II(dev.virel.obf.11lI, dev.virel.obf.11lI);
+    descriptor: (Ldev/virel/obf/11lI;Ldev/virel/obf/11lI;)Z
+
+  private int synchronized I1II(net.minecraft.class_310, dev.virel.obf.lIiI, boolean);
+    descriptor: (Lnet/minecraft/class_310;Ldev/virel/obf/lIiI;Z)I
+
+  private boolean abstract I1II(net.minecraft.class_310, dev.virel.obf.lIiI, boolean);
+    descriptor: (Lnet/minecraft/class_310;Ldev/virel/obf/lIiI;Z)Z
+
+  private boolean for i(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private boolean while 1ll1(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  private boolean for 1lli(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  private boolean public I1ii(net.minecraft.class_310, net.minecraft.class_3966, int, java.util.function.Consumer<java.lang.Boolean>);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_3966;ILjava/util/function/Consumer;)Z
+
+  static {};
+    descriptor: ()V
+
+  private boolean interface i11(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private void return 1lil(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)V
+
+  private void short I1ii(java.lang.Boolean);
+    descriptor: (Ljava/lang/Boolean;)V
+
+  private boolean while I1il(net.minecraft.class_310, net.minecraft.class_243, net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_243;Lnet/minecraft/class_243;)Z
+
+  private int private II1lI(net.minecraft.class_310, dev.virel.obf.lIiI, boolean);
+    descriptor: (Lnet/minecraft/class_310;Ldev/virel/obf/lIiI;Z)I
+
+  private boolean while lI1I(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  public boolean long II1Il(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private net.minecraft.class_243 strictfp I1il(float, float);
+    descriptor: (FF)Lnet/minecraft/class_243;
+
+  private void enum I11(net.minecraft.class_310, long);
+    descriptor: (Lnet/minecraft/class_310;J)V
+
+  private boolean long i1li(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  public boolean public i1Il(net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_1309;)Z
+
+  public boolean switch i1II(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private boolean volatile 1i1(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  private boolean protected 1111(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private boolean strictfp 1I1(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  private boolean break I1II(net.minecraft.class_310, net.minecraft.class_3966, java.util.function.Consumer<java.lang.Boolean>);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_3966;Ljava/util/function/Consumer;)Z
+
+  public boolean float II1Ii(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private void native II1Il(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)V
+
+  private boolean int II1lI(net.minecraft.class_310, int);
+    descriptor: (Lnet/minecraft/class_310;I)Z
+
+  private dev.virel.obf.lIiI float I1II(net.minecraft.class_746);
+    descriptor: (Lnet/minecraft/class_746;)Ldev/virel/obf/lIiI;
+
+  private static net.minecraft.class_243 return II1lI(net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_1309;)Lnet/minecraft/class_243;
+
+  private dev.virel.obf.II11i final I1II(net.minecraft.class_310, net.minecraft.class_1309, boolean);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Z)Ldev/virel/obf/II11i;
+
+  private int enum II1lI(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)I
+
+  private double volatile II1Il();
+    descriptor: ()D
+
+  public dev.virel.obf.il1I();
+    descriptor: ()V
+
+  private int enum II1lI(net.minecraft.class_1799, dev.virel.obf.lIiI, boolean);
+    descriptor: (Lnet/minecraft/class_1799;Ldev/virel/obf/lIiI;Z)I
+
+  private boolean transient lI1i(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private boolean volatile II1lI(net.minecraft.class_310, net.minecraft.class_1309, dev.virel.obf.lIiI);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Ldev/virel/obf/lIiI;)Z
+
+  private double long I1il(net.minecraft.class_746);
+    descriptor: (Lnet/minecraft/class_746;)D
+
+  private boolean int II1lI(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private boolean native I1II(net.minecraft.class_310, net.minecraft.class_1309, int);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;I)Z
+
+  private static java.lang.String class II1lI(net.minecraft.class_5321);
+    descriptor: (Lnet/minecraft/class_5321;)Ljava/lang/String;
+
+  private void while II1ii();
+    descriptor: ()V
+
+  private boolean long I1II(net.minecraft.class_2824);
+    descriptor: (Lnet/minecraft/class_2824;)Z
+
+  private double short I1ii(net.minecraft.class_746);
+    descriptor: (Lnet/minecraft/class_746;)D
+
+  public void native iI(net.minecraft.class_332, int, int, float);
+    descriptor: (Lnet/minecraft/class_332;IIF)V
+
+  private long native II1Il();
+    descriptor: ()J
+
+  private boolean return i1Il(net.minecraft.class_746);
+    descriptor: (Lnet/minecraft/class_746;)Z
+
+  private net.minecraft.class_3966 int I1II(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Lnet/minecraft/class_3966;
+
+  private boolean while l(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private boolean while I(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private boolean int I1II(net.minecraft.class_310, net.minecraft.class_1309, boolean);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Z)Z
+
+  private net.minecraft.class_1309 private lI11(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Lnet/minecraft/class_1309;
+
+  private float public lI11(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)F
+
+  private boolean native I1il(net.minecraft.class_310, long);
+    descriptor: (Lnet/minecraft/class_310;J)Z
+
+  public void volatile iiiI(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)V
+
+  private boolean long 1iI(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  public java.lang.String interface iIii();
+    descriptor: ()Ljava/lang/String;
+
+  public void onPacketSendQueued(net.minecraft.class_2596<?>);
+    descriptor: (Lnet/minecraft/class_2596;)V
+
+  private boolean static 1ll1();
+    descriptor: ()Z
+
+  private void class II1lI(java.lang.Boolean);
+    descriptor: (Ljava/lang/Boolean;)V
+
+  private boolean native I1II(net.minecraft.class_310, net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_243;)Z
+
+  private boolean class I1il(long);
+    descriptor: (J)Z
+
+  private boolean enum 1lIi(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  private boolean strictfp II1lI(net.minecraft.class_746);
+    descriptor: (Lnet/minecraft/class_746;)Z
+
+  public java.lang.String native iiiI();
+    descriptor: ()Ljava/lang/String;
+
+  private boolean synchronized 1lii(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  public boolean native i1Ii(net.minecraft.class_1297);
+    descriptor: (Lnet/minecraft/class_1297;)Z
+
+  private boolean return li1I(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Z
+
+  private float class I1II(double);
+    descriptor: (D)F
+
+  private double break I1II(net.minecraft.class_746);
+    descriptor: (Lnet/minecraft/class_746;)D
+
+  private int protected i1Ii(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)I
+
+  private boolean class II1lI(net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_1309;)Z
+
+  private void enum II1i1();
+    descriptor: ()V
+
+  private net.minecraft.class_3966 return I1il(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Lnet/minecraft/class_3966;
+
+  public float synchronized i1Ii(float);
+    descriptor: (F)F
+
+  public void break ilil();
+    descriptor: ()V
+
+  private boolean int I1II(net.minecraft.class_310, net.minecraft.class_3966, int, java.util.function.Consumer<java.lang.Boolean>);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_3966;ILjava/util/function/Consumer;)Z
+
+  private int return i1Il(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)I
+
+  private double synchronized I1II(net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_1309;)D
+
+  private net.minecraft.class_243 short I1II(net.minecraft.class_310, net.minecraft.class_1309, net.minecraft.class_243);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Lnet/minecraft/class_243;)Lnet/minecraft/class_243;
+
+  private boolean strictfp i1Ii(net.minecraft.class_310, int);
+    descriptor: (Lnet/minecraft/class_310;I)Z
+
+  private boolean synchronized I1ii(net.minecraft.class_310, net.minecraft.class_1309, net.minecraft.class_3966);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;Lnet/minecraft/class_3966;)Z
+
+  private void for li1i(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)V
+
+  private net.minecraft.class_3966 synchronized I1ii(net.minecraft.class_310, net.minecraft.class_1309);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_1309;)Lnet/minecraft/class_3966;
+
+  private boolean float II1lI(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  private dev.virel.obf.11lI return I1II(net.minecraft.class_310, net.minecraft.class_243, net.minecraft.class_1309, dev.virel.obf.II11i);
+    descriptor: (Lnet/minecraft/class_310;Lnet/minecraft/class_243;Lnet/minecraft/class_1309;Ldev/virel/obf/II11i;)Ldev/virel/obf/11lI;
+
+  public boolean return II1Ii();
+    descriptor: ()Z
+
+  private boolean int 1lIl(net.minecraft.class_310);
+    descriptor: (Lnet/minecraft/class_310;)Z
+
+  public void transient ilii();
+    descriptor: ()V
+}
+### 1liI
+Compiled from ""
+final class dev.virel.obf.1liI extends java.lang.Record {
+  private final float IlliI1;
+    descriptor: F
+  private final float 1iiiil;
+    descriptor: F
+  public float final iilI();
+    descriptor: ()F
+
+  public final java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public final int hashCode();
+    descriptor: ()I
+
+  private dev.virel.obf.1liI(float, float);
+    descriptor: (FF)V
+
+  public float int 11l();
+    descriptor: ()F
+
+  public final boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+}
+### iI1l
+Compiled from ""
+public final class dev.virel.obf.iI1l extends java.lang.Enum<dev.virel.obf.iI1l> {
+  private final double iIilli;
+    descriptor: D
+  public static final dev.virel.obf.iI1l l1IIi1;
+    descriptor: Ldev/virel/obf/iI1l;
+  private final double 1IIii1;
+    descriptor: D
+  private static java.lang.String[] i1Il1;
+    descriptor: [Ljava/lang/String;
+  public static final dev.virel.obf.iI1l iIII1I;
+    descriptor: Ldev/virel/obf/iI1l;
+  private final java.lang.String i1iil1;
+    descriptor: Ljava/lang/String;
+  public static final dev.virel.obf.iI1l I11iii;
+    descriptor: Ldev/virel/obf/iI1l;
+  private final double I1Iii;
+    descriptor: D
+  private static final dev.virel.obf.iI1l[] iIllll;
+    descriptor: [Ldev/virel/obf/iI1l;
+  private static java.lang.String strictfp I1ll(char[], long, int);
+    descriptor: ([CJI)Ljava/lang/String;
+
+  static {};
+    descriptor: ()V
+
+  private dev.virel.obf.iI1l(java.lang.String, double, double, double);
+    descriptor: (Ljava/lang/String;ILjava/lang/String;DDD)V
+
+  public static dev.virel.obf.iI1l synchronized IIiI(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ldev/virel/obf/iI1l;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public static dev.virel.obf.iI1l[] values();
+    descriptor: ()[Ldev/virel/obf/iI1l;
+
+  double public 1li1();
+    descriptor: ()D
+
+  double class 1i1i();
+    descriptor: ()D
+
+  double interface 1i1l();
+    descriptor: ()D
+
+  private static dev.virel.obf.iI1l[] float IIiI();
+    descriptor: ()[Ldev/virel/obf/iI1l;
+
+  private static void switch 1l1i();
+    descriptor: ()V
+}
+### l
+Compiled from ""
+public final class dev.virel.obf.l extends dev.virel.obf.iIi1<double[]> {
+  private final double IIiii1;
+    descriptor: D
+  private final double l1iI1l;
+    descriptor: D
+  private static java.lang.String[] IIilli;
+    descriptor: [Ljava/lang/String;
+  private final double I1l1i1;
+    descriptor: D
+  private java.lang.String 1lIlil;
+    descriptor: Ljava/lang/String;
+  private int private I1I();
+    descriptor: ()I
+
+  private static void public I1I();
+    descriptor: ()V
+
+  static {};
+    descriptor: ()V
+
+  public double return I11();
+    descriptor: ()D
+
+  public void static Ii(double[]);
+    descriptor: ([D)V
+
+  public com.google.gson.JsonElement long Ii();
+    descriptor: ()Lcom/google/gson/JsonElement;
+
+  public void switch Ii(com.google.gson.JsonElement);
+    descriptor: (Lcom/google/gson/JsonElement;)V
+
+  public double native I1i();
+    descriptor: ()D
+
+  public double strictfp I1I();
+    descriptor: ()D
+
+  public java.lang.String int I1();
+    descriptor: ()Ljava/lang/String;
+
+  public double break I1l();
+    descriptor: ()D
+
+  private static java.lang.String byte I1I(char[], long, int);
+    descriptor: ([CJI)Ljava/lang/String;
+
+  public dev.virel.obf.l float Ii(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ldev/virel/obf/l;
+
+  public java.lang.String while Ili();
+    descriptor: ()Ljava/lang/String;
+
+  private double native I1I(double);
+    descriptor: (D)D
+
+  public double return Il1();
+    descriptor: ()D
+
+  public dev.virel.obf.l(java.lang.String, double, double, double, double, double);
+    descriptor: (Ljava/lang/String;DDDDD)V
+
+  public void while Ii(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)V
+}
+### lIIi
+Compiled from ""
+public final class dev.virel.obf.lIIi extends dev.virel.obf.iIi1<net.minecraft.class_3675$class_306> {
+  private static java.lang.String[] i1II1l;
+    descriptor: [Ljava/lang/String;
+  public com.google.gson.JsonElement long Ii();
+    descriptor: ()Lcom/google/gson/JsonElement;
+
+  public boolean abstract IIi();
+    descriptor: ()Z
+
+  private static void byte 1i();
+    descriptor: ()V
+
+  public void while Ii(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)V
+
+  public void float Ii(net.minecraft.class_3675$class_306);
+    descriptor: (Lnet/minecraft/class_3675$class_306;)V
+
+  public dev.virel.obf.lIIi(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+
+  public void switch Ii(com.google.gson.JsonElement);
+    descriptor: (Lcom/google/gson/JsonElement;)V
+
+  public dev.virel.obf.lIIi(java.lang.String, net.minecraft.class_3675$class_306);
+    descriptor: (Ljava/lang/String;Lnet/minecraft/class_3675$class_306;)V
+
+  private static java.lang.String protected I1(char[], long, int);
+    descriptor: ([CJI)Ljava/lang/String;
+
+  static {};
+    descriptor: ()V
+}
+### _1II
+Error: class not found: dev.virel.obf._1II
