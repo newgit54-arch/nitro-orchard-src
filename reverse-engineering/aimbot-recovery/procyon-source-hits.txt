@@ -1,0 +1,7 @@
+procyon-out/dev/virel/obf/11il.java
+procyon-out/dev/virel/obf/i1l.java
+procyon-out/dev/virel/obf/1I.java
+procyon-out/dev/virel/obf/il1I.java
+procyon-out/dev/virel/obf/iIIi.java
+procyon-out/dev/virel/obf/liiI.java
+procyon-out/dev/virel/obf/ili.java

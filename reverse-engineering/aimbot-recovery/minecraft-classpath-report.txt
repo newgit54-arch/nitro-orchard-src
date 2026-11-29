@@ -1,7 +1,7 @@
 Minecraft version: 1.21.11
 Minecraft client URL: https://piston-data.mojang.com/v1/objects/ba2df812c2d12e0219c489c4cd9a5e1f0760f5bd/client.jar
 Intermediary Maven coordinate: net.fabricmc:intermediary:1.21.11
-Intermediary jar SHA-256: 13c2684dbc8e7573b219436acea83ec24eff66ed6f7b82297533151133197b03
+Intermediary jar SHA-256: 168923f97b953555351d7aaa5deb97e7613110e3be44bb5703213046fcbee3e2
 Fabric Loader: 0.18.4
 Classpath entries: 2
 Verified class: net/minecraft/class_243.class

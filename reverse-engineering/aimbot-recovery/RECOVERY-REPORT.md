@@ -10,7 +10,7 @@
 ## Exact Aimbot class-family check
 - The uploaded JAR does not contain dev/hawk22e/core/client/aaaaaac.class or any matching nested classes.
 - The uploaded JAR has 22 obfuscated classes with Aimbot/aim-related constant-pool strings; their decompilations and strings are collected separately.
-- Candidate source files copied: 29
+- Candidate source files copied: 36
 
 ## Decoded Aim Assist module metadata
 - Module: Aim Assist
@@ -25,8 +25,9 @@
 - Players Only and Weapon Only enabled; Aim While Clicking disabled; Allow Override enabled; Holding Bind Only disabled; Free Camera disabled.
 - A separate Hold Bind key setting exists in addition to the module enable toggle.
 - This is distinct from AimOptimizerMouseMixin. The uploaded JAR does not contain the previously suspected aaaaaac class path; the Aim Assist module is dev.virel.obf.i1l.
-- Full CFR/Vineflower candidates and bytecode are retained in this directory; CFR now receives the Minecraft 1.21.11 intermediary classpath.
+- Full CFR, Vineflower and Procyon candidates plus bytecode are retained in this directory; the classpath includes Minecraft 1.21.11 Intermediary and Fabric Loader.
 
 ## Decompiler matches
 - CFR Java files: 0
 - Vineflower Java files: 0
+- Procyon Java files: 7
