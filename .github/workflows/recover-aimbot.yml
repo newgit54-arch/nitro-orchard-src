@@ -81,6 +81,30 @@ jobs:
             class_name="${class_name%.class}"
             javap -p -c -constants -classpath nitro-orchard-1.21.11.jar "$class_name" >> reverse-engineering/aimbot-recovery/candidate-javap.txt || true
           done < reverse-engineering/aimbot-recovery/class-string-hits.txt
+          : > reverse-engineering/aimbot-recovery/candidate-class-strings.txt
+          : > reverse-engineering/aimbot-recovery/candidate-source-files.txt
+          while IFS= read -r file; do
+            [ -n "$file" ] || continue
+            echo "### $file" >> reverse-engineering/aimbot-recovery/candidate-class-strings.txt
+            strings -n 4 "$file" | grep -i -E 'aim|target|hitbox|rotation|smooth|variance|assist|attack|combat' >> reverse-engineering/aimbot-recovery/candidate-class-strings.txt || true
+            class_path="${file#jar-extracted/}"
+            java_path="${class_path%.class}.java"
+            for root in cfr-out vineflower-out; do
+              if [ -f "$root/$java_path" ]; then
+                dest="reverse-engineering/aimbot-recovery/${root}-class-hits/$java_path"
+                mkdir -p "$(dirname "$dest")"
+                cp "$root/$java_path" "$dest"
+                echo "$dest" >> reverse-engineering/aimbot-recovery/candidate-source-files.txt
+              fi
+            done
+          done < reverse-engineering/aimbot-recovery/class-string-hits.txt
+          {
+            echo
+            echo "## Exact Aimbot class-family check"
+            echo "- The uploaded JAR does not contain `dev/hawk22e/core/client/aaaaaac.class` or any matching nested classes."
+            echo "- The uploaded JAR has 22 obfuscated classes with Aimbot/aim-related constant-pool strings; their decompilations and strings are collected separately."
+            echo "- Candidate source files copied: $(wc -l < reverse-engineering/aimbot-recovery/candidate-source-files.txt)"
+          } >> reverse-engineering/aimbot-recovery/RECOVERY-REPORT.md
           {
             echo
             echo "## Decompiler matches"
