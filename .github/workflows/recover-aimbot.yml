@@ -98,19 +98,23 @@ jobs:
           printf '%s  %s\n' "$(awk '{print $1}' cfr-0.152.jar.sha256)" cfr-0.152.jar | sha256sum --check
           curl --fail --location --retry 3 -o vineflower-1.12.0.jar https://github.com/Vineflower/vineflower/releases/download/1.12.0/vineflower-1.12.0.jar
           echo "1dfcfe974395734fa467ce620661c7623d05ba83670de0529b1fbd63ff548b9d  vineflower-1.12.0.jar" | sha256sum --check
+          curl --fail --location --retry 3 -o procyon-decompiler-0.6.0.jar https://github.com/mstrobel/procyon/releases/download/v0.6.0/procyon-decompiler-0.6.0.jar
+          echo "821da96012fc69244fa1ea298c90455ee4e021434bc796d3b9546ab24601b779  procyon-decompiler-0.6.0.jar" | sha256sum --check
 
       - name: Decompile the JAR and collect Aimbot candidates
         run: |
           set -euo pipefail
           CP="$(cat reverse-engineering/aimbot-recovery/minecraft-classpath.txt)"
-          mkdir -p cfr-out vineflower-out cfr-renamed cfr-mapped-out
-          mkdir -p reverse-engineering/aimbot-recovery/cfr-candidates reverse-engineering/aimbot-recovery/vineflower-candidates
+          mkdir -p cfr-out vineflower-out procyon-out cfr-renamed cfr-mapped-out
+          mkdir -p reverse-engineering/aimbot-recovery/cfr-candidates reverse-engineering/aimbot-recovery/vineflower-candidates reverse-engineering/aimbot-recovery/procyon-candidates
           mkdir -p reverse-engineering/aimbot-recovery/cfr-renamed reverse-engineering/aimbot-recovery/cfr-mapped
 
           java -Xmx3G -jar cfr-0.152.jar nitro-orchard-1.21.11.jar --outputdir cfr-out --silent true
           java -Xmx3G -jar vineflower-1.12.0.jar -e="$PWD/mc-deps/minecraft-client-intermediary.jar" -e="$PWD/mc-deps/fabric-loader.jar" nitro-orchard-1.21.11.jar vineflower-out
+          CLASSPATH="nitro-orchard-1.21.11.jar:$CP" java -Xmx3G -jar procyon-decompiler-0.6.0.jar -jar nitro-orchard-1.21.11.jar -o procyon-out
           grep -R -l -i -E 'AimCandidate|AimMode|AimPriority|HitboxMode|TargetMode|SmoothedAim|VarianceState|Aim Assist|Aimbot' cfr-out --include='*.java' > reverse-engineering/aimbot-recovery/cfr-source-hits.txt || true
           grep -R -l -i -E 'AimCandidate|AimMode|AimPriority|HitboxMode|TargetMode|SmoothedAim|VarianceState|Aim Assist|Aimbot' vineflower-out --include='*.java' > reverse-engineering/aimbot-recovery/vineflower-source-hits.txt || true
+          grep -R -l -i -E 'AimCandidate|AimMode|AimPriority|HitboxMode|TargetMode|SmoothedAim|VarianceState|Aim Assist|Aimbot' procyon-out --include='*.java' > reverse-engineering/aimbot-recovery/procyon-source-hits.txt || true
           while IFS= read -r file; do
             [ -n "$file" ] || continue
             cp --parents "$file" reverse-engineering/aimbot-recovery/cfr-candidates/
@@ -119,6 +123,10 @@ jobs:
             [ -n "$file" ] || continue
             cp --parents "$file" reverse-engineering/aimbot-recovery/vineflower-candidates/
           done < reverse-engineering/aimbot-recovery/vineflower-source-hits.txt
+          while IFS= read -r file; do
+            [ -n "$file" ] || continue
+            cp --parents "$file" reverse-engineering/aimbot-recovery/procyon-candidates/
+          done < reverse-engineering/aimbot-recovery/procyon-source-hits.txt
 
           : > reverse-engineering/aimbot-recovery/candidate-javap.txt
           while IFS= read -r file; do
@@ -137,7 +145,7 @@ jobs:
             strings -n 4 "$file" | grep -i -E 'aim|target|hitbox|rotation|smooth|variance|assist|attack|combat' >> reverse-engineering/aimbot-recovery/candidate-class-strings.txt || true
             class_path="${file#jar-extracted/}"
             java_path="${class_path%.class}.java"
-            for root in cfr-out vineflower-out; do
+            for root in cfr-out vineflower-out procyon-out; do
               if [ -f "$root/$java_path" ]; then
                 dest="reverse-engineering/aimbot-recovery/${root}-class-hits/$java_path"
                 mkdir -p "$(dirname "$dest")"
@@ -195,7 +203,7 @@ jobs:
             echo "- Players Only and Weapon Only enabled; Aim While Clicking disabled; Allow Override enabled; Holding Bind Only disabled; Free Camera disabled."
             echo "- A separate Hold Bind key setting exists in addition to the module enable toggle."
             echo "- This is distinct from AimOptimizerMouseMixin. The uploaded JAR does not contain the previously suspected aaaaaac class path; the Aim Assist module is dev.virel.obf.i1l."
-            echo "- Full CFR/Vineflower candidates and bytecode are retained in this directory; CFR now receives the Minecraft 1.21.11 intermediary classpath."
+            echo "- Full CFR, Vineflower and Procyon candidates plus bytecode are retained in this directory; the classpath includes Minecraft 1.21.11 Intermediary and Fabric Loader."
           } >> reverse-engineering/aimbot-recovery/RECOVERY-REPORT.md
 
           {
@@ -203,6 +211,7 @@ jobs:
             echo "## Decompiler matches"
             echo "- CFR Java files: $(wc -l < reverse-engineering/aimbot-recovery/cfr-source-hits.txt)"
             echo "- Vineflower Java files: $(wc -l < reverse-engineering/aimbot-recovery/vineflower-source-hits.txt)"
+            echo "- Procyon Java files: $(wc -l < reverse-engineering/aimbot-recovery/procyon-source-hits.txt)"
           } >> reverse-engineering/aimbot-recovery/RECOVERY-REPORT.md
 
       - name: Commit recovered candidates
