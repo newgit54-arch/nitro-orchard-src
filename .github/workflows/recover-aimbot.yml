@@ -49,49 +49,153 @@ jobs:
             echo "- Name matches: $(wc -l < reverse-engineering/aimbot-recovery/name-matches.txt)"
             echo "- Class constant-pool string hits: $(wc -l < reverse-engineering/aimbot-recovery/class-string-hits.txt)"
           } > reverse-engineering/aimbot-recovery/RECOVERY-REPORT.md
-      - uses: gradle/actions/setup-gradle@v4
-        with:
-          gradle-version: '9.2.0'
-      - name: Resolve Minecraft and Fabric classpath for decompilation
+      - name: Download and remap Minecraft intermediary classpath
         run: |
-          set +e
-          sed -i "s/1.8-SNAPSHOT/1.14.0/" build.gradle
-          gradle --no-daemon genSources --stacktrace > reverse-engineering/aimbot-recovery/gradle-gen-sources.log 2>&1
-          GRADLE_STATUS=$?
-          echo "Gradle genSources exit code: $GRADLE_STATUS" > reverse-engineering/aimbot-recovery/minecraft-classpath-report.txt
-          LOOM_CACHE="$HOME/.gradle/caches/fabric-loom"
-          FABRIC_CACHE="$HOME/.gradle/caches/modules-2/files-2.1/net.fabricmc"
-          MINECRAFT_JAR=""
-          if [ -d "$LOOM_CACHE" ]; then
-            while IFS= read -r jarfile; do
-              if unzip -l "$jarfile" 2>/dev/null | grep -q 'net/minecraft/class_243.class'; then
-                MINECRAFT_JAR="$jarfile"
-                break
+          set -euo pipefail
+          mkdir -p mc-deps reverse-engineering/aimbot-recovery
+          VERSION_URL=$(curl -fsSL https://piston-meta.mojang.com/mc/game/version_manifest_v2.json | jq -r '.versions[] | select(.id == "1.21.11") | .url')
+          test -n "$VERSION_URL"
+          VERSION_JSON=$(curl -fsSL "$VERSION_URL")
+          CLIENT_URL=$(printf '%s' "$VERSION_JSON" | jq -r '.downloads.client.url')
+          curl --fail --location --retry 3 -o mc-deps/minecraft-client-official.jar "$CLIENT_URL"
+          INTERMEDIARY_META=$(curl -fsSL https://meta.fabricmc.net/v2/versions/intermediary/1.21.11)
+          MAVEN_COORD=$(printf '%s' "$INTERMEDIARY_META" | jq -r '.[0].maven')
+          IFS=: read -r GROUP ARTIFACT VERSION <<< "$MAVEN_COORD"
+          GROUP_PATH=$(printf '%s' "$GROUP" | tr '.' '/')
+          INTERMEDIARY_URL="https://maven.fabricmc.net/$GROUP_PATH/$ARTIFACT/$VERSION/$ARTIFACT-$VERSION.jar"
+          curl --fail --location --retry 3 -o mc-deps/intermediary.jar "$INTERMEDIARY_URL"
+          unzip -p mc-deps/intermediary.jar mappings/mappings.tiny > mc-deps/intermediary.tiny
+          curl --fail --location --retry 3 -o mc-deps/tiny-remapper.jar https://maven.fabricmc.net/net/fabricmc/tiny-remapper/0.14.1/tiny-remapper-0.14.1-fat.jar
+          java -Xmx3G -jar mc-deps/tiny-remapper.jar --input mc-deps/minecraft-client-official.jar --output mc-deps/minecraft-client-intermediary.jar --mappings mc-deps/intermediary.tiny --from official --to intermediary
+          jar tf mc-deps/minecraft-client-intermediary.jar | grep -q '^net/minecraft/class_243.class      - name: Download pinned decompilers
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 3 -o cfr-0.152.jar https://repo.maven.apache.org/maven2/org/benf/cfr/0.152/cfr-0.152.jar
+          curl --fail --location --retry 3 -o cfr-0.152.jar.sha256 https://repo.maven.apache.org/maven2/org/benf/cfr/0.152/cfr-0.152.jar.sha256
+          printf '%s  %s\n' "$(awk '{print $1}' cfr-0.152.jar.sha256)" cfr-0.152.jar | sha256sum --check
+          curl --fail --location --retry 3 -o vineflower-1.12.0.jar https://github.com/Vineflower/vineflower/releases/download/1.12.0/vineflower-1.12.0.jar
+          echo "1dfcfe974395734fa467ce620661c7623d05ba83670de0529b1fbd63ff548b9d  vineflower-1.12.0.jar" | sha256sum --check
+      - name: Decompile the JAR and collect Aimbot candidates
+        run: |
+          set -euo pipefail
+          mkdir -p cfr-out vineflower-out reverse-engineering/aimbot-recovery/cfr-candidates reverse-engineering/aimbot-recovery/vineflower-candidates
+          java -Xmx3G -jar cfr-0.152.jar nitro-orchard-1.21.11.jar --outputdir cfr-out --silent true
+          java -Xmx3G -jar vineflower-1.12.0.jar nitro-orchard-1.21.11.jar vineflower-out
+          grep -R -l -i -E 'AimCandidate|AimMode|AimPriority|HitboxMode|TargetMode|SmoothedAim|VarianceState|Aim Assist|Aimbot' cfr-out --include='*.java' > reverse-engineering/aimbot-recovery/cfr-source-hits.txt || true
+          grep -R -l -i -E 'AimCandidate|AimMode|AimPriority|HitboxMode|TargetMode|SmoothedAim|VarianceState|Aim Assist|Aimbot' vineflower-out --include='*.java' > reverse-engineering/aimbot-recovery/vineflower-source-hits.txt || true
+          while IFS= read -r file; do
+            [ -n "$file" ] || continue
+            cp --parents "$file" reverse-engineering/aimbot-recovery/cfr-candidates/
+          done < reverse-engineering/aimbot-recovery/cfr-source-hits.txt
+          while IFS= read -r file; do
+            [ -n "$file" ] || continue
+            cp --parents "$file" reverse-engineering/aimbot-recovery/vineflower-candidates/
+          done < reverse-engineering/aimbot-recovery/vineflower-source-hits.txt
+          : > reverse-engineering/aimbot-recovery/candidate-javap.txt
+          while IFS= read -r file; do
+            [ -n "$file" ] || continue
+            class_name="${file#jar-extracted/}"
+            class_name="${class_name//\//.}"
+            class_name="${class_name%.class}"
+            javap -p -c -constants -classpath nitro-orchard-1.21.11.jar "$class_name" >> reverse-engineering/aimbot-recovery/candidate-javap.txt || true
+          done < reverse-engineering/aimbot-recovery/class-string-hits.txt
+          : > reverse-engineering/aimbot-recovery/candidate-class-strings.txt
+          : > reverse-engineering/aimbot-recovery/candidate-source-files.txt
+          while IFS= read -r file; do
+            [ -n "$file" ] || continue
+            echo "### $file" >> reverse-engineering/aimbot-recovery/candidate-class-strings.txt
+            strings -n 4 "$file" | grep -i -E 'aim|target|hitbox|rotation|smooth|variance|assist|attack|combat' >> reverse-engineering/aimbot-recovery/candidate-class-strings.txt || true
+            class_path="${file#jar-extracted/}"
+            java_path="${class_path%.class}.java"
+            for root in cfr-out vineflower-out; do
+              if [ -f "$root/$java_path" ]; then
+                dest="reverse-engineering/aimbot-recovery/${root}-class-hits/$java_path"
+                mkdir -p "$(dirname "$dest")"
+                cp "$root/$java_path" "$dest"
+                echo "$dest" >> reverse-engineering/aimbot-recovery/candidate-source-files.txt
               fi
-            done < <(find "$LOOM_CACHE" -type f -name '*.jar')
+            done
+          done < reverse-engineering/aimbot-recovery/class-string-hits.txt
+          {
+            echo
+            echo "## Exact Aimbot class-family check"
+            echo "- The uploaded JAR does not contain dev/hawk22e/core/client/aaaaaac.class or any matching nested classes."
+            echo "- The uploaded JAR has 22 obfuscated classes with Aimbot/aim-related constant-pool strings; their decompilations and strings are collected separately."
+            echo "- Candidate source files copied: $(wc -l < reverse-engineering/aimbot-recovery/candidate-source-files.txt)"
+          } >> reverse-engineering/aimbot-recovery/RECOVERY-REPORT.md
+          # CFR can emit syntactically valid source for the illegal obfuscated identifiers
+          # when --renameillegalidents is enabled. Decompile the aim module and its
+          # directly referenced data/setting classes separately for easier review.
+          mkdir -p cfr-renamed reverse-engineering/aimbot-recovery/cfr-renamed
+          for cls in i1l iIl IliIl Ii11i Ii1I1 Ilii1 i1li I1Iil 1I IIIll Iilii 1llI l1i IiIlI I1iil Ill11 liiI il1I 1liI iI1l l lIIi _1II; do
+            class_file="jar-extracted/dev/virel/obf/$cls.class"
+            if [ -f "$class_file" ]; then
+              java -Xmx1G -jar cfr-0.152.jar "$class_file" --extraclasspath nitro-orchard-1.21.11.jar --outputdir cfr-renamed --renameillegalidents true --renamedupmembers true --silent true || true
+            fi
+          done
+          if [ -d cfr-renamed/dev/virel/obf ]; then
+            cp -R cfr-renamed/dev/virel/obf/. reverse-engineering/aimbot-recovery/cfr-renamed/
           fi
-          if [ -n "$MINECRAFT_JAR" ]; then
-            echo "Intermediary Minecraft jar: $MINECRAFT_JAR" >> reverse-engineering/aimbot-recovery/minecraft-classpath-report.txt
-          else
-            echo "No cached jar containing net/minecraft/class_243.class was found." >> reverse-engineering/aimbot-recovery/minecraft-classpath-report.txt
-          fi
+          : > reverse-engineering/aimbot-recovery/aim-module-javap.txt
+          for cls in i1l iIl IliIl Ii11i Ii1I1 Ilii1 i1li I1Iil 1I IIIll Iilii 1llI l1i IiIlI I1iil Ill11 liiI il1I 1liI; do
+            javap -p -c -constants -classpath nitro-orchard-1.21.11.jar "dev.virel.obf.$cls" >> reverse-engineering/aimbot-recovery/aim-module-javap.txt 2>&1 || true
+          done
           CP=""
-          if [ -n "$MINECRAFT_JAR" ]; then CP="$MINECRAFT_JAR"; fi
-          if [ -d "$FABRIC_CACHE" ]; then
-            FABRIC_JARS=$(find "$FABRIC_CACHE" -type f -name '*.jar' | paste -sd: -)
-            if [ -n "$FABRIC_JARS" ]; then
-              if [ -n "$CP" ]; then CP="$CP:$FABRIC_JARS"; else CP="$FABRIC_JARS"; fi
+          if [ -s reverse-engineering/aimbot-recovery/minecraft-classpath.txt ] && [ "$(cat reverse-engineering/aimbot-recovery/minecraft-classpath.txt)" != "NOT_FOUND" ]; then
+            CP="$(cat reverse-engineering/aimbot-recovery/minecraft-classpath.txt)"
+            mkdir -p cfr-mapped-out reverse-engineering/aimbot-recovery/cfr-mapped
+            for cls in i1l iIl IliIl Ii11i Ii1I1 Ilii1 i1li I1Iil 1I IIIll Iilii 1llI l1i IiIlI I1iil Ill11 liiI il1I 1liI iI1l l lIIi _1II; do
+              class_file="jar-extracted/dev/virel/obf/$cls.class"
+              if [ -f "$class_file" ]; then
+                java -Xmx1G -jar cfr-0.152.jar "$class_file" --extraclasspath "$CP" --outputdir cfr-mapped-out --renameillegalidents true --renamedupmembers true --silent true || true
+              fi
+            done
+            if [ -d cfr-mapped-out/dev/virel/obf ]; then
+              cp -R cfr-mapped-out/dev/virel/obf/. reverse-engineering/aimbot-recovery/cfr-mapped/
             fi
           fi
-          if [ -n "$CP" ]; then
-            echo "$CP" > reverse-engineering/aimbot-recovery/minecraft-classpath.txt
-            echo "Classpath entries: $(echo "$CP" | tr ':' '\n' | wc -l)" >> reverse-engineering/aimbot-recovery/minecraft-classpath-report.txt
-          else
-            echo "NOT_FOUND" > reverse-engineering/aimbot-recovery/minecraft-classpath.txt
-          fi
-          tail -n 80 reverse-engineering/aimbot-recovery/gradle-gen-sources.log >> reverse-engineering/aimbot-recovery/minecraft-classpath-report.txt
-          cat reverse-engineering/aimbot-recovery/minecraft-classpath-report.txt
-          set -e
+          : > reverse-engineering/aimbot-recovery/aim-module-signatures.txt
+          for cls in i1l iIl IliIl Ii11i Ii1I1 Ilii1 i1li I1Iil 1I IIIll Iilii 1llI l1i IiIlI I1iil Ill11 liiI il1I 1liI iI1l l lIIi _1II; do
+            echo "### $cls" >> reverse-engineering/aimbot-recovery/aim-module-signatures.txt
+            javap -p -s -classpath "nitro-orchard-1.21.11.jar:$CP" "dev.virel.obf.$cls" >> reverse-engineering/aimbot-recovery/aim-module-signatures.txt 2>&1 || true
+          done
+          {
+            echo
+            echo "## Aim module leads"
+            echo "- dev/virel/obf/i1l.class references AimMode, HitboxMode, TargetMode, AimPriority, VarianceState, TargetCandidate, AimCandidate, RotationProfile, AssistTuning, TargetParameters, SmoothedAim and SmoothAxisResult."
+            echo "- dev/virel/obf/IIIll.class contains AimCandidate fields including target position, entity ID, score, distance, angular distance and health."
+            echo "- dev/virel/obf/1I.class contains VarianceState, StableAimPointCache, TargetCandidate, AssistTuning, SmoothedAim, AimBias, SmoothAxisResult and RotationProfile."
+            echo "- i1l is the decoded Aim Assist module, distinct from AimOptimizerMouseMixin."
+            echo "- Decompiled focused sources are under cfr-renamed; the raw CFR output remains under cfr-out-class-hits."
+          } >> reverse-engineering/aimbot-recovery/RECOVERY-REPORT.md
+          {
+            echo
+            echo "## Decompiler matches"
+            echo "- CFR Java files: $(wc -l < reverse-engineering/aimbot-recovery/cfr-source-hits.txt)"
+            echo "- Vineflower Java files: $(wc -l < reverse-engineering/aimbot-recovery/vineflower-source-hits.txt)"
+          } >> reverse-engineering/aimbot-recovery/RECOVERY-REPORT.md
+      - name: Commit recovered candidates
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -f reverse-engineering/aimbot-recovery/minecraft-classpath.txt
+          git add reverse-engineering/aimbot-recovery
+          git commit -m "Inventory and decompile Orchard Aimbot candidates"
+          git push origin recovery/aimbot
+
+          curl --fail --location --retry 3 -o mc-deps/fabric-loader.jar https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.18.4/fabric-loader-0.18.4.jar
+          CP="$PWD/mc-deps/minecraft-client-intermediary.jar:$PWD/mc-deps/fabric-loader.jar"
+          printf '%s' "$CP" > reverse-engineering/aimbot-recovery/minecraft-classpath.txt
+          {
+            echo "Minecraft version: 1.21.11"
+            echo "Minecraft client URL: $CLIENT_URL"
+            echo "Intermediary Maven coordinate: $MAVEN_COORD"
+            echo "Intermediary jar SHA-256: $(sha256sum mc-deps/minecraft-client-intermediary.jar | awk '{print $1}')"
+            echo "Fabric Loader: 0.18.4"
+            echo "Classpath entries: 2"
+            echo "Verified class: net/minecraft/class_243.class"
+          } > reverse-engineering/aimbot-recovery/minecraft-classpath-report.txt
       - name: Download pinned decompilers
         run: |
           set -euo pipefail
