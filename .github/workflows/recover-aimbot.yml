@@ -90,6 +90,7 @@ jobs:
             echo "NOT_FOUND" > reverse-engineering/aimbot-recovery/minecraft-classpath.txt
           fi
           tail -n 80 reverse-engineering/aimbot-recovery/gradle-gen-sources.log >> reverse-engineering/aimbot-recovery/minecraft-classpath-report.txt
+          cat reverse-engineering/aimbot-recovery/minecraft-classpath-report.txt
           set -e
       - name: Download pinned decompilers
         run: |
@@ -143,7 +144,7 @@ jobs:
           {
             echo
             echo "## Exact Aimbot class-family check"
-            echo "- The uploaded JAR does not contain `dev/hawk22e/core/client/aaaaaac.class` or any matching nested classes."
+            echo "- The uploaded JAR does not contain dev/hawk22e/core/client/aaaaaac.class or any matching nested classes."
             echo "- The uploaded JAR has 22 obfuscated classes with Aimbot/aim-related constant-pool strings; their decompilations and strings are collected separately."
             echo "- Candidate source files copied: $(wc -l < reverse-engineering/aimbot-recovery/candidate-source-files.txt)"
           } >> reverse-engineering/aimbot-recovery/RECOVERY-REPORT.md
@@ -151,7 +152,7 @@ jobs:
           # when --renameillegalidents is enabled. Decompile the aim module and its
           # directly referenced data/setting classes separately for easier review.
           mkdir -p cfr-renamed reverse-engineering/aimbot-recovery/cfr-renamed
-          for cls in i1l iIl IliIl Ii11i Ii1I1 Ilii1 i1li I1Iil 1I IIIll Iilii 1llI l1i IiIlI I1iil Ill11 liiI il1I 1liI; do
+          for cls in i1l iIl IliIl Ii11i Ii1I1 Ilii1 i1li I1Iil 1I IIIll Iilii 1llI l1i IiIlI I1iil Ill11 liiI il1I 1liI iI1l l lIIi _1II; do
             class_file="jar-extracted/dev/virel/obf/$cls.class"
             if [ -f "$class_file" ]; then
               java -Xmx1G -jar cfr-0.152.jar "$class_file" --extraclasspath nitro-orchard-1.21.11.jar --outputdir cfr-renamed --renameillegalidents true --renamedupmembers true --silent true || true
@@ -164,6 +165,7 @@ jobs:
           for cls in i1l iIl IliIl Ii11i Ii1I1 Ilii1 i1li I1Iil 1I IIIll Iilii 1llI l1i IiIlI I1iil Ill11 liiI il1I 1liI; do
             javap -p -c -constants -classpath nitro-orchard-1.21.11.jar "dev.virel.obf.$cls" >> reverse-engineering/aimbot-recovery/aim-module-javap.txt 2>&1 || true
           done
+          CP=""
           if [ -s reverse-engineering/aimbot-recovery/minecraft-classpath.txt ] && [ "$(cat reverse-engineering/aimbot-recovery/minecraft-classpath.txt)" != "NOT_FOUND" ]; then
             CP="$(cat reverse-engineering/aimbot-recovery/minecraft-classpath.txt)"
             mkdir -p cfr-mapped-out reverse-engineering/aimbot-recovery/cfr-mapped
@@ -185,11 +187,11 @@ jobs:
           {
             echo
             echo "## Aim module leads"
-            echo "- `dev/virel/obf/i1l.class` references AimMode, HitboxMode, TargetMode, AimPriority, VarianceState, TargetCandidate, AimCandidate, RotationProfile, AssistTuning, TargetParameters, SmoothedAim and SmoothAxisResult."
-            echo "- `dev/virel/obf/IIIll.class` contains AimCandidate fields including target position, entity ID, score, distance, angular distance and health."
-            echo "- `dev/virel/obf/1I.class` contains VarianceState, StableAimPointCache, TargetCandidate, AssistTuning, SmoothedAim, AimBias, SmoothAxisResult and RotationProfile."
-            echo "- `i1l` is referenced by the player's look bridge mixin as the Aim Assist owner; the decoded module label still needs confirmation."
-            echo "- Decompiled focused sources are under `cfr-renamed/`; the raw CFR output remains under `cfr-out-class-hits/`."
+            echo "- dev/virel/obf/i1l.class references AimMode, HitboxMode, TargetMode, AimPriority, VarianceState, TargetCandidate, AimCandidate, RotationProfile, AssistTuning, TargetParameters, SmoothedAim and SmoothAxisResult."
+            echo "- dev/virel/obf/IIIll.class contains AimCandidate fields including target position, entity ID, score, distance, angular distance and health."
+            echo "- dev/virel/obf/1I.class contains VarianceState, StableAimPointCache, TargetCandidate, AssistTuning, SmoothedAim, AimBias, SmoothAxisResult and RotationProfile."
+            echo "- i1l is the decoded Aim Assist module, distinct from AimOptimizerMouseMixin."
+            echo "- Decompiled focused sources are under cfr-renamed; the raw CFR output remains under cfr-out-class-hits."
           } >> reverse-engineering/aimbot-recovery/RECOVERY-REPORT.md
           {
             echo
