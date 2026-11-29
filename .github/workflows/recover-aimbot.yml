@@ -6,6 +6,7 @@ on:
       - recovery/aimbot
     paths:
       - .github/workflows/recover-aimbot.yml
+  workflow_dispatch:
 
 permissions:
   contents: write
