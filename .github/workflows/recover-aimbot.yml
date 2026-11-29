@@ -111,7 +111,7 @@ jobs:
 
           java -Xmx3G -jar cfr-0.152.jar nitro-orchard-1.21.11.jar --outputdir cfr-out --silent true
           java -Xmx3G -jar vineflower-1.12.0.jar -e="$PWD/mc-deps/minecraft-client-intermediary.jar" -e="$PWD/mc-deps/fabric-loader.jar" nitro-orchard-1.21.11.jar vineflower-out
-          CLASSPATH="nitro-orchard-1.21.11.jar:$CP" java -Xmx3G -jar procyon-decompiler-0.6.0.jar -jar nitro-orchard-1.21.11.jar -o procyon-out
+          java -Xmx3G -cp "procyon-decompiler-0.6.0.jar:nitro-orchard-1.21.11.jar:$CP" com.strobel.decompiler.DecompilerDriver -jar nitro-orchard-1.21.11.jar -o procyon-out
           grep -R -l -i -E 'AimCandidate|AimMode|AimPriority|HitboxMode|TargetMode|SmoothedAim|VarianceState|Aim Assist|Aimbot' cfr-out --include='*.java' > reverse-engineering/aimbot-recovery/cfr-source-hits.txt || true
           grep -R -l -i -E 'AimCandidate|AimMode|AimPriority|HitboxMode|TargetMode|SmoothedAim|VarianceState|Aim Assist|Aimbot' vineflower-out --include='*.java' > reverse-engineering/aimbot-recovery/vineflower-source-hits.txt || true
           grep -R -l -i -E 'AimCandidate|AimMode|AimPriority|HitboxMode|TargetMode|SmoothedAim|VarianceState|Aim Assist|Aimbot' procyon-out --include='*.java' > reverse-engineering/aimbot-recovery/procyon-source-hits.txt || true
