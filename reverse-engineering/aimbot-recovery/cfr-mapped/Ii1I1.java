@@ -1,13 +1,5 @@
 /*
  * Decompiled with CFR 0.152.
- * 
- * Could not load the following classes:
- *  net.fabricmc.api.EnvType
- *  net.fabricmc.api.Environment
- *  net.minecraft.class_1309
- *  net.minecraft.class_238
- *  net.minecraft.class_243
- *  net.minecraft.class_3532
  */
 package dev.virel.obf;
 
@@ -80,12 +72,12 @@ public interface Ii1I1 {
         if (class_13092 == null) {
             return null;
         }
-        class_238 class_2382 = class_13092.method_5829();
+        class_238 class_2383 = class_13092.method_5829();
         iI1l iI1l3 = iI1l2 == null ? iI1l.l1IIi1 : iI1l2;
-        double d = class_2382.field_1325 - class_2382.field_1322;
-        double d2 = class_2382.field_1322 + d * iI1l3.cfr_renamed_1();
-        double d3 = class_2382.field_1322 + d * iI1l3.cfr_renamed_2();
-        return new class_238(class_2382.field_1323, d2, class_2382.field_1321, class_2382.field_1320, Math.max(d2 + 0.01, d3), class_2382.field_1324);
+        double d = class_2383.field_1325 - class_2383.field_1322;
+        double d2 = class_2383.field_1322 + d * iI1l3.cfr_renamed_1();
+        double d3 = class_2383.field_1322 + d * iI1l3.cfr_renamed_2();
+        return new class_238(class_2383.field_1323, d2, class_2383.field_1321, class_2383.field_1320, Math.max(d2 + 0.01, d3), class_2383.field_1324);
     }
 
     public static /* bridge */ /* synthetic */ boolean isPartEnabled(iI1l iI1l2, boolean bl, boolean bl2, boolean bl3) {
@@ -104,9 +96,9 @@ public interface Ii1I1 {
         if (class_13092 == null || class_2432 == null) {
             return iI1l.l1IIi1;
         }
-        class_238 class_2382 = class_13092.method_5829();
-        double d = Math.max(class_2382.field_1325 - class_2382.field_1322, 0.01);
-        double d2 = class_3532.method_15350((double)((class_2432.field_1351 - class_2382.field_1322) / d), (double)0.0, (double)1.0);
+        class_238 class_2383 = class_13092.method_5829();
+        double d = Math.max(class_2383.field_1325 - class_2383.field_1322, 0.01);
+        double d2 = class_3532.method_15350((class_2432.field_1351 - class_2383.field_1322) / d, 0.0, 1.0);
         if (d2 >= iI1l.iIII1I.cfr_renamed_1()) {
             return iI1l.iIII1I;
         }
@@ -137,11 +129,11 @@ public interface Ii1I1 {
         if (class_13092 == null) {
             return null;
         }
-        class_238 class_2382 = class_13092.method_5829();
-        class_243 class_2432 = class_2382.method_1005();
+        class_238 class_2383 = class_13092.method_5829();
+        class_243 class_2432 = class_2383.method_1005();
         iI1l iI1l3 = iI1l2 == null ? iI1l.l1IIi1 : iI1l2;
-        double d = class_2382.field_1325 - class_2382.field_1322;
-        double d2 = class_2382.field_1322 + d * iI1l3.cfr_renamed_3();
+        double d = class_2383.field_1325 - class_2383.field_1322;
+        double d2 = class_2383.field_1322 + d * iI1l3.cfr_renamed_3();
         return new class_243(class_2432.field_1352, d2, class_2432.field_1350);
     }
 }

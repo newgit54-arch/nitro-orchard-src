@@ -1,13 +1,5 @@
 /*
  * Decompiled with CFR 0.152.
- * 
- * Could not load the following classes:
- *  net.fabricmc.api.EnvType
- *  net.fabricmc.api.Environment
- *  net.minecraft.class_1309
- *  net.minecraft.class_239
- *  net.minecraft.class_2596
- *  net.minecraft.class_746
  */
 package dev.virel.obf;
 

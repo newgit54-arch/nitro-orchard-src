@@ -1,0 +1,703 @@
+Compiled from ""
+public interface dev.virel.obf.Ii1I1 {
+  public static final java.lang.String Iil;
+
+  public static final java.lang.String Ii1l1i;
+
+  public static final java.lang.String i1l1ii;
+
+  public static final java.lang.String IIlIli;
+
+  public static final java.lang.String[] lIIlii;
+
+  public static void ANLV4czskYaC911F();
+    Code:
+       0: getstatic     #23                 // Field lIIlii:[Ljava/lang/String;
+       3: iconst_0
+       4: bipush        20
+       6: newarray       char
+       8: dup
+       9: iconst_0
+      10: ldc           #24                 // int 43173
+      12: castore
+      13: dup
+      14: iconst_1
+      15: sipush        13892
+      18: castore
+      19: dup
+      20: iconst_2
+      21: sipush        20804
+      24: castore
+      25: dup
+      26: iconst_3
+      27: sipush        6231
+      30: castore
+      31: dup
+      32: iconst_4
+      33: ldc           #25                 // int 42503
+      35: castore
+      36: dup
+      37: iconst_5
+      38: sipush        12064
+      41: castore
+      42: dup
+      43: bipush        6
+      45: sipush        26187
+      48: castore
+      49: dup
+      50: bipush        7
+      52: ldc           #26                 // int 60082
+      54: castore
+      55: dup
+      56: bipush        8
+      58: ldc           #27                 // int 62648
+      60: castore
+      61: dup
+      62: bipush        9
+      64: sipush        16702
+      67: castore
+      68: dup
+      69: bipush        10
+      71: sipush        18210
+      74: castore
+      75: dup
+      76: bipush        11
+      78: ldc           #28                 // int 53559
+      80: castore
+      81: dup
+      82: bipush        12
+      84: sipush        32277
+      87: castore
+      88: dup
+      89: bipush        13
+      91: sipush        19253
+      94: castore
+      95: dup
+      96: bipush        14
+      98: ldc           #29                 // int 49647
+     100: castore
+     101: dup
+     102: bipush        15
+     104: sipush        31014
+     107: castore
+     108: dup
+     109: bipush        16
+     111: sipush        8319
+     114: castore
+     115: dup
+     116: bipush        17
+     118: ldc           #30                 // int 44512
+     120: castore
+     121: dup
+     122: bipush        18
+     124: ldc           #31                 // int 39375
+     126: castore
+     127: dup
+     128: bipush        19
+     130: ldc           #32                 // int 50050
+     132: castore
+     133: ldc2_w        #33                 // long 84233l
+     136: ldc           #35                 // int 1648780339
+     138: invokestatic  #39                 // InterfaceMethod DlDLgLNnFWWWiKYd:([CJI)Ljava/lang/String;
+     141: aastore
+     142: getstatic     #23                 // Field lIIlii:[Ljava/lang/String;
+     145: iconst_1
+     146: bipush        20
+     148: newarray       char
+     150: dup
+     151: iconst_0
+     152: ldc           #40                 // int 61192
+     154: castore
+     155: dup
+     156: iconst_1
+     157: sipush        14192
+     160: castore
+     161: dup
+     162: iconst_2
+     163: ldc           #41                 // int 48980
+     165: castore
+     166: dup
+     167: iconst_3
+     168: ldc           #42                 // int 51207
+     170: castore
+     171: dup
+     172: iconst_4
+     173: sipush        6380
+     176: castore
+     177: dup
+     178: iconst_5
+     179: sipush        24474
+     182: castore
+     183: dup
+     184: bipush        6
+     186: sipush        13274
+     189: castore
+     190: dup
+     191: bipush        7
+     193: ldc           #43                 // int 46258
+     195: castore
+     196: dup
+     197: bipush        8
+     199: ldc           #44                 // int 42249
+     201: castore
+     202: dup
+     203: bipush        9
+     205: ldc           #45                 // int 47658
+     207: castore
+     208: dup
+     209: bipush        10
+     211: ldc           #46                 // int 46774
+     213: castore
+     214: dup
+     215: bipush        11
+     217: sipush        11987
+     220: castore
+     221: dup
+     222: bipush        12
+     224: ldc           #47                 // int 33668
+     226: castore
+     227: dup
+     228: bipush        13
+     230: ldc           #48                 // int 55530
+     232: castore
+     233: dup
+     234: bipush        14
+     236: sipush        25082
+     239: castore
+     240: dup
+     241: bipush        15
+     243: sipush        17276
+     246: castore
+     247: dup
+     248: bipush        16
+     250: ldc           #49                 // int 46524
+     252: castore
+     253: dup
+     254: bipush        17
+     256: sipush        6772
+     259: castore
+     260: dup
+     261: bipush        18
+     263: sipush        14141
+     266: castore
+     267: dup
+     268: bipush        19
+     270: ldc           #50                 // int 59718
+     272: castore
+     273: ldc2_w        #51                 // long 72756l
+     276: ldc           #53                 // int 2122049183
+     278: invokestatic  #39                 // InterfaceMethod DlDLgLNnFWWWiKYd:([CJI)Ljava/lang/String;
+     281: aastore
+     282: getstatic     #23                 // Field lIIlii:[Ljava/lang/String;
+     285: iconst_2
+     286: bipush        20
+     288: newarray       char
+     290: dup
+     291: iconst_0
+     292: sipush        7611
+     295: castore
+     296: dup
+     297: iconst_1
+     298: sipush        10884
+     301: castore
+     302: dup
+     303: iconst_2
+     304: sipush        9036
+     307: castore
+     308: dup
+     309: iconst_3
+     310: sipush        7519
+     313: castore
+     314: dup
+     315: iconst_4
+     316: ldc           #54                 // int 56756
+     318: castore
+     319: dup
+     320: iconst_5
+     321: sipush        5416
+     324: castore
+     325: dup
+     326: bipush        6
+     328: sipush        7586
+     331: castore
+     332: dup
+     333: bipush        7
+     335: ldc           #55                 // int 56162
+     337: castore
+     338: dup
+     339: bipush        8
+     341: sipush        4685
+     344: castore
+     345: dup
+     346: bipush        9
+     348: sipush        21066
+     351: castore
+     352: dup
+     353: bipush        10
+     355: sipush        21206
+     358: castore
+     359: dup
+     360: bipush        11
+     362: ldc           #56                 // int 46151
+     364: castore
+     365: dup
+     366: bipush        12
+     368: ldc           #57                 // int 53494
+     370: castore
+     371: dup
+     372: bipush        13
+     374: sipush        24679
+     377: castore
+     378: dup
+     379: bipush        14
+     381: sipush        30542
+     384: castore
+     385: dup
+     386: bipush        15
+     388: ldc           #58                 // int 43594
+     390: castore
+     391: dup
+     392: bipush        16
+     394: sipush        17364
+     397: castore
+     398: dup
+     399: bipush        17
+     401: sipush        8568
+     404: castore
+     405: dup
+     406: bipush        18
+     408: sipush        31947
+     411: castore
+     412: dup
+     413: bipush        19
+     415: ldc           #59                 // int 51470
+     417: castore
+     418: ldc2_w        #60                 // long 66808l
+     421: ldc           #62                 // int -1377331618
+     423: invokestatic  #39                 // InterfaceMethod DlDLgLNnFWWWiKYd:([CJI)Ljava/lang/String;
+     426: aastore
+     427: getstatic     #23                 // Field lIIlii:[Ljava/lang/String;
+     430: iconst_3
+     431: bipush        12
+     433: newarray       char
+     435: dup
+     436: iconst_0
+     437: ldc           #63                 // int 43501
+     439: castore
+     440: dup
+     441: iconst_1
+     442: ldc           #64                 // int 37699
+     444: castore
+     445: dup
+     446: iconst_2
+     447: ldc           #65                 // int 54495
+     449: castore
+     450: dup
+     451: iconst_3
+     452: ldc           #66                 // int 32933
+     454: castore
+     455: dup
+     456: iconst_4
+     457: ldc           #67                 // int 33717
+     459: castore
+     460: dup
+     461: iconst_5
+     462: sipush        4892
+     465: castore
+     466: dup
+     467: bipush        6
+     469: sipush        30011
+     472: castore
+     473: dup
+     474: bipush        7
+     476: ldc           #68                 // int 64040
+     478: castore
+     479: dup
+     480: bipush        8
+     482: ldc           #69                 // int 46937
+     484: castore
+     485: dup
+     486: bipush        9
+     488: ldc           #70                 // int 38076
+     490: castore
+     491: dup
+     492: bipush        10
+     494: ldc           #71                 // int 58072
+     496: castore
+     497: dup
+     498: bipush        11
+     500: ldc           #72                 // int 60018
+     502: castore
+     503: ldc2_w        #73                 // long 63221l
+     506: ldc           #75                 // int 1809509847
+     508: invokestatic  #39                 // InterfaceMethod DlDLgLNnFWWWiKYd:([CJI)Ljava/lang/String;
+     511: aastore
+     512: return
+
+  private static void addPriority(java.util.List<dev.virel.obf.iI1l>, dev.virel.obf.iI1l, boolean);
+    Code:
+       0: iload_2
+       1: ifeq          22
+       4: aload_0
+       5: aload_1
+       6: invokeinterface #84,  2           // InterfaceMethod java/util/List.contains:(Ljava/lang/Object;)Z
+      11: ifne          22
+      14: aload_0
+      15: aload_1
+      16: invokeinterface #87,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      21: pop
+      22: return
+
+  static {};
+    Code:
+       0: iconst_4
+       1: anewarray     #90                 // class java/lang/String
+       4: putstatic     #23                 // Field lIIlii:[Ljava/lang/String;
+       7: invokestatic  #92                 // InterfaceMethod ANLV4czskYaC911F:()V
+      10: getstatic     #23                 // Field lIIlii:[Ljava/lang/String;
+      13: iconst_3
+      14: aaload
+      15: invokestatic  #98                 // Method dev/virel/obf/iIl."interface l11I":(Ljava/lang/String;)Ljava/lang/String;
+      18: putstatic     #100                // Field Iil:Ljava/lang/String;
+      21: getstatic     #23                 // Field lIIlii:[Ljava/lang/String;
+      24: iconst_0
+      25: aaload
+      26: invokestatic  #98                 // Method dev/virel/obf/iIl."interface l11I":(Ljava/lang/String;)Ljava/lang/String;
+      29: putstatic     #102                // Field i1l1ii:Ljava/lang/String;
+      32: getstatic     #23                 // Field lIIlii:[Ljava/lang/String;
+      35: iconst_1
+      36: aaload
+      37: invokestatic  #98                 // Method dev/virel/obf/iIl."interface l11I":(Ljava/lang/String;)Ljava/lang/String;
+      40: putstatic     #104                // Field Ii1l1i:Ljava/lang/String;
+      43: getstatic     #23                 // Field lIIlii:[Ljava/lang/String;
+      46: iconst_2
+      47: aaload
+      48: invokestatic  #98                 // Method dev/virel/obf/iIl."interface l11I":(Ljava/lang/String;)Ljava/lang/String;
+      51: putstatic     #106                // Field IIlIli:Ljava/lang/String;
+      54: return
+
+  public static java.util.List<dev.virel.obf.iI1l> orderedParts(dev.virel.obf.iI1l, boolean, boolean, boolean);
+    Code:
+       0: aload_0
+       1: ifnonnull     10
+       4: getstatic     #113                // Field dev/virel/obf/iI1l.l1IIi1:Ldev/virel/obf/iI1l;
+       7: goto          11
+      10: aload_0
+      11: astore        4
+      13: new           #115                // class java/util/ArrayList
+      16: dup
+      17: iconst_3
+      18: invokespecial #119                // Method java/util/ArrayList."<init>":(I)V
+      21: astore        5
+      23: aload         5
+      25: aload         4
+      27: invokeinterface #87,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      32: pop
+      33: aload         5
+      35: getstatic     #122                // Field dev/virel/obf/iI1l.iIII1I:Ldev/virel/obf/iI1l;
+      38: iload_1
+      39: invokestatic  #124                // InterfaceMethod addPriority:(Ljava/util/List;Ldev/virel/obf/iI1l;Z)V
+      42: aload         5
+      44: getstatic     #113                // Field dev/virel/obf/iI1l.l1IIi1:Ldev/virel/obf/iI1l;
+      47: iload_2
+      48: invokestatic  #124                // InterfaceMethod addPriority:(Ljava/util/List;Ldev/virel/obf/iI1l;Z)V
+      51: aload         5
+      53: getstatic     #127                // Field dev/virel/obf/iI1l.I11iii:Ldev/virel/obf/iI1l;
+      56: iload_3
+      57: invokestatic  #124                // InterfaceMethod addPriority:(Ljava/util/List;Ldev/virel/obf/iI1l;Z)V
+      60: aload         5
+      62: areturn
+
+  public static java.lang.String DlDLgLNnFWWWiKYd(char[], long, int);
+    Code:
+       0: ldc           #128                // int -1520470318
+       2: iload_3
+       3: ixor
+       4: istore        4
+       6: iconst_0
+       7: istore        5
+       9: iload         5
+      11: aload_0
+      12: arraylength
+      13: if_icmpge     93
+      16: iload         4
+      18: lload_1
+      19: l2i
+      20: ixor
+      21: iload         5
+      23: iconst_m1
+      24: ixor
+      25: ixor
+      26: istore        4
+      28: iload         4
+      30: iload_3
+      31: iload         5
+      33: aload_0
+      34: arraylength
+      35: imul
+      36: isub
+      37: ixor
+      38: istore        4
+      40: iload         4
+      42: ineg
+      43: iload_3
+      44: imul
+      45: iload         5
+      47: ior
+      48: istore        4
+      50: aload_0
+      51: iload         5
+      53: aload_0
+      54: iload         5
+      56: caload
+      57: iload         4
+      59: ixor
+      60: i2c
+      61: castore
+      62: iload         5
+      64: sipush        255
+      67: iand
+      68: istore        6
+      70: iload_3
+      71: iload         6
+      73: ishl
+      74: iload_3
+      75: iload         6
+      77: ineg
+      78: iushr
+      79: ior
+      80: istore_3
+      81: lload_1
+      82: iload         6
+      84: i2l
+      85: lxor
+      86: lstore_1
+      87: iinc          5, 1
+      90: goto          9
+      93: new           #90                 // class java/lang/String
+      96: dup
+      97: aload_0
+      98: invokespecial #131                // Method java/lang/String."<init>":([C)V
+     101: areturn
+
+  public static net.minecraft.class_238 bandFor(net.minecraft.class_1309, dev.virel.obf.iI1l);
+    Code:
+       0: aload_0
+       1: ifnonnull     6
+       4: aconst_null
+       5: areturn
+       6: aload_0
+       7: invokevirtual #139                // Method net/minecraft/class_1309.method_5829:()Lnet/minecraft/class_238;
+      10: astore_2
+      11: aload_1
+      12: ifnonnull     21
+      15: getstatic     #113                // Field dev/virel/obf/iI1l.l1IIi1:Ldev/virel/obf/iI1l;
+      18: goto          22
+      21: aload_1
+      22: astore_3
+      23: aload_2
+      24: getfield      #145                // Field net/minecraft/class_238.field_1325:D
+      27: aload_2
+      28: getfield      #148                // Field net/minecraft/class_238.field_1322:D
+      31: dsub
+      32: dstore        4
+      34: aload_2
+      35: getfield      #148                // Field net/minecraft/class_238.field_1322:D
+      38: dload         4
+      40: aload_3
+      41: invokevirtual #152                // Method dev/virel/obf/iI1l."interface 1i1l":()D
+      44: dmul
+      45: dadd
+      46: dstore        6
+      48: aload_2
+      49: getfield      #148                // Field net/minecraft/class_238.field_1322:D
+      52: dload         4
+      54: aload_3
+      55: invokevirtual #155                // Method dev/virel/obf/iI1l."class 1i1i":()D
+      58: dmul
+      59: dadd
+      60: dstore        8
+      62: new           #141                // class net/minecraft/class_238
+      65: dup
+      66: aload_2
+      67: getfield      #158                // Field net/minecraft/class_238.field_1323:D
+      70: dload         6
+      72: aload_2
+      73: getfield      #161                // Field net/minecraft/class_238.field_1321:D
+      76: aload_2
+      77: getfield      #164                // Field net/minecraft/class_238.field_1320:D
+      80: dload         6
+      82: ldc2_w        #165                // double 0.01d
+      85: dadd
+      86: dload         8
+      88: invokestatic  #172                // Method java/lang/Math.max:(DD)D
+      91: aload_2
+      92: getfield      #175                // Field net/minecraft/class_238.field_1324:D
+      95: invokespecial #178                // Method net/minecraft/class_238."<init>":(DDDDDD)V
+      98: areturn
+
+  public static boolean isPartEnabled(dev.virel.obf.iI1l, boolean, boolean, boolean);
+    Code:
+       0: iload_1
+       1: ifne          14
+       4: iload_2
+       5: ifne          14
+       8: iload_3
+       9: ifne          14
+      12: iconst_1
+      13: ireturn
+      14: aload_0
+      15: ifnonnull     24
+      18: getstatic     #113                // Field dev/virel/obf/iI1l.l1IIi1:Ldev/virel/obf/iI1l;
+      21: goto          25
+      24: aload_0
+      25: invokevirtual #184                // Method dev/virel/obf/iI1l.ordinal:()I
+      28: tableswitch   { // 0 to 2
+                     0: 66
+                     1: 70
+                     2: 74
+               default: 56
+          }
+      56: new           #186                // class java/lang/MatchException
+      59: dup
+      60: aconst_null
+      61: aconst_null
+      62: invokespecial #189                // Method java/lang/MatchException."<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+      65: athrow
+      66: iload_1
+      67: goto          75
+      70: iload_2
+      71: goto          75
+      74: iload_3
+      75: ireturn
+
+  public static dev.virel.obf.iI1l partForHit(net.minecraft.class_1309, net.minecraft.class_243);
+    Code:
+       0: aload_0
+       1: ifnull        8
+       4: aload_1
+       5: ifnonnull     12
+       8: getstatic     #113                // Field dev/virel/obf/iI1l.l1IIi1:Ldev/virel/obf/iI1l;
+      11: areturn
+      12: aload_0
+      13: invokevirtual #139                // Method net/minecraft/class_1309.method_5829:()Lnet/minecraft/class_238;
+      16: astore_2
+      17: aload_2
+      18: getfield      #145                // Field net/minecraft/class_238.field_1325:D
+      21: aload_2
+      22: getfield      #148                // Field net/minecraft/class_238.field_1322:D
+      25: dsub
+      26: ldc2_w        #165                // double 0.01d
+      29: invokestatic  #172                // Method java/lang/Math.max:(DD)D
+      32: dstore_3
+      33: aload_1
+      34: getfield      #196                // Field net/minecraft/class_243.field_1351:D
+      37: aload_2
+      38: getfield      #148                // Field net/minecraft/class_238.field_1322:D
+      41: dsub
+      42: dload_3
+      43: ddiv
+      44: dconst_0
+      45: dconst_1
+      46: invokestatic  #202                // Method net/minecraft/class_3532.method_15350:(DDD)D
+      49: dstore        5
+      51: dload         5
+      53: getstatic     #122                // Field dev/virel/obf/iI1l.iIII1I:Ldev/virel/obf/iI1l;
+      56: invokevirtual #152                // Method dev/virel/obf/iI1l."interface 1i1l":()D
+      59: dcmpl
+      60: iflt          67
+      63: getstatic     #122                // Field dev/virel/obf/iI1l.iIII1I:Ldev/virel/obf/iI1l;
+      66: areturn
+      67: dload         5
+      69: getstatic     #113                // Field dev/virel/obf/iI1l.l1IIi1:Ldev/virel/obf/iI1l;
+      72: invokevirtual #152                // Method dev/virel/obf/iI1l."interface 1i1l":()D
+      75: dcmpl
+      76: iflt          83
+      79: getstatic     #113                // Field dev/virel/obf/iI1l.l1IIi1:Ldev/virel/obf/iI1l;
+      82: areturn
+      83: getstatic     #127                // Field dev/virel/obf/iI1l.I11iii:Ldev/virel/obf/iI1l;
+      86: areturn
+
+  public static java.util.List<dev.virel.obf.iI1l> activeParts(boolean, boolean, boolean);
+    Code:
+       0: new           #115                // class java/util/ArrayList
+       3: dup
+       4: iconst_3
+       5: invokespecial #119                // Method java/util/ArrayList."<init>":(I)V
+       8: astore_3
+       9: aload_3
+      10: getstatic     #122                // Field dev/virel/obf/iI1l.iIII1I:Ldev/virel/obf/iI1l;
+      13: iload_0
+      14: invokestatic  #124                // InterfaceMethod addPriority:(Ljava/util/List;Ldev/virel/obf/iI1l;Z)V
+      17: aload_3
+      18: getstatic     #113                // Field dev/virel/obf/iI1l.l1IIi1:Ldev/virel/obf/iI1l;
+      21: iload_1
+      22: invokestatic  #124                // InterfaceMethod addPriority:(Ljava/util/List;Ldev/virel/obf/iI1l;Z)V
+      25: aload_3
+      26: getstatic     #127                // Field dev/virel/obf/iI1l.I11iii:Ldev/virel/obf/iI1l;
+      29: iload_2
+      30: invokestatic  #124                // InterfaceMethod addPriority:(Ljava/util/List;Ldev/virel/obf/iI1l;Z)V
+      33: aload_3
+      34: invokeinterface #209,  1          // InterfaceMethod java/util/List.isEmpty:()Z
+      39: ifeq          72
+      42: aload_3
+      43: getstatic     #122                // Field dev/virel/obf/iI1l.iIII1I:Ldev/virel/obf/iI1l;
+      46: invokeinterface #87,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      51: pop
+      52: aload_3
+      53: getstatic     #113                // Field dev/virel/obf/iI1l.l1IIi1:Ldev/virel/obf/iI1l;
+      56: invokeinterface #87,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      61: pop
+      62: aload_3
+      63: getstatic     #127                // Field dev/virel/obf/iI1l.I11iii:Ldev/virel/obf/iI1l;
+      66: invokeinterface #87,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      71: pop
+      72: aload_3
+      73: areturn
+
+  public abstract dev.virel.obf.iI1l getBodyAimPart();
+
+  public abstract boolean isBodyPartPriority(dev.virel.obf.iI1l);
+
+  public static net.minecraft.class_243 pointFor(net.minecraft.class_1309, dev.virel.obf.iI1l);
+    Code:
+       0: aload_0
+       1: ifnonnull     6
+       4: aconst_null
+       5: areturn
+       6: aload_0
+       7: invokevirtual #139                // Method net/minecraft/class_1309.method_5829:()Lnet/minecraft/class_238;
+      10: astore_2
+      11: aload_2
+      12: invokevirtual #219                // Method net/minecraft/class_238.method_1005:()Lnet/minecraft/class_243;
+      15: astore_3
+      16: aload_1
+      17: ifnonnull     26
+      20: getstatic     #113                // Field dev/virel/obf/iI1l.l1IIi1:Ldev/virel/obf/iI1l;
+      23: goto          27
+      26: aload_1
+      27: astore        4
+      29: aload_2
+      30: getfield      #145                // Field net/minecraft/class_238.field_1325:D
+      33: aload_2
+      34: getfield      #148                // Field net/minecraft/class_238.field_1322:D
+      37: dsub
+      38: dstore        5
+      40: aload_2
+      41: getfield      #148                // Field net/minecraft/class_238.field_1322:D
+      44: dload         5
+      46: aload         4
+      48: invokevirtual #222                // Method dev/virel/obf/iI1l."public 1li1":()D
+      51: dmul
+      52: dadd
+      53: dstore        7
+      55: new           #193                // class net/minecraft/class_243
+      58: dup
+      59: aload_3
+      60: getfield      #225                // Field net/minecraft/class_243.field_1352:D
+      63: dload         7
+      65: aload_3
+      66: getfield      #228                // Field net/minecraft/class_243.field_1350:D
+      69: invokespecial #231                // Method net/minecraft/class_243."<init>":(DDD)V
+      72: areturn
+}

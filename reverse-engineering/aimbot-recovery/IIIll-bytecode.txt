@@ -1,0 +1,104 @@
+Compiled from ""
+final class dev.virel.obf.IIIll extends java.lang.Record {
+  private final double 1I1Ill;
+
+  private final float IIll1l;
+
+  private final double illlii;
+
+  private final double 1iI1li;
+
+  private final net.minecraft.class_243 iliI1l;
+
+  private final int I11l1l;
+
+  private final double lIiI1I;
+
+  public float interface i1i();
+    Code:
+       0: aload_0
+       1: getfield      #39                 // Field IIll1l:F
+       4: freturn
+
+  public double while l1I();
+    Code:
+       0: aload_0
+       1: getfield      #43                 // Field lIiI1I:D
+       4: dreturn
+
+  public final java.lang.String toString();
+    Code:
+       0: aload_0
+       1: invokedynamic #74,  0             // InvokeDynamic #0:toString:(Ldev/virel/obf/IIIll;)Ljava/lang/String;
+       6: areturn
+
+  public final int hashCode();
+    Code:
+       0: aload_0
+       1: invokedynamic #79,  0             // InvokeDynamic #0:hashCode:(Ldev/virel/obf/IIIll;)I
+       6: ireturn
+
+  public double interface lil();
+    Code:
+       0: aload_0
+       1: getfield      #56                 // Field "1I1Ill":D
+       4: dreturn
+
+  public net.minecraft.class_243 class ll();
+    Code:
+       0: aload_0
+       1: getfield      #52                 // Field iliI1l:Lnet/minecraft/class_243;
+       4: areturn
+
+  private dev.virel.obf.IIIll(int, net.minecraft.class_243, float, double, double, double, double);
+    Code:
+       0: aload_0
+       1: invokespecial #87                 // Method java/lang/Record."<init>":()V
+       4: aload_0
+       5: iload_1
+       6: putfield      #49                 // Field I11l1l:I
+       9: aload_0
+      10: aload_2
+      11: putfield      #52                 // Field iliI1l:Lnet/minecraft/class_243;
+      14: aload_0
+      15: fload_3
+      16: putfield      #39                 // Field IIll1l:F
+      19: aload_0
+      20: dload         4
+      22: putfield      #56                 // Field "1I1Ill":D
+      25: aload_0
+      26: dload         6
+      28: putfield      #59                 // Field "1iI1li":D
+      31: aload_0
+      32: dload         8
+      34: putfield      #43                 // Field lIiI1I:D
+      37: aload_0
+      38: dload         10
+      40: putfield      #63                 // Field illlii:D
+      43: return
+
+  public double synchronized ili();
+    Code:
+       0: aload_0
+       1: getfield      #63                 // Field illlii:D
+       4: dreturn
+
+  public int abstract i1l();
+    Code:
+       0: aload_0
+       1: getfield      #49                 // Field I11l1l:I
+       4: ireturn
+
+  public final boolean equals(java.lang.Object);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokedynamic #94,  0             // InvokeDynamic #0:equals:(Ldev/virel/obf/IIIll;Ljava/lang/Object;)Z
+       7: ireturn
+
+  public double native ii1();
+    Code:
+       0: aload_0
+       1: getfield      #59                 // Field "1iI1li":D
+       4: dreturn
+}

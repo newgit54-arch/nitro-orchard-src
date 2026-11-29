@@ -3,10 +3,6 @@
  * 
  * Could not load the following classes:
  *  com.google.gson.JsonObject
- *  net.fabricmc.api.EnvType
- *  net.fabricmc.api.Environment
- *  net.minecraft.class_3675
- *  net.minecraft.class_3675$class_306
  */
 package dev.virel.obf;
 

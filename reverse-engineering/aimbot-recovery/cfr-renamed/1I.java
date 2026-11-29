@@ -1,13 +1,5 @@
 /*
  * Decompiled with CFR 0.152.
- * 
- * Could not load the following classes:
- *  net.fabricmc.api.EnvType
- *  net.fabricmc.api.Environment
- *  net.minecraft.class_238
- *  net.minecraft.class_243
- *  net.minecraft.class_310
- *  net.minecraft.class_3532
  */
 package dev.virel.obf;
 
@@ -313,8 +305,8 @@ final class _1I {
     private /* synthetic */ float lI1iI;
 
     private static /* bridge */ /* synthetic */ float cfr_renamed_56(float f) {
-        float f2 = class_3532.method_15363((float)f, (float)1.0f, (float)500.0f);
-        return class_3532.method_15363((float)((f2 - 1.0f) / 499.0f), (float)0.0f, (float)1.0f);
+        float f2 = class_3532.method_15363(f, 1.0f, 500.0f);
+        return class_3532.method_15363((f2 - 1.0f) / 499.0f, 0.0f, 1.0f);
     }
 
     /*
@@ -338,17 +330,17 @@ final class _1I {
     }
 
     private static /* bridge */ /* synthetic */ float cfr_renamed_60(float f, float f2, float f3) {
-        float f4 = class_3532.method_15363((float)((f3 - f) / (f2 - f)), (float)0.0f, (float)1.0f);
+        float f4 = class_3532.method_15363((f3 - f) / (f2 - f), 0.0f, 1.0f);
         return f4 * f4 * (3.0f - 2.0f * f4);
     }
 
     private static /* bridge */ /* synthetic */ float cfr_renamed_61(float f) {
-        float f2 = class_3532.method_15363((float)f, (float)1.0f, (float)300.0f);
-        return class_3532.method_15363((float)((f2 - 1.0f) / 299.0f), (float)0.0f, (float)1.0f);
+        float f2 = class_3532.method_15363(f, 1.0f, 300.0f);
+        return class_3532.method_15363((f2 - 1.0f) / 299.0f, 0.0f, 1.0f);
     }
 
     private static /* bridge */ /* synthetic */ float cfr_renamed_62(float f, float f2, float f3) {
-        return class_3532.method_16439((float)class_3532.method_15363((float)f3, (float)0.0f, (float)1.0f), (float)f, (float)f2);
+        return class_3532.method_16439(class_3532.method_15363(f3, 0.0f, 1.0f), f, f2);
     }
 
     private static /* bridge */ /* synthetic */ int cfr_renamed_63(class_243 class_2432) {
@@ -379,32 +371,32 @@ final class _1I {
         return f * (1.0f - f2 * 0.82f);
     }
 
-    static /* bridge */ /* synthetic */ class_238 cfr_renamed_70(class_238 class_2382, double d) {
-        if (class_2382 == null) {
+    static /* bridge */ /* synthetic */ class_238 cfr_renamed_70(class_238 class_2383, double d) {
+        if (class_2383 == null) {
             return null;
         }
-        double d2 = Math.min(class_2382.method_17939(), Math.min(class_2382.method_17940(), class_2382.method_17941()));
+        double d2 = Math.min(class_2383.method_17939(), Math.min(class_2383.method_17940(), class_2383.method_17941()));
         double d3 = Math.max(0.0, d2 * 0.49);
-        double d4 = Double.isFinite(d) ? class_3532.method_15350((double)d, (double)0.0, (double)d3) : 0.0;
-        return new class_238(class_2382.field_1323 + d4, class_2382.field_1322 + d4, class_2382.field_1321 + d4, class_2382.field_1320 - d4, class_2382.field_1325 - d4, class_2382.field_1324 - d4);
+        double d4 = Double.isFinite(d) ? class_3532.method_15350(d, 0.0, d3) : 0.0;
+        return new class_238(class_2383.field_1323 + d4, class_2383.field_1322 + d4, class_2383.field_1321 + d4, class_2383.field_1320 - d4, class_2383.field_1325 - d4, class_2383.field_1324 - d4);
     }
 
     private static /* bridge */ /* synthetic */ float cfr_renamed_71(float f, float f2, float f3) {
         if (!Float.isFinite(f)) {
             return f2;
         }
-        return class_3532.method_15363((float)f, (float)f2, (float)f3);
+        return class_3532.method_15363(f, f2, f3);
     }
 
     static /* bridge */ /* synthetic */ float cfr_renamed_72(float f, float f2) {
         if (!Float.isFinite(f) || f <= 0.0f) {
             return 1.0f;
         }
-        float f3 = class_3532.method_15363((float)f, (float)0.0f, (float)1.0f);
+        float f3 = class_3532.method_15363(f, 0.0f, 1.0f);
         if (f3 >= 1.0f) {
             return 1.0f;
         }
-        float f4 = Float.isFinite(f2) ? class_3532.method_15363((float)f2, (float)0.0f, (float)1.0f) : 0.0f;
+        float f4 = Float.isFinite(f2) ? class_3532.method_15363(f2, 0.0f, 1.0f) : 0.0f;
         float f5 = 1.0f - f4 * 0.6f;
         return (float)Math.pow(f3, f5) / f3;
     }
@@ -413,10 +405,10 @@ final class _1I {
         if (iII == null || iII.cfr_renamed_73() != IiiII.lIli1) {
             return 0.0f;
         }
-        float f = class_3532.method_15363((float)(iII.cfr_renamed_74() / 200.0f), (float)0.0f, (float)1.0f);
+        float f = class_3532.method_15363(iII.cfr_renamed_74() / 200.0f, 0.0f, 1.0f);
         float f2 = iII.cfr_renamed_67().cfr_renamed_75();
         float f3 = 0.3f + (1.0f - f2) * 0.7f;
-        return class_3532.method_15363((float)(f * f3), (float)0.0f, (float)1.0f);
+        return class_3532.method_15363(f * f3, 0.0f, 1.0f);
     }
 
     /* synthetic */ _1I() {
