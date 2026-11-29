@@ -51,10 +51,11 @@ jobs:
           } > reverse-engineering/aimbot-recovery/RECOVERY-REPORT.md
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '8.10.2'
+          gradle-version: '9.2.0'
       - name: Resolve Minecraft and Fabric classpath for decompilation
         run: |
           set +e
+          sed -i "s/1.8-SNAPSHOT/1.14.0/" build.gradle
           gradle --no-daemon genSources --stacktrace > reverse-engineering/aimbot-recovery/gradle-gen-sources.log 2>&1
           GRADLE_STATUS=$?
           echo "Gradle genSources exit code: $GRADLE_STATUS" > reverse-engineering/aimbot-recovery/minecraft-classpath-report.txt
