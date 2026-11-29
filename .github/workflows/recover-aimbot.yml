@@ -1,0 +1,75 @@
+name: Recover Orchard original Aimbot
+
+on:
+  push:
+    branches:
+      - recovery/aimbot
+    paths:
+      - .github/workflows/recover-aimbot.yml
+
+permissions:
+  contents: write
+
+jobs:
+  decompile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: recovery/aimbot
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Verify the uploaded Orchard JAR
+        run: |
+          set -euo pipefail
+          test -f nitro-orchard-1.21.11.jar
+          test "$(stat -c%s nitro-orchard-1.21.11.jar)" -eq 5668864
+          sha256sum nitro-orchard-1.21.11.jar | tee orchard-sha256.txt
+          jar tf nitro-orchard-1.21.11.jar > orchard-classes.txt
+          grep -E '^dev/hawk22e/core/client/aaaaaac(\$[^/]*)?\.class$' orchard-classes.txt | tee aimbot-class-list.txt
+          test -s aimbot-class-list.txt
+      - name: Download pinned decompilers
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 3 -o cfr-0.152.jar https://repo.maven.apache.org/maven2/org/benf/cfr/0.152/cfr-0.152.jar
+          curl --fail --location --retry 3 -o cfr-0.152.jar.sha256 https://repo.maven.apache.org/maven2/org/benf/cfr/0.152/cfr-0.152.jar.sha256
+          printf '%s  %s\n' "$(awk '{print $1}' cfr-0.152.jar.sha256)" cfr-0.152.jar | sha256sum --check
+          curl --fail --location --retry 3 -o vineflower-1.12.0.jar https://github.com/Vineflower/vineflower/releases/download/1.12.0/vineflower-1.12.0.jar
+          echo "1dfcfe974395734fa467ce620661c7623d05ba83670de0529b1fbd63ff548b9d  vineflower-1.12.0.jar" | sha256sum --check
+      - name: Decompile target class family
+        run: |
+          set -euo pipefail
+          mkdir -p cfr-out vineflower-out reverse-engineering/aimbot-recovery
+          java -Xmx3G -jar cfr-0.152.jar nitro-orchard-1.21.11.jar --outputdir cfr-out --silent true
+          java -Xmx3G -jar vineflower-1.12.0.jar nitro-orchard-1.21.11.jar vineflower-out
+          cfr_file="$(find cfr-out -type f -path '*/dev/hawk22e/core/client/aaaaaac.java' -print -quit)"
+          vf_file="$(find vineflower-out -type f -path '*/dev/hawk22e/core/client/aaaaaac.java' -print -quit)"
+          test -n "$cfr_file"
+          test -n "$vf_file"
+          cp "$cfr_file" reverse-engineering/aimbot-recovery/aaaaaac-cfr.java
+          cp "$vf_file" reverse-engineering/aimbot-recovery/aaaaaac-vineflower.java
+          while IFS= read -r entry; do
+            class_name="$(printf '%s' "$entry" | sed 's#/#.#g; s#\.class$##')"
+            javap -p -c -constants -classpath nitro-orchard-1.21.11.jar "$class_name"
+          done < aimbot-class-list.txt > reverse-engineering/aimbot-recovery/aaaaaac-javap.txt
+          {
+            echo "# Orchard Aimbot recovery"
+            echo
+            echo "- Input: nitro-orchard-1.21.11.jar"
+            echo "- Bytes: $(stat -c%s nitro-orchard-1.21.11.jar)"
+            echo "- SHA-256: $(awk '{print $1}' orchard-sha256.txt)"
+            echo "- Decompiled with CFR 0.152 and Vineflower 1.12.0."
+            echo
+            echo "## Compiled class family"
+            sed 's/^/- /' aimbot-class-list.txt
+          } > reverse-engineering/aimbot-recovery/RECOVERY-REPORT.md
+      - name: Commit decompiled Aimbot source and bytecode trace
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reverse-engineering/aimbot-recovery
+          git commit -m "Recover Orchard original Aimbot class family"
+          git push origin recovery/aimbot
